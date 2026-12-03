@@ -15,6 +15,7 @@ from scipy.special import logit
 from xgboost import DMatrix, XGBClassifier
 
 from step3_train import INTERIM, MODELS, feature_names
+from config import CONFIG
 
 RESULT = Path("results/pilot_calib.json")
 QUARTERS = pd.period_range("2022Q3", "2024Q3", freq="Q")
@@ -62,7 +63,7 @@ def main():
     cohorts = [("overall", test), *((str(q), test.loc[test.quarter.eq(q)]) for q in QUARTERS)]
     for cohort, frame in cohorts:
         for name, col in (("raw", "p_raw"), ("isotonic", "p"), ("platt", "p_platt")):
-            bins = pd.cut(frame[col], np.linspace(0, 1, 11), include_lowest=True)
+            bins = pd.cut(frame[col], np.linspace(0, 1, CONFIG["calibration"]["reliability_bins"] + 1), include_lowest=True)
             for interval, group in frame.groupby(bins, observed=False):
                 reliability.append(dict(cohort=cohort, score=name, bin=str(interval), n=len(group),
                                         mean_probability=group[col].mean(), observed_rate=group.label.mean()))
@@ -70,7 +71,7 @@ def main():
     model = XGBClassifier()
     model.load_model(MODELS / f"O_XGB_{args.seed}.ubj")
     booster = model.get_booster()[:model.best_iteration + 1]
-    sample = test.sample(n=2000, random_state=args.seed)
+    sample = test.sample(n=CONFIG["calibration"]["shap_rows"], random_state=args.seed)
     cols = feature_names(pd.read_parquet(INTERIM / "fin_train_core.parquet").columns, "O")
     matrix = sample[cols].replace([np.inf, -np.inf], 0)
     import shap

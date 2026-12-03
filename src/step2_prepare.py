@@ -10,16 +10,16 @@ import pandas as pd
 from scipy.stats import ks_2samp
 from sklearn.model_selection import train_test_split
 
+try:
+    from config import CONFIG
+except ImportError:  # imported as src.<module> by pytest
+    from src.config import CONFIG
+
 INTERIM = Path("data/interim")
 RESULT = Path("results/pilot_data.json")
-HORIZON = 17.43 * 86400
-KS_THRESHOLD = 0.15
-WINDOWS = {
-    "train_core": (None, "2021-11-27"),
-    "inner_val": ("2021-12-15", "2022-03-15"),
-    "val": ("2022-04-02", "2022-07-01"),
-    "test": ("2022-07-01", None),
-}
+HORIZON = CONFIG["label"]["horizon_days"] * 86400
+KS_THRESHOLD = CONFIG["features"]["ks_threshold"]
+WINDOWS = {name: tuple(bounds) for name, bounds in CONFIG["split_d5"]["windows"].items()}
 METADATA = {"id", "timestamp", "timeDiff", "status", "label", "user", "amountUSD"}
 NON_FEATURES = METADATA - {"amountUSD"}
 
@@ -89,8 +89,8 @@ def summarize(frame):
 def split_taiwan(frame, seed):
     frame = frame.drop(columns=["X2", "X4", "SEX", "MARRIAGE"], errors="ignore")
     frame.insert(0, "id", range(len(frame)))
-    rest, test = train_test_split(frame, test_size=0.3, stratify=frame.label, random_state=seed)
-    train, val = train_test_split(rest, test_size=1 / 7, stratify=rest.label, random_state=seed)
+    rest, test = train_test_split(frame, test_size=CONFIG["taiwan"]["test_size"], stratify=frame.label, random_state=seed)
+    train, val = train_test_split(rest, test_size=CONFIG["taiwan"]["val_share_of_rest"], stratify=rest.label, random_state=seed)
     return {"train_core": train, "val": val, "test": test}
 
 

@@ -14,14 +14,14 @@ from sklearn.metrics import roc_auc_score
 from sklearn.preprocessing import StandardScaler
 from xgboost import XGBClassifier
 
+from config import CONFIG
 from step2_prepare import INTERIM, NON_FEATURES
 
 RESULT = Path("results/pilot_model.json")
 MODELS = Path("models")
 SPLITS = ("train_core", "inner_val", "val", "test")
-XGB_PARAMS = dict(n_estimators=1000, learning_rate=0.05, max_depth=6,
-                  min_child_weight=5, subsample=0.8, colsample_bytree=0.8,
-                  eval_metric="auc", early_stopping_rounds=50, n_jobs=4)
+XGB_PARAMS = dict(CONFIG["models"]["xgb"])
+LR_PARAMS = dict(CONFIG["models"]["lr"])
 
 
 def xgb(seed, y):
@@ -29,7 +29,7 @@ def xgb(seed, y):
     return XGBClassifier(**XGB_PARAMS, scale_pos_weight=weight, random_state=seed)
 
 
-def bootstrap_auc(y, p, seed, runs=1000):
+def bootstrap_auc(y, p, seed, runs=CONFIG["models"]["lr_bootstrap_runs"]):
     rng = np.random.default_rng(seed)
     positive = np.flatnonzero(y == 1)
     negative = np.flatnonzero(y == 0)
@@ -67,10 +67,10 @@ def main():
         scaler = StandardScaler().fit(x["train_core"])
         x = {s: scaler.transform(a) for s, a in x.items()}
     if use_pca:
-        pca = PCA(n_components=0.95, svd_solver="full").fit(x["train_core"])
+        pca = PCA(n_components=CONFIG["models"]["pca_variance"], svd_solver="full").fit(x["train_core"])
         x = {s: pca.transform(a) for s, a in x.items()}
     if algorithm == "LR":
-        model = LogisticRegression(C=0.1, class_weight="balanced", max_iter=2000)
+        model = LogisticRegression(**LR_PARAMS)
         model.fit(x["train_core"], y["train_core"])
     else:
         model = xgb(args.seed, y["train_core"])
@@ -82,7 +82,7 @@ def main():
                n_features_in=len(cols), n_features_model=x["train_core"].shape[1],
                fit_seconds=round(elapsed, 3),
                auc={s: float(roc_auc_score(y[s], p)) for s, p in scores.items()},
-               config=({"C": 0.1, "class_weight": "balanced", "max_iter": 2000}
+               config=(LR_PARAMS
                        if algorithm == "LR" else {**XGB_PARAMS, "scale_pos_weight": model.scale_pos_weight}))
     if algorithm == "LR":
         run["test_bootstrap"] = bootstrap_auc(y["test"], scores["test"], args.seed)

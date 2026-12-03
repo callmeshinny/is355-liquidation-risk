@@ -1,0 +1,29 @@
+{
+  "version": "m2-config-freeze",
+  "frozen_on": "2026-12-04",
+  "note": "Fixed parameters from Week 3; no Optuna. Change only with a new tag and a note in the report.",
+  "label": {"horizon_days": 17.43},
+  "split_d5": {
+    "windows": {
+      "train_core": [null, "2021-11-27"],
+      "inner_val": ["2021-12-15", "2022-03-15"],
+      "val": ["2022-04-02", "2022-07-01"],
+      "test": ["2022-07-01", null]
+    },
+    "purge_days_note": "gaps of 18 days between windows are already inside the dates above"
+  },
+  "features": {"ks_threshold": 0.15},
+  "models": {
+    "xgb": {"n_estimators": 1000, "learning_rate": 0.05, "max_depth": 6, "min_child_weight": 5,
+            "subsample": 0.8, "colsample_bytree": 0.8, "eval_metric": "auc",
+            "early_stopping_rounds": 50, "n_jobs": 4},
+    "lr": {"C": 0.1, "class_weight": "balanced", "max_iter": 2000},
+    "pca_variance": 0.95,
+    "lr_bootstrap_runs": 1000
+  },
+  "calibration": {"method": "isotonic", "reliability_bins": 10, "shap_rows": 2000},
+  "tiers": {"grid_step": 0.005, "max_A_multiple": 0.75, "min_C_multiple": 2, "fallback_C_multiple": 1.5,
+            "min_C_positives": 30, "max_C_share": 0.2, "percentile_cutoffs": [0.7, 0.9]},
+  "seeds": {"main": [11, 22, 33, 44, 55], "h1": [11, 22, 33, 44, 55, 66, 77], "lr": [11]},
+  "taiwan": {"test_size": 0.3, "val_share_of_rest": 0.14285714285714285, "seed": 11}
+}

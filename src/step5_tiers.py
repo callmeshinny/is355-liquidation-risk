@@ -12,14 +12,18 @@ import numpy as np
 import pandas as pd
 
 from step4_calibrate import QUARTERS
+from config import CONFIG
 from step3_train import INTERIM, MODELS
+
+TIERS = CONFIG["tiers"]
 
 RESULT = Path("results/pilot_tiers.json")
 
 
 def fixed_thresholds(val, min_c_multiple):
     scores = val.sort_values("p")
-    grid = np.arange(1, 201) / 200
+    steps = round(1 / TIERS["grid_step"])
+    grid = np.arange(1, steps + 1) / steps
     below = np.searchsorted(scores.p.to_numpy(), grid, side="left")
     cumulative = np.r_[0, scores.label.to_numpy(dtype=int).cumsum()]
     positives = cumulative[below]
@@ -29,13 +33,13 @@ def fixed_thresholds(val, min_c_multiple):
     candidates = 0
     for i, a in enumerate(grid):
         n_a = below[i]
-        if not n_a or positives[i] / n_a > 0.75 * rate:
+        if not n_a or positives[i] / n_a > TIERS["max_A_multiple"] * rate:
             continue
         rate_a = positives[i] / n_a
         for j in range(i + 1, len(grid)):
             n_c = len(scores) - below[j]
             pos_c = cumulative[-1] - positives[j]
-            if below[j] == n_a or 5 * n_c > len(scores) or pos_c < 30:
+            if below[j] == n_a or n_c > TIERS["max_C_share"] * len(scores) or pos_c < TIERS["min_C_positives"]:
                 continue
             if pos_c / n_c < min_c_multiple * rate:
                 continue
@@ -91,13 +95,13 @@ def main():
     test = pd.read_parquet(INTERIM / "calibrated_test.parquet")
     if json.loads(Path("results/pilot_calib.json").read_text())["seed"] != args.seed:
         raise ValueError("Run calibration for this seed first")
-    fixed, candidates = fixed_thresholds(val, 2)
+    min_c_multiple = TIERS["min_C_multiple"]
+    fixed, candidates = fixed_thresholds(val, min_c_multiple)
     strict_candidates = candidates
-    min_c_multiple = 2
     if fixed is None:
-        min_c_multiple = 1.5
+        min_c_multiple = TIERS["fallback_C_multiple"]
         fixed, candidates = fixed_thresholds(val, min_c_multiple)
-    percentile = tuple(float(v) for v in val.p.quantile([0.7, 0.9]))
+    percentile = tuple(float(v) for v in val.p.quantile(TIERS["percentile_cutoffs"]))
     if percentile[0] >= percentile[1]:
         raise ValueError("Validation quantile scores do not define three ordered tiers")
     model_hash = hashlib.sha256((MODELS / f"O_XGB_{args.seed}.ubj").read_bytes()).hexdigest()
@@ -128,9 +132,10 @@ def main():
     sample["wallet"] = sample.wallet.map(lambda wallet: hashlib.sha256(str(wallet).encode()).hexdigest())
     sample.to_csv(f"results/pilot_tiers_sample{suffix}.csv", index=False)
     report = dict(date=date.today().isoformat(), seed=args.seed, tau_A=fixed[0] if fixed else None, tau_C=fixed[1] if fixed else None,
-                  fixed_search={"step": 0.005, "feasible_pairs": candidates, "max_A_multiple": 0.75,
-                                "min_C_multiple": min_c_multiple, "min_C_positives": 30,
-                                "max_C_share": 0.20, "strict_feasible_pairs": strict_candidates,
+                  fixed_search={"step": TIERS["grid_step"], "feasible_pairs": candidates,
+                                "max_A_multiple": TIERS["max_A_multiple"], "min_C_multiple": min_c_multiple,
+                                "min_C_positives": TIERS["min_C_positives"], "max_C_share": TIERS["max_C_share"],
+                                "strict_feasible_pairs": strict_candidates,
                                 "objective": "Maximize C/A; zero A rate gives infinite ratio. Then maximize tail coverage and prefer lower cutoffs."},
                   export_rule=export_rule,
                   fit_split="val", validation_liquidation_rate=float(val.label.mean()),
