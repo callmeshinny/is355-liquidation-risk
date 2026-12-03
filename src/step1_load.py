@@ -64,10 +64,15 @@ def main():
     train_counts["dropped_nonshared"] = train.columns.difference(shared).tolist()
     test_counts["dropped_nonshared"] = test.columns.difference(shared).tolist()
     datasets = {"finsurvival_train": train[shared], "finsurvival_test": test[shared]}
-
-    uci = fetch_ucirepo(id=350)
-    target = uci.data.targets.squeeze(axis=1).rename("label")
-    taiwan = uci.data.features.join(target, validate="one_to_one")
+    taiwan_xls = Path("data/raw/taiwan/default of credit card clients.xls")
+    if taiwan_xls.exists():   # dùng file có sẵn (trang UCI đang lỗi chứng chỉ SSL)
+        raw = pd.read_excel(taiwan_xls, header=0, skiprows=[1]).drop(columns="Unnamed: 0")
+        features, target = raw.drop(columns="Y"), raw["Y"].rename("label")
+    else:
+        uci = fetch_ucirepo(id=350)
+        features = uci.data.features
+        target = uci.data.targets.squeeze(axis=1).rename("label")
+    taiwan = features.join(target, validate="one_to_one")
     datasets["taiwan"] = taiwan
     INTERIM.mkdir(parents=True, exist_ok=True)
     RESULT.parent.mkdir(exist_ok=True)
@@ -83,7 +88,7 @@ def main():
         "load_seconds": round(perf_counter() - started, 3),
         "n_shared_features": len(shared) - 3,
         "n_taiwan": len(taiwan),
-        "n_taiwan_features": len(uci.data.features.columns),
+        "n_taiwan_features": len(features.columns),
         "taiwan_positive_rate": float(target.mean()),
         "source_splits": {"train": train_counts, "test": test_counts},
         "schema": {name: schema(frame) for name, frame in datasets.items()},
