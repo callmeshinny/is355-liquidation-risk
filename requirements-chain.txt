@@ -1,0 +1,8 @@
+# On-chain part (Linux, macOS or WSL 2 with Python 3.11), plus Foundry Anvil 1.10.1 installed via foundryup.
+eth-ape==0.8.54
+ape-vyper==0.8.13
+ape-foundry==0.8.13
+vyper==0.4.3
+streamlit
+pandas
+pyarrow<18
