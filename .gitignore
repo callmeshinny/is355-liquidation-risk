@@ -30,3 +30,11 @@ models/
 !results/logs/
 !results/logs/**
 results/runs/
+
+# Week 5 results package
+!results/raw/*.csv
+!results/tables/*.csv
+*.zip
+.claude/
+CLAUDE.md
+AGENTS.md

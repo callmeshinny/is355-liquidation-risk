@@ -1,0 +1,66 @@
+scenario_id,hypothesis,method,seed,fold,metric,value,dataset,split,status,config_id,git_commit,run_date,machine
+T1-03,H2,raw,11,0,test_brier,0.050791189074516296,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,11,0,test_ece,0.1239259668722702,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,11,0,test_mean_prediction,0.1370558738708496,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,11,0,test_brier,0.01639982871711254,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,11,0,test_ece,0.032547227096326244,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,11,0,test_mean_prediction,0.045677125453948975,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,11,0,test_brier,0.015727369114756584,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,11,0,test_ece,0.029764059731619132,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,11,0,test_mean_prediction,0.04289395734667778,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,11,0,test_brier,0.01386803088641168,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,11,0,test_ece,0.030174945541596648,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,11,0,test_mean_prediction,0.04330484330484331,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,reference,observed,11,0,test_prevalence,0.013129897763246665,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,22,0,test_brier,0.05359998345375061,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,22,0,test_ece,0.13371306394443716,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,22,0,test_mean_prediction,0.14684297144412994,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,22,0,test_brier,0.01618962734937668,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,22,0,test_ece,0.03182415357509639,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,22,0,test_mean_prediction,0.044954050332307816,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,22,0,test_brier,0.015642492100596428,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,22,0,test_ece,0.02928670156029652,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,22,0,test_mean_prediction,0.04241659864783287,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,22,0,test_brier,0.01386803088641168,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,22,0,test_ece,0.030174945541596648,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,22,0,test_mean_prediction,0.04330484330484331,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,reference,observed,22,0,test_prevalence,0.013129897763246665,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,33,0,test_brier,0.05950801447033882,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,33,0,test_ece,0.14853146791510716,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,33,0,test_mean_prediction,0.16166137158870697,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,33,0,test_brier,0.01615760661661625,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,33,0,test_ece,0.03210893960441409,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,33,0,test_mean_prediction,0.04523884132504463,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,33,0,test_brier,0.015519924461841583,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,33,0,test_ece,0.029869525951656543,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,33,0,test_mean_prediction,0.04299942031502724,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,33,0,test_brier,0.01386803088641168,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,33,0,test_ece,0.030174945541596648,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,33,0,test_mean_prediction,0.04330484330484331,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,reference,observed,33,0,test_prevalence,0.013129897763246665,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,44,0,test_brier,0.05168423801660538,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,44,0,test_ece,0.12586966336838332,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,44,0,test_mean_prediction,0.1389995515346527,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,44,0,test_brier,0.01628223806619644,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,44,0,test_ece,0.0313761452218633,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,44,0,test_mean_prediction,0.04450604319572449,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,44,0,test_brier,0.015296678058803082,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,44,0,test_ece,0.027634022559768975,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,44,0,test_mean_prediction,0.04076392203569412,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,44,0,test_brier,0.01386803088641168,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,44,0,test_ece,0.030174945541596648,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,44,0,test_mean_prediction,0.04330484330484331,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,reference,observed,44,0,test_prevalence,0.013129897763246665,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,55,0,test_brier,0.059171129018068314,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,55,0,test_ece,0.14834670536612535,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,raw,55,0,test_mean_prediction,0.16147659718990326,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,55,0,test_brier,0.01628613844513893,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,55,0,test_ece,0.03319026584702637,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2,isotonic,55,0,test_mean_prediction,0.04632015898823738,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,55,0,test_brier,0.015680361539125443,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,55,0,test_ece,0.03017593156203192,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),platt,55,0,test_mean_prediction,0.043305832892656326,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,55,0,test_brier,0.01386803088641168,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,55,0,test_ece,0.030174945541596648,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,H2 (comparator),constant_val_prevalence,55,0,test_mean_prediction,0.04330484330484331,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-03,reference,observed,55,0,test_prevalence,0.013129897763246665,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5

@@ -1,0 +1,4 @@
+run,collateral_change,debt_change,expected_seized,passed,repaid_event,seized_event,transactions
+demo_log_20261204_083801,70.0,50.0,70.0,1.0,50.0,70.0,6.0
+demo_log_20261204_084221,70.0,50.0,70.0,1.0,50.0,70.0,6.0
+demo_log_run1,70.0,50.0,70.0,1.0,50.0,70.0,7.0

@@ -1,0 +1,196 @@
+scenario_id,hypothesis,method,seed,fold,metric,value,dataset,split,status,config_id,git_commit,run_date,machine
+T1-05,H4,uniform,11,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,collateral_locked_usd_bn,44.21808986149733,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,collateral_per_debt_tier_A,1.25,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,liquidated_share_-10pct,0.4834616511151094,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,liquidated_share_-20pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,bad_debt_share_-20pct,0.0018618102558453245,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,bad_debt_share_-30pct,0.07906145381706683,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,11,0,bad_debt_share_-40pct,0.21419553184320012,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,accepted,76146.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,avoided_liquidations,833.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,good_loans_rejected,19366.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,collateral_locked_usd_bn,50.53418021095449,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,collateral_per_debt_tier_A,1.2,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,liquidated_share_-10pct,0.0027380228036295337,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,liquidated_share_-20pct,0.6301685140604746,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,bad_debt_share_-20pct,0.0016240081127408188,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,bad_debt_share_-30pct,0.015307106003221979,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,11,0,bad_debt_share_-40pct,0.08849764258810684,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,collateral_locked_usd_bn,43.93700658188172,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,collateral_per_debt_tier_A,1.1500000000000004,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,liquidated_share_-10pct,0.37910582032721035,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,liquidated_share_-20pct,0.922214318590736,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,bad_debt_share_-20pct,0.005919296823437353,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,bad_debt_share_-30pct,0.0866101579139185,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,11,0,bad_debt_share_-40pct,0.21896309327274233,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,collateral_locked_usd_bn,44.21808986149733,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,collateral_per_debt_tier_A,1.25,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,liquidated_share_-10pct,0.4834616511151094,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,liquidated_share_-20pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,bad_debt_share_-20pct,0.0018618102558453245,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,bad_debt_share_-30pct,0.07906145381706683,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,22,0,bad_debt_share_-40pct,0.21419553184320012,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,accepted,86565.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,avoided_liquidations,586.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,good_loans_rejected,9194.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,collateral_locked_usd_bn,50.96119223996325,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,collateral_per_debt_tier_A,1.1999999999999997,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,liquidated_share_-10pct,0.0036446204005589193,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,liquidated_share_-20pct,0.6320912901723335,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,bad_debt_share_-20pct,0.0020123478596883394,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,bad_debt_share_-30pct,0.018448155968365854,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,22,0,bad_debt_share_-40pct,0.09356294698975215,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,collateral_locked_usd_bn,43.70817311960614,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,collateral_per_debt_tier_A,1.1500000000000001,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,liquidated_share_-10pct,0.4301121385832043,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,liquidated_share_-20pct,0.9623205991882505,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,bad_debt_share_-20pct,0.006887851303037222,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,bad_debt_share_-30pct,0.08982015256412693,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,22,0,bad_debt_share_-40pct,0.2228444254886808,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,collateral_locked_usd_bn,44.21808986149733,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,collateral_per_debt_tier_A,1.25,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,liquidated_share_-10pct,0.4834616511151094,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,liquidated_share_-20pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,bad_debt_share_-20pct,0.0018618102558453245,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,bad_debt_share_-30pct,0.07906145381706683,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,33,0,bad_debt_share_-40pct,0.21419553184320012,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,accepted,74755.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,avoided_liquidations,824.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,good_loans_rejected,20766.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,collateral_locked_usd_bn,48.98379240814049,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,collateral_per_debt_tier_A,1.1999999999999997,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,liquidated_share_-10pct,0.006171009728098305,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,liquidated_share_-20pct,0.6384973995526692,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,bad_debt_share_-20pct,0.00302306503378689,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,bad_debt_share_-30pct,0.02873328540812726,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,33,0,bad_debt_share_-40pct,0.11028512352811073,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,collateral_locked_usd_bn,43.57345211800172,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,collateral_per_debt_tier_A,1.1500000000000001,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,liquidated_share_-10pct,0.3693669191179547,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,liquidated_share_-20pct,0.916816603205155,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,bad_debt_share_-20pct,0.009332382515918617,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,bad_debt_share_-30pct,0.09431392988629272,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,33,0,bad_debt_share_-40pct,0.2251294801240077,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,collateral_locked_usd_bn,44.21808986149733,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,collateral_per_debt_tier_A,1.25,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,liquidated_share_-10pct,0.4834616511151094,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,liquidated_share_-20pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,bad_debt_share_-20pct,0.0018618102558453245,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,bad_debt_share_-30pct,0.07906145381706683,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,44,0,bad_debt_share_-40pct,0.21419553184320012,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,accepted,78385.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,avoided_liquidations,779.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,good_loans_rejected,17181.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,collateral_locked_usd_bn,50.61397496393814,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,collateral_per_debt_tier_A,1.2,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,liquidated_share_-10pct,0.0031366096335051614,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,liquidated_share_-20pct,0.6307670553148822,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,bad_debt_share_-20pct,0.0017316740266334297,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,bad_debt_share_-30pct,0.01651552846711834,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,44,0,bad_debt_share_-40pct,0.09094702634617442,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,collateral_locked_usd_bn,43.85003505314064,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,collateral_per_debt_tier_A,1.1500000000000001,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,liquidated_share_-10pct,0.38940959872798026,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,liquidated_share_-20pct,0.931116364701452,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,bad_debt_share_-20pct,0.00618070029228051,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,bad_debt_share_-30pct,0.08793553712230924,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,44,0,bad_debt_share_-40pct,0.2204382507650746,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,collateral_locked_usd_bn,44.21808986149733,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,collateral_per_debt_tier_A,1.25,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,liquidated_share_-10pct,0.4834616511151094,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,liquidated_share_-20pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,bad_debt_share_-20pct,0.0018618102558453245,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,bad_debt_share_-30pct,0.07906145381706683,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,uniform,55,0,bad_debt_share_-40pct,0.21419553184320012,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,accepted,75042.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,avoided_liquidations,845.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,good_loans_rejected,20458.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,collateral_locked_usd_bn,48.911131080555215,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,collateral_per_debt_tier_A,1.2,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,liquidated_share_-10pct,0.006417054867161594,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,liquidated_share_-20pct,0.6389534025158077,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,bad_debt_share_-20pct,0.0034490784564902483,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,bad_debt_share_-30pct,0.03156524495768949,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,H4,tiered,55,0,bad_debt_share_-40pct,0.11442198732828651,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,accepted,96345.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,avoided_liquidations,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,good_loans_rejected,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,collateral_locked_usd_bn,43.463778866131854,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,collateral_per_debt_tier_A,1.1500000000000001,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,liquidated_share_-10pct,0.3701723921502992,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,bad_debt_share_-10pct,0.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,liquidated_share_-20pct,0.9179358968994519,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,bad_debt_share_-20pct,0.010194561482780798,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,liquidated_share_-30pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,bad_debt_share_-30pct,0.09624046561065763,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,liquidated_share_-40pct,1.0,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
+T1-05,"exploratory (added after M2, see DEVIATIONS.md)",tiered_alt,55,0,bad_debt_share_-40pct,0.22698969025881996,finsurvival,test,ok,m2-config-freeze,b59f859,2026-12-04,DESKTOP-6IHIDQL|Windows|py3.14.5
