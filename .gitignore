@@ -25,3 +25,8 @@ models/
 .DS_Store
 .ipynb_checkpoints/
 !results/*.csv
+
+# Week 5 results package: keep on-chain logs
+!results/logs/
+!results/logs/**
+results/runs/

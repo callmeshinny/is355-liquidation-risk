@@ -1,0 +1,23 @@
+\begin{table}
+\caption{T1-03: test Brier, ECE and mean prediction (5 seeds)}
+\label{tab:Tab_T1-03_calibration}
+\begin{tabular}{llrrrrr}
+\toprule
+method & metric & n & mean & sd & ci95\_low & ci95\_high \\
+\midrule
+raw & test\_brier & 5 & 0.05495 & 0.004135 & 0.04982 & 0.06008 \\
+raw & test\_ece & 5 & 0.1361 & 0.01186 & 0.1213 & 0.1508 \\
+raw & test\_mean\_prediction & 5 & 0.1492 & 0.01186 & 0.1345 & 0.1639 \\
+isotonic & test\_brier & 5 & 0.01626 & 9.502e-05 & 0.01615 & 0.01638 \\
+isotonic & test\_ece & 5 & 0.03221 & 0.0006945 & 0.03135 & 0.03307 \\
+isotonic & test\_mean\_prediction & 5 & 0.04534 & 0.0006944 & 0.04448 & 0.0462 \\
+platt & test\_brier & 5 & 0.01557 & 0.0001727 & 0.01536 & 0.01579 \\
+platt & test\_ece & 5 & 0.02935 & 0.001009 & 0.02809 & 0.0306 \\
+platt & test\_mean\_prediction & 5 & 0.04248 & 0.001009 & 0.04122 & 0.04373 \\
+constant\_val\_prevalence & test\_brier & 5 & 0.01387 & 0 & 0.01387 & 0.01387 \\
+constant\_val\_prevalence & test\_ece & 5 & 0.03017 & 0 & 0.03017 & 0.03017 \\
+constant\_val\_prevalence & test\_mean\_prediction & 5 & 0.0433 & 0 & 0.0433 & 0.0433 \\
+observed & test\_prevalence & 5 & 0.01313 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

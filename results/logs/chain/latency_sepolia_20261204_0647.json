@@ -1,0 +1,1400 @@
+{
+  "network": "sepolia",
+  "started_utc": "2026-12-04T06:47:31+00:00",
+  "ended_utc": "2026-12-04T07:56:27+00:00",
+  "cycles": 30,
+  "summary": {
+    "set_score": {
+      "n_ok": 30,
+      "n_failed": 0,
+      "median_s": 24.14,
+      "p95_s": 38.62,
+      "max_s": 59.02,
+      "median_gas": 38751.0
+    },
+    "deposit_collateral": {
+      "n_ok": 30,
+      "n_failed": 0,
+      "median_s": 24.255,
+      "p95_s": 38.06,
+      "max_s": 38.51,
+      "median_gas": 268653.0
+    },
+    "borrow": {
+      "n_ok": 30,
+      "n_failed": 0,
+      "median_s": 24.814999999999998,
+      "p95_s": 39.96,
+      "max_s": 46.68,
+      "median_gas": 386357.0
+    },
+    "repay": {
+      "n_ok": 30,
+      "n_failed": 0,
+      "median_s": 24.795,
+      "p95_s": 46.77,
+      "max_s": 46.9,
+      "median_gas": 68041.0
+    },
+    "withdraw_collateral": {
+      "n_ok": 30,
+      "n_failed": 0,
+      "median_s": 25.555,
+      "p95_s": 44.6,
+      "max_s": 52.55,
+      "median_gas": 51519.0
+    }
+  },
+  "records": [
+    {
+      "function": "set_score",
+      "cycle": 1,
+      "ok": true,
+      "seconds": 34.76,
+      "gas": 38751,
+      "block": 12267969,
+      "tx": "0xc2d168238c7271266c66d7998ab0d735d40ea3a37e075689e7d9e739276489f8"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 1,
+      "ok": true,
+      "seconds": 27.92,
+      "gas": 268653,
+      "block": 12267971,
+      "tx": "0xf9f49a5f9f75aa2d8dd7fac70bbbcdbd3b4db29c800d6322a3113cac9205df06"
+    },
+    {
+      "function": "borrow",
+      "cycle": 1,
+      "ok": true,
+      "seconds": 20.27,
+      "gas": 386357,
+      "block": 12267973,
+      "tx": "0x61b3eaf73d4bc1c5b02a814fb672375bcc496f75afc34c49d8d216019d2ed092"
+    },
+    {
+      "function": "repay",
+      "cycle": 1,
+      "ok": true,
+      "seconds": 24.39,
+      "gas": 68041,
+      "block": 12267975,
+      "tx": "0x7737e25d6819ee339b73cb1a2bd3a51e97c9d9c38e9984c4b93e0ef17c58d8bc"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 1,
+      "ok": true,
+      "seconds": 24.04,
+      "gas": 51519,
+      "block": 12267977,
+      "tx": "0x490b00b39e927595f54068dcceedddf52ef81bb2b71ea18f3aea9d7952c1c85c"
+    },
+    {
+      "function": "set_score",
+      "cycle": 2,
+      "ok": true,
+      "seconds": 22.56,
+      "gas": 38751,
+      "block": 12267979,
+      "tx": "0xa7dd41e77d23ca2cd765dc8f934aaf8f8cc25fdd8d5b20808e7e318ad853a257"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 2,
+      "ok": true,
+      "seconds": 25.94,
+      "gas": 268653,
+      "block": 12267981,
+      "tx": "0x1080dec8bb669eb95d3d2210992756a9293ebfd9ec9fd32c096d7ea2cbb4c37b"
+    },
+    {
+      "function": "borrow",
+      "cycle": 2,
+      "ok": true,
+      "seconds": 22.56,
+      "gas": 386357,
+      "block": 12267983,
+      "tx": "0x0eadbff2d92934efd58de16acbe83834617210077f8c7911f6bbdc4ffbc699f6"
+    },
+    {
+      "function": "repay",
+      "cycle": 2,
+      "ok": true,
+      "seconds": 32.03,
+      "gas": 68041,
+      "block": 12267985,
+      "tx": "0x1d14f4504fa9ac8716a8997d561203670a869b857a3886263b45195986edf552"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 2,
+      "ok": true,
+      "seconds": 28.4,
+      "gas": 51519,
+      "block": 12267987,
+      "tx": "0xdd71b51964c88c40a97257a79ccbd24f822d111e7774144870451416d5b11bac"
+    },
+    {
+      "function": "set_score",
+      "cycle": 3,
+      "ok": true,
+      "seconds": 26.23,
+      "gas": 38751,
+      "block": 12267989,
+      "tx": "0x2f0c22a181093d70e20df5844b956dac02ed8cb55c19a79d162b1748b7d99eb8"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 3,
+      "ok": true,
+      "seconds": 23.92,
+      "gas": 268653,
+      "block": 12267991,
+      "tx": "0x5e9214dccd8f704f332632a47ca3bc89a789ad9912dc9545d875a3e7b78cda77"
+    },
+    {
+      "function": "borrow",
+      "cycle": 3,
+      "ok": true,
+      "seconds": 23.17,
+      "gas": 386357,
+      "block": 12267993,
+      "tx": "0x1246025fcd84716c60f8023ca11c000b141028a59ae8c71de231a6c3d9004607"
+    },
+    {
+      "function": "repay",
+      "cycle": 3,
+      "ok": true,
+      "seconds": 24.07,
+      "gas": 68041,
+      "block": 12267995,
+      "tx": "0x7f53e1c948a41a29d8bd21e921ce49d7c883aebafafea3600698c5b918de3b25"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 3,
+      "ok": true,
+      "seconds": 36.05,
+      "gas": 51519,
+      "block": 12267997,
+      "tx": "0xd2b69aa461842128cbd0ca37329f02b9ce5b5130f4eb918d0b67382e98a545b6"
+    },
+    {
+      "function": "set_score",
+      "cycle": 4,
+      "ok": true,
+      "seconds": 25.49,
+      "gas": 38751,
+      "block": 12267999,
+      "tx": "0x3ec95ef2e14c3e48430d5d914f3889accec56e66a3c633550d42f86ed7d2ef66"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 4,
+      "ok": true,
+      "seconds": 22.19,
+      "gas": 268653,
+      "block": 12268001,
+      "tx": "0xd145ac942eee46fe5cd873d1c05595389c780020542991f54834da801d39ff4f"
+    },
+    {
+      "function": "borrow",
+      "cycle": 4,
+      "ok": true,
+      "seconds": 23.61,
+      "gas": 386357,
+      "block": 12268003,
+      "tx": "0x45716e5d8027f65cd614aeb7f9ceade75adb71a3ec840fdc4ff924388282754d"
+    },
+    {
+      "function": "repay",
+      "cycle": 4,
+      "ok": true,
+      "seconds": 22.68,
+      "gas": 68041,
+      "block": 12268005,
+      "tx": "0xc0613786083651e333e11171a144c0cb786ccb99dea917f2013071095ec6a05b"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 4,
+      "ok": true,
+      "seconds": 25.95,
+      "gas": 51519,
+      "block": 12268007,
+      "tx": "0x62e32d723e3169fe438fd4d22f06d55c6669f453594dc8293fcdc8e4cc17d8d3"
+    },
+    {
+      "function": "set_score",
+      "cycle": 5,
+      "ok": true,
+      "seconds": 30.66,
+      "gas": 38751,
+      "block": 12268010,
+      "tx": "0xcac816dc296eae970ce50c609c63270c31a00e971810fb6aeed84b57532f75ba"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 5,
+      "ok": true,
+      "seconds": 30.0,
+      "gas": 268653,
+      "block": 12268012,
+      "tx": "0x052babc867c32691a758bd8db988ae4e37afa228cff0913ab35302a17a319f4c"
+    },
+    {
+      "function": "borrow",
+      "cycle": 5,
+      "ok": true,
+      "seconds": 33.22,
+      "gas": 386357,
+      "block": 12268014,
+      "tx": "0x7c6b9dea1fa2deb06a839bb3e39391818d7be3d6039740166a09994c7edbc982"
+    },
+    {
+      "function": "repay",
+      "cycle": 5,
+      "ok": true,
+      "seconds": 26.34,
+      "gas": 68041,
+      "block": 12268016,
+      "tx": "0x03233eb8f317bdc2236bddd65dc1163109fac09c636ac010b343b2f71db26f0a"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 5,
+      "ok": true,
+      "seconds": 23.67,
+      "gas": 51519,
+      "block": 12268018,
+      "tx": "0x85638f5656e4cec4a12f7596f262d517f763db263e5a2f1e31f04d42d321b19c"
+    },
+    {
+      "function": "set_score",
+      "cycle": 6,
+      "ok": true,
+      "seconds": 23.11,
+      "gas": 38751,
+      "block": 12268020,
+      "tx": "0x00ee4998851272bdef2dc438deafd01022376d7e6ae32cfb57445aae885ff6d1"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 6,
+      "ok": true,
+      "seconds": 23.53,
+      "gas": 268653,
+      "block": 12268022,
+      "tx": "0xd8896326ee57c4956cc856be2d4f9a9904094b2699af4f0d4dd702513b144189"
+    },
+    {
+      "function": "borrow",
+      "cycle": 6,
+      "ok": true,
+      "seconds": 27.27,
+      "gas": 386357,
+      "block": 12268024,
+      "tx": "0x294b39bcb090659c29429778c8ac6cd1d698e33329d89aa3deb90cc5156088c4"
+    },
+    {
+      "function": "repay",
+      "cycle": 6,
+      "ok": true,
+      "seconds": 19.46,
+      "gas": 68041,
+      "block": 12268026,
+      "tx": "0xcc93c055bea8933c2bd654925e8768368169f77c6f794e3ff7cbaf348593536d"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 6,
+      "ok": true,
+      "seconds": 52.55,
+      "gas": 51519,
+      "block": 12268028,
+      "tx": "0x4a14353afe198684de01debbf7c45f7765d113fc391566b8178247459b53bb59"
+    },
+    {
+      "function": "set_score",
+      "cycle": 7,
+      "ok": true,
+      "seconds": 20.39,
+      "gas": 38751,
+      "block": 12268032,
+      "tx": "0xcc0aa7cbac4e80b7271352a30dd71b4420464c5babbab5ed3140530887e8f6d1"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 7,
+      "ok": true,
+      "seconds": 38.06,
+      "gas": 268653,
+      "block": 12268034,
+      "tx": "0xf924ba688daeef7b1c6a4457d28b9ebf1b9850e29df6f473330c1f6937b5e305"
+    },
+    {
+      "function": "borrow",
+      "cycle": 7,
+      "ok": true,
+      "seconds": 24.58,
+      "gas": 386357,
+      "block": 12268036,
+      "tx": "0x083b48b72ae6785e840537fb5fca1cd34fe62472c031d2b64d18b5f83f404801"
+    },
+    {
+      "function": "repay",
+      "cycle": 7,
+      "ok": true,
+      "seconds": 27.42,
+      "gas": 68041,
+      "block": 12268038,
+      "tx": "0x937e866d5ed1bbc743011b8eae48f0d2c05086807a50a85fd5864cbcffa4bdee"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 7,
+      "ok": true,
+      "seconds": 29.27,
+      "gas": 51519,
+      "block": 12268041,
+      "tx": "0x3a62065d28e27c7114386eafd018f5ec9d32218a44f7f67ddc013f5f159e67d6"
+    },
+    {
+      "function": "set_score",
+      "cycle": 8,
+      "ok": true,
+      "seconds": 24.05,
+      "gas": 38751,
+      "block": 12268043,
+      "tx": "0x37aab4816e964cb829c55ec8e1849ef027b83cfa24778f5a317ad79b58581bf2"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 8,
+      "ok": true,
+      "seconds": 22.97,
+      "gas": 268653,
+      "block": 12268045,
+      "tx": "0xb67448a0974506a1e7eb4217585c6be0c4c624a074a2af8f72b4544153d306b4"
+    },
+    {
+      "function": "borrow",
+      "cycle": 8,
+      "ok": true,
+      "seconds": 24.19,
+      "gas": 386357,
+      "block": 12268047,
+      "tx": "0xbbcc12a3c4ca64098f9dfad643ffa74ae198ebcba333cbd0db4b99f052cd62b6"
+    },
+    {
+      "function": "repay",
+      "cycle": 8,
+      "ok": true,
+      "seconds": 31.29,
+      "gas": 68041,
+      "block": 12268049,
+      "tx": "0xb06ad1da86524db7753f2e31bac5eb8ade1678a4af6155c2327cd57c0c5eee32"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 8,
+      "ok": true,
+      "seconds": 29.53,
+      "gas": 51519,
+      "block": 12268052,
+      "tx": "0x7a5ba4389b462143cc95786aeebd622dee89ca183dedde3946025ef0c3175e56"
+    },
+    {
+      "function": "set_score",
+      "cycle": 9,
+      "ok": true,
+      "seconds": 22.48,
+      "gas": 38751,
+      "block": 12268054,
+      "tx": "0xd0eefb2dc9fca278a7ee9d5299ee2125eb1f0190acadd131fcc12ea96b601131"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 9,
+      "ok": true,
+      "seconds": 24.5,
+      "gas": 268653,
+      "block": 12268056,
+      "tx": "0x9494de27c372c7c398692521e719b70fa69e16b1dbb8202b43ec79518678a78e"
+    },
+    {
+      "function": "borrow",
+      "cycle": 9,
+      "ok": true,
+      "seconds": 24.53,
+      "gas": 386357,
+      "block": 12268058,
+      "tx": "0xe4acb533dd0f05405c0725452a304fb6d193a34e8f8653c6227b9f7f395a1747"
+    },
+    {
+      "function": "repay",
+      "cycle": 9,
+      "ok": true,
+      "seconds": 23.12,
+      "gas": 68041,
+      "block": 12268060,
+      "tx": "0x5cffc98be2146c2711ce506307dbdeddbc422a3ead09b92d8e5bf2369b6e6299"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 9,
+      "ok": true,
+      "seconds": 24.88,
+      "gas": 51519,
+      "block": 12268062,
+      "tx": "0xca822073f411a1e67c90cdacd25bf948768ebcdf9c22b21eee43aabc258a4f8e"
+    },
+    {
+      "function": "set_score",
+      "cycle": 10,
+      "ok": true,
+      "seconds": 24.12,
+      "gas": 38751,
+      "block": 12268064,
+      "tx": "0x9a7063488e69b1f0c316b852de30a211488d082b9baeedd2f24d0f15cafa64c4"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 10,
+      "ok": true,
+      "seconds": 35.82,
+      "gas": 268653,
+      "block": 12268066,
+      "tx": "0xcf4b5215fd1c121d9d53cdb72139aa1e14842f7f5c85e3dd65fe17f723e3b91e"
+    },
+    {
+      "function": "borrow",
+      "cycle": 10,
+      "ok": true,
+      "seconds": 39.96,
+      "gas": 386357,
+      "block": 12268068,
+      "tx": "0x9d2143383e41de8acfb07687f3e0574627ec89520d03def4a7f49bdb34671b53"
+    },
+    {
+      "function": "repay",
+      "cycle": 10,
+      "ok": true,
+      "seconds": 22.17,
+      "gas": 68041,
+      "block": 12268070,
+      "tx": "0x747c35732c5b68cde963356978ba5e0b2ab235b35b2eed9a3cae33d6c36cdae5"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 10,
+      "ok": true,
+      "seconds": 19.16,
+      "gas": 51519,
+      "block": 12268072,
+      "tx": "0x6f073038293f3b7b9f054a89cdda2e4e792e65fdca73ae44b41062fa4aae1abe"
+    },
+    {
+      "function": "set_score",
+      "cycle": 11,
+      "ok": true,
+      "seconds": 29.57,
+      "gas": 38751,
+      "block": 12268074,
+      "tx": "0x70032bbc3aa140a4c7f32564950856cce4f560cae3c3a8d8b6799a24db9bd55d"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 11,
+      "ok": true,
+      "seconds": 24.91,
+      "gas": 268653,
+      "block": 12268076,
+      "tx": "0x66142fa6f9964a1803c1188cbf7943f46bf9f4720d3974af1399ffde63533828"
+    },
+    {
+      "function": "borrow",
+      "cycle": 11,
+      "ok": true,
+      "seconds": 19.11,
+      "gas": 386357,
+      "block": 12268078,
+      "tx": "0x8848706d69d0a13ac726b632fc1e7595803c98f04a3fd58cf0f7d2eac6c9ed7d"
+    },
+    {
+      "function": "repay",
+      "cycle": 11,
+      "ok": true,
+      "seconds": 24.96,
+      "gas": 68041,
+      "block": 12268080,
+      "tx": "0x11c5c8d413015270a66035878a41ff18507bda1a84ecf26459cdbfa518058a64"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 11,
+      "ok": true,
+      "seconds": 29.08,
+      "gas": 51519,
+      "block": 12268082,
+      "tx": "0xf73ec36e93f2df6d119daf77361bead09fa062fb3e21ed79075ec622dfab23a3"
+    },
+    {
+      "function": "set_score",
+      "cycle": 12,
+      "ok": true,
+      "seconds": 34.02,
+      "gas": 38751,
+      "block": 12268084,
+      "tx": "0x66d968faa14e65c82d392f893f56a86a0c434c93f95e3c457c02850e2b43e4b8"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 12,
+      "ok": true,
+      "seconds": 23.84,
+      "gas": 268653,
+      "block": 12268086,
+      "tx": "0x85f6a809fb9f2a5e2edb25dec564d2b1b7dcd2291a93d24b5a2e68ceb2d14094"
+    },
+    {
+      "function": "borrow",
+      "cycle": 12,
+      "ok": true,
+      "seconds": 38.01,
+      "gas": 386357,
+      "block": 12268088,
+      "tx": "0x0712b4b54381a135bab39f62ec0b1e4bd5b9af1b73164421db4d6e99846df61d"
+    },
+    {
+      "function": "repay",
+      "cycle": 12,
+      "ok": true,
+      "seconds": 46.9,
+      "gas": 68041,
+      "block": 12268091,
+      "tx": "0x50fa258afb08d08106c54337a9c37cf640981dbd82d3634c98de523269bb10e9"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 12,
+      "ok": true,
+      "seconds": 24.12,
+      "gas": 51519,
+      "block": 12268093,
+      "tx": "0xf0b49455e8b35499f18c2ab77b49191f9af5b6858bca3d1b0105b69c7f7da623"
+    },
+    {
+      "function": "set_score",
+      "cycle": 13,
+      "ok": true,
+      "seconds": 23.44,
+      "gas": 38751,
+      "block": 12268095,
+      "tx": "0x5f62942b16fdec6e166c620aba1b833db0119ba93338adc52d4ea21d30f3acf2"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 13,
+      "ok": true,
+      "seconds": 35.37,
+      "gas": 268653,
+      "block": 12268098,
+      "tx": "0xf46109eb974bff29b171beb89062b7a69b45da645da5bffdebdaa54510f2c46f"
+    },
+    {
+      "function": "borrow",
+      "cycle": 13,
+      "ok": true,
+      "seconds": 33.06,
+      "gas": 386357,
+      "block": 12268100,
+      "tx": "0x6ae1ef98db9f69bd483b1b88783cc9c3143ba4fd13647bb4a64eb0e11d501ae3"
+    },
+    {
+      "function": "repay",
+      "cycle": 13,
+      "ok": true,
+      "seconds": 26.49,
+      "gas": 68041,
+      "block": 12268102,
+      "tx": "0x98fa4e0cefc7ab46fd3ac13f0402867f0e158286532819fbe458302ac85ab0aa"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 13,
+      "ok": true,
+      "seconds": 25.16,
+      "gas": 51519,
+      "block": 12268104,
+      "tx": "0x2cd82039ba088cd5b59ffe655ed9eb071db25d6b22c75e6a429e029856e31f51"
+    },
+    {
+      "function": "set_score",
+      "cycle": 14,
+      "ok": true,
+      "seconds": 35.66,
+      "gas": 38751,
+      "block": 12268106,
+      "tx": "0x2a16dbec4db2699ddb896620f1d4dc425173523ca60ded22a4ebfc21a13c54e2"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 14,
+      "ok": true,
+      "seconds": 22.36,
+      "gas": 268653,
+      "block": 12268108,
+      "tx": "0xb19168cf6c4cc0b82745f8768c63c6e5f99e3fc7e6ccbb4775839c880713173f"
+    },
+    {
+      "function": "borrow",
+      "cycle": 14,
+      "ok": true,
+      "seconds": 26.76,
+      "gas": 386357,
+      "block": 12268110,
+      "tx": "0xf0c8d0cb7eb077de68bab5da63020bc7967395cc8e04247b4569557ccebe2f72"
+    },
+    {
+      "function": "repay",
+      "cycle": 14,
+      "ok": true,
+      "seconds": 21.36,
+      "gas": 68041,
+      "block": 12268112,
+      "tx": "0x5101d88705439f95aad7a669ab65b40a8370e577cacaa5c24d20de8527828530"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 14,
+      "ok": true,
+      "seconds": 35.37,
+      "gas": 51519,
+      "block": 12268114,
+      "tx": "0x36f04f15714ccf5f6428342d061978d8cbcf3a42d1d5080146ddfd2281aae3fd"
+    },
+    {
+      "function": "set_score",
+      "cycle": 15,
+      "ok": true,
+      "seconds": 23.77,
+      "gas": 38751,
+      "block": 12268116,
+      "tx": "0x55895282b7b5fea9cee66691aa5ee3b6531561a62ca2fa0d53d1847979b22cae"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 15,
+      "ok": true,
+      "seconds": 23.11,
+      "gas": 268653,
+      "block": 12268118,
+      "tx": "0xb701cfd44295f04f532a30907049b127749734ab73f9f7c980cdb86bb1ce6e4a"
+    },
+    {
+      "function": "borrow",
+      "cycle": 15,
+      "ok": true,
+      "seconds": 24.46,
+      "gas": 386357,
+      "block": 12268120,
+      "tx": "0xd69b670c303d4162f69fd51575a85ec351f231c25610830aff2d4d9a15403857"
+    },
+    {
+      "function": "repay",
+      "cycle": 15,
+      "ok": true,
+      "seconds": 24.89,
+      "gas": 68041,
+      "block": 12268122,
+      "tx": "0xd66669c20b77cd555b1a68af4808ff6bbbfadbc987b9a0db6dd8b7f5ebf4e8bd"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 15,
+      "ok": true,
+      "seconds": 22.83,
+      "gas": 51519,
+      "block": 12268124,
+      "tx": "0xc1bd6dfd17cb4390ec09f32500b477240c4ae40b38ccea74b17ef42de5dca193"
+    },
+    {
+      "function": "set_score",
+      "cycle": 16,
+      "ok": true,
+      "seconds": 38.62,
+      "gas": 38751,
+      "block": 12268126,
+      "tx": "0xafa3338398c41b10f4dbfcff15b98f74b122a253378170a317c8128d68a685bf"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 16,
+      "ok": true,
+      "seconds": 21.85,
+      "gas": 268653,
+      "block": 12268128,
+      "tx": "0x7f66b3e86f2e088076286f1c6339c4e872bb727507c9810d6e97f41f5e2b0420"
+    },
+    {
+      "function": "borrow",
+      "cycle": 16,
+      "ok": true,
+      "seconds": 23.85,
+      "gas": 386357,
+      "block": 12268130,
+      "tx": "0xbeca04c87b6b05368bf6118d022260600047a185589d61438e67aa8ef8c9f0b3"
+    },
+    {
+      "function": "repay",
+      "cycle": 16,
+      "ok": true,
+      "seconds": 24.26,
+      "gas": 68041,
+      "block": 12268132,
+      "tx": "0xa4080ed2d2922e832682b336f938b5c3568f5c0404185c4b0372b98ec7cca1a0"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 16,
+      "ok": true,
+      "seconds": 23.37,
+      "gas": 51519,
+      "block": 12268134,
+      "tx": "0xc1cb2532f3f0ed75d7cd7fef4e8c340323ed259e2caf8d2b7f8c31516c9e602e"
+    },
+    {
+      "function": "set_score",
+      "cycle": 17,
+      "ok": true,
+      "seconds": 23.74,
+      "gas": 38751,
+      "block": 12268136,
+      "tx": "0x13c5524a7a707306f8a23d09b65d6ad8d37939bb59952face4cd9313c450bbb5"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 17,
+      "ok": true,
+      "seconds": 24.4,
+      "gas": 268653,
+      "block": 12268138,
+      "tx": "0xa0f45a8fcc323db6b626e4194b1933be2d8105acea2e6c0cfa3d09c15062c75d"
+    },
+    {
+      "function": "borrow",
+      "cycle": 17,
+      "ok": true,
+      "seconds": 25.05,
+      "gas": 386357,
+      "block": 12268140,
+      "tx": "0xc21fa607707ca6e466ed024118a9315950143448ddb84b41b9f5f9fec12a02b6"
+    },
+    {
+      "function": "repay",
+      "cycle": 17,
+      "ok": true,
+      "seconds": 23.79,
+      "gas": 68041,
+      "block": 12268142,
+      "tx": "0xeb3479f53c9a82393da4ca5cb65c5df8f862fe44c8e85d22b301b5e8b7345181"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 17,
+      "ok": true,
+      "seconds": 38.98,
+      "gas": 51519,
+      "block": 12268144,
+      "tx": "0x18cf9dad2d522033f4f787d3c46d2df6f93188c0a2043930402702b3dd0641c1"
+    },
+    {
+      "function": "set_score",
+      "cycle": 18,
+      "ok": true,
+      "seconds": 32.27,
+      "gas": 38751,
+      "block": 12268146,
+      "tx": "0xba1ec26b4e182b78072ca7149702857afa7b3679e945102c99a9c7e32a58d271"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 18,
+      "ok": true,
+      "seconds": 24.06,
+      "gas": 268653,
+      "block": 12268148,
+      "tx": "0xac553b45cbf0812f112a8c69f95453525ff1477305e5835be83eab908f3212e4"
+    },
+    {
+      "function": "borrow",
+      "cycle": 18,
+      "ok": true,
+      "seconds": 24.02,
+      "gas": 386357,
+      "block": 12268150,
+      "tx": "0xf40a3abd76227500f12024d5ac1ed46ebaafeb8cd4a5d3ba097b5445725db255"
+    },
+    {
+      "function": "repay",
+      "cycle": 18,
+      "ok": true,
+      "seconds": 24.58,
+      "gas": 68041,
+      "block": 12268152,
+      "tx": "0x420d5b1a8aa79a2089c18584dde1b4b76a9ce2ee36465cbac1d77087704e221b"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 18,
+      "ok": true,
+      "seconds": 22.66,
+      "gas": 51519,
+      "block": 12268154,
+      "tx": "0xb3569e0c08b452b67d84389dd7c667a0c6bfe4d6cd4cd0f4897cfe8e9c2fd00e"
+    },
+    {
+      "function": "set_score",
+      "cycle": 19,
+      "ok": true,
+      "seconds": 24.9,
+      "gas": 38751,
+      "block": 12268156,
+      "tx": "0xe8f4dd9462d0bc71bce4d55c17b1a198592d9e3c32ba515611304c073698d569"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 19,
+      "ok": true,
+      "seconds": 38.51,
+      "gas": 268653,
+      "block": 12268158,
+      "tx": "0x4f7a0cd3e6466e982b5656c0475ce4275977af828a908c0bbab1846d27210e3e"
+    },
+    {
+      "function": "borrow",
+      "cycle": 19,
+      "ok": true,
+      "seconds": 25.95,
+      "gas": 386357,
+      "block": 12268160,
+      "tx": "0xb881be10173f84fea9587d5295922f1565eff380dd00414612e70dd54fa8b2cb"
+    },
+    {
+      "function": "repay",
+      "cycle": 19,
+      "ok": true,
+      "seconds": 22.57,
+      "gas": 68041,
+      "block": 12268162,
+      "tx": "0xb9ea9b432118b57fc4edec2761efa16dee6bcc6fe1aa2e58bb25710fcd445658"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 19,
+      "ok": true,
+      "seconds": 23.79,
+      "gas": 51519,
+      "block": 12268164,
+      "tx": "0xad2d87a66c9571d2a7a1d1da2dad76b266dfad29396a642410472d8707aa19aa"
+    },
+    {
+      "function": "set_score",
+      "cycle": 20,
+      "ok": true,
+      "seconds": 24.16,
+      "gas": 38751,
+      "block": 12268166,
+      "tx": "0xe42b0aba2f319e59b7e758cef0573f146e4d22df151be2692ffc6e1a908605d3"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 20,
+      "ok": true,
+      "seconds": 24.11,
+      "gas": 268653,
+      "block": 12268168,
+      "tx": "0x36e958fe030bb4b43a8ef838f799234c1b37397b87a6e277dc87a91a7d65ef91"
+    },
+    {
+      "function": "borrow",
+      "cycle": 20,
+      "ok": true,
+      "seconds": 22.52,
+      "gas": 386357,
+      "block": 12268170,
+      "tx": "0xe377a3ee00f68fdc5fad2cc6e725426081a83a447ca85ea590641c0c077d02e1"
+    },
+    {
+      "function": "repay",
+      "cycle": 20,
+      "ok": true,
+      "seconds": 24.59,
+      "gas": 68041,
+      "block": 12268172,
+      "tx": "0xa5f77cd7929551192baab818e7a7042476912be7b3b840dd8a21a1b04edb1409"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 20,
+      "ok": true,
+      "seconds": 23.72,
+      "gas": 51519,
+      "block": 12268174,
+      "tx": "0xb09e2df2005e21443e1387dc05c94a716e6cbd37706896966ffbc1b2facbab5f"
+    },
+    {
+      "function": "set_score",
+      "cycle": 21,
+      "ok": true,
+      "seconds": 25.65,
+      "gas": 38751,
+      "block": 12268176,
+      "tx": "0xbd029335963e44a1980ff42c15bdfc1de81bc0081d2bf74401ec82caf26a0a90"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 21,
+      "ok": true,
+      "seconds": 21.65,
+      "gas": 268653,
+      "block": 12268178,
+      "tx": "0xaf50cb10473e64badec7c3aba78f150aadb9962c9dd9a59457882fea2e7db0f1"
+    },
+    {
+      "function": "borrow",
+      "cycle": 21,
+      "ok": true,
+      "seconds": 27.2,
+      "gas": 386357,
+      "block": 12268180,
+      "tx": "0x10468491ff0315ca04bfb2c8097b4d16f1f1d73b3f883887703f8e24fafcd3ff"
+    },
+    {
+      "function": "repay",
+      "cycle": 21,
+      "ok": true,
+      "seconds": 32.87,
+      "gas": 68041,
+      "block": 12268182,
+      "tx": "0xe489871142d7d9dec6bb70612328acbb2923c65cbafc97d05e0d3dff742fdef5"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 21,
+      "ok": true,
+      "seconds": 24.46,
+      "gas": 51519,
+      "block": 12268184,
+      "tx": "0x6dce0cf1183d1da16ed4e126aa8cc74e8809e6e7e8ca874aca1d71a584e3b6cb"
+    },
+    {
+      "function": "set_score",
+      "cycle": 22,
+      "ok": true,
+      "seconds": 22.14,
+      "gas": 38751,
+      "block": 12268186,
+      "tx": "0x393c28b44278ee8b2088462e5f2f1d07b1dcc557513d69a59e0db218a7b2aa18"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 22,
+      "ok": true,
+      "seconds": 25.5,
+      "gas": 268653,
+      "block": 12268188,
+      "tx": "0x8fdee77edcae70ef2bf1793707149bfdae44cd71c5530bea68b99300c162db39"
+    },
+    {
+      "function": "borrow",
+      "cycle": 22,
+      "ok": true,
+      "seconds": 31.71,
+      "gas": 386357,
+      "block": 12268191,
+      "tx": "0x2474d1bc56c836bd8ee6cc891375526ff966f6ef8cb49d223532bbc262f6b28f"
+    },
+    {
+      "function": "repay",
+      "cycle": 22,
+      "ok": true,
+      "seconds": 29.2,
+      "gas": 68041,
+      "block": 12268193,
+      "tx": "0x8cd5d85011522246e9313c512975e30c724a5639b66b18aae406883e46abc3df"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 22,
+      "ok": true,
+      "seconds": 23.02,
+      "gas": 51519,
+      "block": 12268195,
+      "tx": "0x95dc624312bf67e6b112124aabc29f50de48caea8d52226c88bff19e5e7d6e89"
+    },
+    {
+      "function": "set_score",
+      "cycle": 23,
+      "ok": true,
+      "seconds": 23.98,
+      "gas": 38751,
+      "block": 12268197,
+      "tx": "0xacdecd1548cf230cef7441654d827343e2aaa49ca119ff995f216d74a8cafb74"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 23,
+      "ok": true,
+      "seconds": 24.52,
+      "gas": 268653,
+      "block": 12268199,
+      "tx": "0x55cd9369ab0157ffe37a9fe5352ddb5f9a7431755e9b5bab9ccf9db2b8a5669a"
+    },
+    {
+      "function": "borrow",
+      "cycle": 23,
+      "ok": true,
+      "seconds": 20.78,
+      "gas": 386357,
+      "block": 12268201,
+      "tx": "0xb7d0496d728f21595530a1769115c883c96d9276f4c2df050869535cb0e6dd1b"
+    },
+    {
+      "function": "repay",
+      "cycle": 23,
+      "ok": true,
+      "seconds": 39.1,
+      "gas": 68041,
+      "block": 12268203,
+      "tx": "0xe6725a8935e81d50d88c3578b60e166c7db20100cf83eac539c520b2a06e420a"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 23,
+      "ok": true,
+      "seconds": 38.35,
+      "gas": 51519,
+      "block": 12268206,
+      "tx": "0x2fef8067e9d5dd81d7fd21ea9b4107042c4078e09c782d8438f6f18a4cb3a771"
+    },
+    {
+      "function": "set_score",
+      "cycle": 24,
+      "ok": true,
+      "seconds": 59.02,
+      "gas": 38751,
+      "block": 12268209,
+      "tx": "0x628b981463d86b479f692300d40e4732ded1efa29e7b5ca288f4e61646b5d4bf"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 24,
+      "ok": true,
+      "seconds": 22.78,
+      "gas": 268653,
+      "block": 12268211,
+      "tx": "0x75bc48f6b9b82b9353ddae8b6aed8719102ca23284fe6f143f7a4729217f83e7"
+    },
+    {
+      "function": "borrow",
+      "cycle": 24,
+      "ok": true,
+      "seconds": 24.36,
+      "gas": 386357,
+      "block": 12268213,
+      "tx": "0x67bc56f6a08a5368ffc8dc5fb83029b75b059c7238004867bddd7ce7d4a0fc62"
+    },
+    {
+      "function": "repay",
+      "cycle": 24,
+      "ok": true,
+      "seconds": 33.94,
+      "gas": 68041,
+      "block": 12268215,
+      "tx": "0x82e59289dc33f779cfc2eeb8da55ba28c5be72a68a5371904e1fbd7aaa98b250"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 24,
+      "ok": true,
+      "seconds": 26.24,
+      "gas": 51519,
+      "block": 12268217,
+      "tx": "0xaf57a94cc98fe46c246a9149898df932efdd4072e0fe079840b0a8c0ffe081e7"
+    },
+    {
+      "function": "set_score",
+      "cycle": 25,
+      "ok": true,
+      "seconds": 22.57,
+      "gas": 38751,
+      "block": 12268219,
+      "tx": "0xbd45c8a0afdaa758645c916fe223bb7e922c53bd72f3b1d37a8bc199334f910d"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 25,
+      "ok": true,
+      "seconds": 35.28,
+      "gas": 268653,
+      "block": 12268221,
+      "tx": "0x505925ca45a0d575121719a591083097946b33da6daf772150fd280768ede7aa"
+    },
+    {
+      "function": "borrow",
+      "cycle": 25,
+      "ok": true,
+      "seconds": 39.18,
+      "gas": 386357,
+      "block": 12268223,
+      "tx": "0xe086584c7cb6b515e1c645617720362289b155049d710489ddf0a00f31406b50"
+    },
+    {
+      "function": "repay",
+      "cycle": 25,
+      "ok": true,
+      "seconds": 46.77,
+      "gas": 68041,
+      "block": 12268226,
+      "tx": "0x8358a65a4d7129cdfa4708f9435da564cabedb6884dec43804b0dd4bfd8b0782"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 25,
+      "ok": true,
+      "seconds": 23.3,
+      "gas": 51519,
+      "block": 12268228,
+      "tx": "0x7d05898d8eaa0675613573515b02f2bafaa0effa52b80374e59efebd2b84384c"
+    },
+    {
+      "function": "set_score",
+      "cycle": 26,
+      "ok": true,
+      "seconds": 32.99,
+      "gas": 38751,
+      "block": 12268230,
+      "tx": "0xf945ccde7280f8de6c5764eb7bd6dee970a2e09dfd17c25f15f897c6f96f0d69"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 26,
+      "ok": true,
+      "seconds": 28.19,
+      "gas": 268653,
+      "block": 12268232,
+      "tx": "0x1c336ba549b074fce25605aba90d238e03171c933532edbd76a1ba15ab7b54bb"
+    },
+    {
+      "function": "borrow",
+      "cycle": 26,
+      "ok": true,
+      "seconds": 34.77,
+      "gas": 386357,
+      "block": 12268234,
+      "tx": "0x72d9fe58d361552898112d63c647b46af61704183d2874e9729444118b1e5814"
+    },
+    {
+      "function": "repay",
+      "cycle": 26,
+      "ok": true,
+      "seconds": 25.18,
+      "gas": 68041,
+      "block": 12268236,
+      "tx": "0x6dae36eceec1c2206a67cabe0494ad6923865cfaa4669ce6a818675dc0b8fb81"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 26,
+      "ok": true,
+      "seconds": 22.67,
+      "gas": 51519,
+      "block": 12268238,
+      "tx": "0x86b16cd002a078a77278a4f2d42c4a2b619f71d760fb5247687086ca6edafb4c"
+    },
+    {
+      "function": "set_score",
+      "cycle": 27,
+      "ok": true,
+      "seconds": 23.95,
+      "gas": 38751,
+      "block": 12268240,
+      "tx": "0xa457f2828627152f4d1d4b38edd512d758c7d570886890c3cdbcfd0e491993ee"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 27,
+      "ok": true,
+      "seconds": 22.54,
+      "gas": 268653,
+      "block": 12268242,
+      "tx": "0x89d46ece8c2a30204921d5d1f6e2b759ecca87538394c2b375f66d7d1dcdc078"
+    },
+    {
+      "function": "borrow",
+      "cycle": 27,
+      "ok": true,
+      "seconds": 26.61,
+      "gas": 386357,
+      "block": 12268244,
+      "tx": "0xa99d0741650de15911fff141bfc863b1f5da135005b0f925ec768a25db0c75c0"
+    },
+    {
+      "function": "repay",
+      "cycle": 27,
+      "ok": true,
+      "seconds": 23.25,
+      "gas": 68041,
+      "block": 12268246,
+      "tx": "0x7241b94dbe47761389042d8b7b081efe5ac088cccedb9afc4191e09c397cc35e"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 27,
+      "ok": true,
+      "seconds": 38.36,
+      "gas": 51519,
+      "block": 12268249,
+      "tx": "0x7e2ec1e602e765e4dbe75997c3de7dd56979d1e4ab7fa8e0ca987357eea3538e"
+    },
+    {
+      "function": "set_score",
+      "cycle": 28,
+      "ok": true,
+      "seconds": 23.04,
+      "gas": 38751,
+      "block": 12268251,
+      "tx": "0x5e5f1f66dc3467047f3271cab2d79d92c285a0e7b11afa4b715ac66aef441290"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 28,
+      "ok": true,
+      "seconds": 25.22,
+      "gas": 268653,
+      "block": 12268253,
+      "tx": "0x8e1881aeaf74411b9c6ca3ce33988ec11b19659a7833ba485fc60794b99ba554"
+    },
+    {
+      "function": "borrow",
+      "cycle": 28,
+      "ok": true,
+      "seconds": 36.09,
+      "gas": 386357,
+      "block": 12268255,
+      "tx": "0x4c7f7711f877071bdd82667dc16cbc295489caec560df60af7fd17ed2e2e5872"
+    },
+    {
+      "function": "repay",
+      "cycle": 28,
+      "ok": true,
+      "seconds": 31.82,
+      "gas": 68041,
+      "block": 12268257,
+      "tx": "0x5d59bacf2838aff3e8a80232753c9539822a0ea4a6667332e1cc0eb20b54e9ff"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 28,
+      "ok": true,
+      "seconds": 26.04,
+      "gas": 51519,
+      "block": 12268259,
+      "tx": "0x53c5e7d4a990c131ba8f141310b8f83dcfab69ea665cf1252a89b493756403d1"
+    },
+    {
+      "function": "set_score",
+      "cycle": 29,
+      "ok": true,
+      "seconds": 25.04,
+      "gas": 38751,
+      "block": 12268261,
+      "tx": "0xaf7fe5d67e6c342ca78d7b3795f830a278ed523b22f1827e945cb491594661b5"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 29,
+      "ok": true,
+      "seconds": 23.65,
+      "gas": 268653,
+      "block": 12268263,
+      "tx": "0xa08e909aed878b858e90f6cfada0ce6c1eb98b61e339661cff62d3b2fcb83eb3"
+    },
+    {
+      "function": "borrow",
+      "cycle": 29,
+      "ok": true,
+      "seconds": 22.22,
+      "gas": 386357,
+      "block": 12268265,
+      "tx": "0xdd784d0cc8fc439db21f179c7b5b4e62a11dc3e1d9d501e18d2073436aeefebd"
+    },
+    {
+      "function": "repay",
+      "cycle": 29,
+      "ok": true,
+      "seconds": 24.26,
+      "gas": 68041,
+      "block": 12268267,
+      "tx": "0x8274976b550290911c49b5c48751ace556a97f4ff8a1c630553d43d73886721b"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 29,
+      "ok": true,
+      "seconds": 26.23,
+      "gas": 51519,
+      "block": 12268269,
+      "tx": "0x4ddfaaa05ee46a188639af8a179656cd25f7406629722fefdac95af6075e0bbc"
+    },
+    {
+      "function": "set_score",
+      "cycle": 30,
+      "ok": true,
+      "seconds": 23.2,
+      "gas": 38751,
+      "block": 12268271,
+      "tx": "0x7f33c70ceec603918fed4e6d1f547a08008c266cf4723a8a3cb1f3e28cdc7fc2"
+    },
+    {
+      "function": "deposit_collateral",
+      "cycle": 30,
+      "ok": true,
+      "seconds": 23.9,
+      "gas": 268653,
+      "block": 12268273,
+      "tx": "0xc00d2c37a8e47ee3d0ba12091edcb82e202496d3db70a6315f8616a26e035224"
+    },
+    {
+      "function": "borrow",
+      "cycle": 30,
+      "ok": true,
+      "seconds": 46.68,
+      "gas": 386357,
+      "block": 12268275,
+      "tx": "0x31622b81672e76debcb62a7b96aafc98c505f128b054eca0368a777057f28224"
+    },
+    {
+      "function": "repay",
+      "cycle": 30,
+      "ok": true,
+      "seconds": 24.7,
+      "gas": 68041,
+      "block": 12268277,
+      "tx": "0x7da2f40b90f44aec3846125583901a4b76a1ba5df5be37119e0fea25f4f26540"
+    },
+    {
+      "function": "withdraw_collateral",
+      "cycle": 30,
+      "ok": true,
+      "seconds": 44.6,
+      "gas": 51519,
+      "block": 12268280,
+      "tx": "0xad377d60bbbe8cc79267df272c160e27db743c4b6efcc4e3ddbcadaeb6ae68c1"
+    }
+  ]
+}

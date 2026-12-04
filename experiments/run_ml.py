@@ -34,7 +34,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from config import CONFIG  # noqa: E402
 from sim_policy import shocks  # noqa: E402
 from step2_prepare import INTERIM, NON_FEATURES  # noqa: E402
-from step3_train import LR_PARAMS, xgb  # noqa: E402
+from step3_train import LR_PARAMS, bootstrap_auc, xgb  # noqa: E402
 from step5_tiers import aggregate_wallets, assign, fixed_thresholds  # noqa: E402
 
 RAW = ROOT / "results" / "raw"
@@ -190,6 +190,11 @@ def main():
         for metric, value in vals.items():
             sink.add(stem, scenario, hyp, method, seed, metric, value,
                      split="val" if metric.startswith(("val_roc", "val_pr")) else "test")
+        if method.endswith("_LR"):                     # deterministic fit: spread from 1,000 test bootstrap draws
+            boot = bootstrap_auc(y["test"], scores["test"], seed)
+            sink.add(stem, scenario, hyp, method, seed, "test_roc_auc_bootstrap_sd", boot["sd"])
+            sink.add(stem, scenario, hyp, method, seed, "test_roc_auc_bootstrap_ci_low", boot["ci95"][0])
+            sink.add(stem, scenario, hyp, method, seed, "test_roc_auc_bootstrap_ci_high", boot["ci95"][1])
         if method in ("O_XGB", "B_XGB_noPCA"):         # T2-01 = drift filter removed, same fits
             for metric in ("test_roc_auc", "val_test_gap", "test_pr_auc"):
                 sink.add("T2-01_runs", "T2-01", "H1", method, seed, metric, vals[metric])

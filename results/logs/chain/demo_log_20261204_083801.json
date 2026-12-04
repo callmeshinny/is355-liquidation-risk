@@ -1,0 +1,55 @@
+{
+  "saved_utc": "20261204_083801",
+  "log": [
+    {
+      "action": "set_price 1.00",
+      "block": 230,
+      "gas": 25087,
+      "events": "PriceUpdated(price=1000000000000000000)"
+    },
+    {
+      "action": "set_score B",
+      "block": 231,
+      "gas": 94739,
+      "events": "ScoreUpdated(wallet=0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC, tier=2, version=1)"
+    },
+    {
+      "action": "deposit 150.0",
+      "block": 232,
+      "gas": 83813,
+      "events": "Transfer(sender=0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC, receiver=0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9, amount=150000000000000000000); CollateralDeposited(wallet=0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC, amount=150000000000000000000)"
+    },
+    {
+      "action": "borrow 100.0",
+      "block": 233,
+      "gas": 119897,
+      "events": "Transfer(sender=0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9, receiver=0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC, amount=100000000000000000000); Borrowed(wallet=0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC, amount=100000000000000000000, tier=2)"
+    },
+    {
+      "action": "set_price 0.75",
+      "block": 234,
+      "gas": 27887,
+      "events": "PriceUpdated(price=750000000000000000)"
+    },
+    {
+      "action": "liquidate",
+      "block": 235,
+      "gas": 96682,
+      "events": "Transfer(sender=0x90F79bf6EB2c4f870365E785982E1f101E93b906, receiver=0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9, amount=50000000000000000000); Transfer(sender=0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9, receiver=0x90F79bf6EB2c4f870365E785982E1f101E93b906, amount=70000000000000000000); Liquidated(wallet=0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC, liquidator=0x90F79bf6EB2c4f870365E785982E1f101E93b906, repaid=50000000000000000000, seized=70000000000000000000)",
+      "check": {
+        "repaid_event": 50.0,
+        "debt_change": 50.0,
+        "seized_event": 70.0,
+        "collateral_change": 70.0,
+        "expected_seized": 70.0
+      }
+    }
+  ],
+  "check": {
+    "repaid_event": 50.0,
+    "debt_change": 50.0,
+    "seized_event": 70.0,
+    "collateral_change": 70.0,
+    "expected_seized": 70.0
+  }
+}

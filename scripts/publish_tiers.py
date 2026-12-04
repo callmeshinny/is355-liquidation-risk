@@ -82,5 +82,9 @@ def main():
     out = Path(f"results/runs/publish_{network_name()}.json")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, indent=2, default=str) + "\n")
+    # one file per run as well, so repeated fresh runs (T6-01: 3 runs) are all kept
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    Path(f"results/runs/publish_{network_name()}_{stamp}.json").write_text(
+        json.dumps(report, indent=2, default=str) + "\n")
     print(f"T6-01 {'PASS' if checks['pass'] else 'FAIL'}: hash match {checks['hash_matches']}, "
           f"{checks['wallets_matching']}/{len(rows)} tiers match. Saved {out}")

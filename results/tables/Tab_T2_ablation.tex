@@ -1,0 +1,22 @@
+\begin{table}
+\caption{T2: each variant minus the full method O\_XGB on matched seeds (95\% t CI)}
+\label{tab:Tab_T2_ablation}
+\begin{tabular}{lllrrrrrrrrrr}
+\toprule
+scenario & variant & metric & n\_features & n\_pairs & mean\_diff & sd\_diff & ci95\_low & ci95\_high & p\_ttest & wins & losses & p\_holm \\
+\midrule
+T2-01 & XGB all feat. & test\_roc\_auc & 147 & 7 & 0.001549 & 0.007313 & -0.005214 & 0.008312 & 0.5954 & 5 & 2 & 1 \\
+T2-01 & XGB all feat. & val\_test\_gap & 147 & 7 & 0.03108 & 0.02143 & 0.01126 & 0.05091 & 0.008585 & 7 & 0 & 0.08585 \\
+T2-02 & ours + PCA & test\_roc\_auc & 101 & 5 & -0.09597 & 0.007701 & -0.1055 & -0.08641 & 9.864e-06 & 0 & 5 & 0.0001184 \\
+T2-02 & ours + PCA & val\_test\_gap & 101 & 5 & -0.01137 & 0.01811 & -0.03386 & 0.01113 & 0.2333 & 2 & 3 & 1 \\
+T2-04 & KS 0.10 & test\_roc\_auc & 85 & 5 & -0.0001787 & 0.002784 & -0.003635 & 0.003278 & 0.8928 & 1 & 4 & 1 \\
+T2-04 & KS 0.10 & val\_test\_gap & 85 & 5 & 0.00146 & 0.01995 & -0.02331 & 0.02623 & 0.8779 & 2 & 3 & 1 \\
+T2-04 & KS 0.20 & test\_roc\_auc & 102 & 5 & -0.006612 & 0.005483 & -0.01342 & 0.000197 & 0.05431 & 1 & 4 & 0.4345 \\
+T2-04 & KS 0.20 & val\_test\_gap & 102 & 5 & -0.001821 & 0.01138 & -0.01595 & 0.01231 & 0.7385 & 3 & 2 & 1 \\
+T2-04 & KS 0.30 & test\_roc\_auc & 104 & 5 & -0.007584 & 0.009174 & -0.01898 & 0.003807 & 0.1382 & 1 & 4 & 0.9676 \\
+T2-04 & KS 0.30 & val\_test\_gap & 104 & 5 & 0.01087 & 0.01708 & -0.01033 & 0.03208 & 0.2277 & 4 & 1 & 1 \\
+T2-06 & ours - calendar & test\_roc\_auc & 86 & 5 & 0.007034 & 0.005294 & 0.0004612 & 0.01361 & 0.04109 & 4 & 1 & 0.3698 \\
+T2-06 & ours - calendar & val\_test\_gap & 86 & 5 & 0.06097 & 0.01097 & 0.04736 & 0.07459 & 0.0002406 & 5 & 0 & 0.002646 \\
+\bottomrule
+\end{tabular}
+\end{table}

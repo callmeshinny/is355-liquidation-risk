@@ -1,0 +1,135 @@
+{
+  "network": "sepolia",
+  "windows": [
+    "2026-12-04T05:32:52+00:00",
+    "2026-12-04T06:47:31+00:00"
+  ],
+  "per_window": {
+    "2026-12-04T05:32:52+00:00": {
+      "set_score": {
+        "n_ok": 15,
+        "n_failed": 0,
+        "median_s": 25.3,
+        "p95_s": 29.38,
+        "max_s": 35.83,
+        "median_gas": 38751
+      },
+      "deposit_collateral": {
+        "n_ok": 14,
+        "n_failed": 1,
+        "median_s": 28.055,
+        "p95_s": 60.55,
+        "max_s": 60.61,
+        "median_gas": 268653.0
+      },
+      "borrow": {
+        "n_ok": 13,
+        "n_failed": 2,
+        "median_s": 25.32,
+        "p95_s": 28.59,
+        "max_s": 30.65,
+        "median_gas": 386357
+      },
+      "repay": {
+        "n_ok": 13,
+        "n_failed": 2,
+        "median_s": 23.92,
+        "p95_s": 34.44,
+        "max_s": 37.18,
+        "median_gas": 68041
+      },
+      "withdraw_collateral": {
+        "n_ok": 14,
+        "n_failed": 1,
+        "median_s": 25.455,
+        "p95_s": 35.59,
+        "max_s": 36.75,
+        "median_gas": 51519.0
+      }
+    },
+    "2026-12-04T06:47:31+00:00": {
+      "set_score": {
+        "n_ok": 30,
+        "n_failed": 0,
+        "median_s": 24.14,
+        "p95_s": 38.62,
+        "max_s": 59.02,
+        "median_gas": 38751.0
+      },
+      "deposit_collateral": {
+        "n_ok": 30,
+        "n_failed": 0,
+        "median_s": 24.255,
+        "p95_s": 38.06,
+        "max_s": 38.51,
+        "median_gas": 268653.0
+      },
+      "borrow": {
+        "n_ok": 30,
+        "n_failed": 0,
+        "median_s": 24.814999999999998,
+        "p95_s": 39.96,
+        "max_s": 46.68,
+        "median_gas": 386357.0
+      },
+      "repay": {
+        "n_ok": 30,
+        "n_failed": 0,
+        "median_s": 24.795,
+        "p95_s": 46.77,
+        "max_s": 46.9,
+        "median_gas": 68041.0
+      },
+      "withdraw_collateral": {
+        "n_ok": 30,
+        "n_failed": 0,
+        "median_s": 25.555,
+        "p95_s": 44.6,
+        "max_s": 52.55,
+        "median_gas": 51519.0
+      }
+    }
+  },
+  "overall": {
+    "set_score": {
+      "n_ok": 45,
+      "n_failed": 0,
+      "median_s": 24.89,
+      "p95_s": 35.83,
+      "max_s": 59.02,
+      "median_gas": 38751
+    },
+    "deposit_collateral": {
+      "n_ok": 44,
+      "n_failed": 1,
+      "median_s": 24.509999999999998,
+      "p95_s": 51.59,
+      "max_s": 60.61,
+      "median_gas": 268653.0
+    },
+    "borrow": {
+      "n_ok": 43,
+      "n_failed": 2,
+      "median_s": 25.21,
+      "p95_s": 39.18,
+      "max_s": 46.68,
+      "median_gas": 386357
+    },
+    "repay": {
+      "n_ok": 43,
+      "n_failed": 2,
+      "median_s": 24.7,
+      "p95_s": 39.1,
+      "max_s": 46.9,
+      "median_gas": 68041
+    },
+    "withdraw_collateral": {
+      "n_ok": 44,
+      "n_failed": 1,
+      "median_s": 25.455,
+      "p95_s": 38.98,
+      "max_s": 52.55,
+      "median_gas": 51519.0
+    }
+  }
+}

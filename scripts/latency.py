@@ -17,7 +17,7 @@ from pathlib import Path
 from statistics import median
 from time import perf_counter
 
-from ape import project
+from ape import networks, project
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _common import is_local, load_deployment, network_name, signers  # noqa: E402
@@ -26,6 +26,11 @@ UNIT = 10**18
 N = int(os.environ.get("N", 15))
 OUT = Path("results/runs")
 FUNCTIONS = ["set_score", "deposit_collateral", "borrow", "repay", "withdraw_collateral"]
+# Fixed gas limits (Sepolia measurements x ~1.5). Sending with an explicit gas limit and our own nonce
+# counter avoids eth_estimateGas / nonce reads on a load-balanced public RPC that can lag one block behind,
+# which made 6 window-1 calls revert locally ("insufficient collateral", "nonce too low").
+GAS_LIMIT = dict(set_score=150_000, deposit_collateral=450_000, borrow=650_000, repay=150_000,
+                 withdraw_collateral=150_000)
 
 
 def p95(values):
@@ -33,14 +38,30 @@ def p95(values):
     return ordered[min(len(ordered) - 1, round(0.95 * (len(ordered) - 1)))]
 
 
+class Nonces:
+    """Local nonce counter per account, read once from the pending pool (re-read after a nonce error)."""
+
+    def __init__(self, web3):
+        self.web3, self.next = web3, {}
+
+    def take(self, account, refresh=False):
+        if refresh or account.address not in self.next:
+            self.next[account.address] = self.web3.eth.get_transaction_count(account.address, "pending")
+        value = self.next[account.address]
+        self.next[account.address] += 1
+        return value
+
+
 def timed(records, name, cycle, call):
     t0 = perf_counter()
     try:
         receipt = call()
     except Exception as error:                       # a timeout or revert is counted, not fatal
-        records.append(dict(function=name, cycle=cycle, ok=False, error=str(error)[:200],
+        text = str(error)
+        kind = "nonce" if "nonce" in text.lower() else "revert_or_timeout"
+        records.append(dict(function=name, cycle=cycle, ok=False, error=text[:200], error_kind=kind,
                             seconds=round(perf_counter() - t0, 2)))
-        print(f"  {name:<20} FAILED after {perf_counter() - t0:.1f}s: {str(error)[:80]}")
+        print(f"  {name:<20} FAILED after {perf_counter() - t0:.1f}s: {text[:80]}")
         return None
     seconds = round(perf_counter() - t0, 2)
     records.append(dict(function=name, cycle=cycle, ok=True, seconds=seconds, gas=receipt.gas_used,
@@ -69,6 +90,11 @@ def main():
     collateral = project.MockERC20.at(dep["addresses"]["collateral"])
     debt = project.MockERC20.at(dep["addresses"]["debt"])
     confirm = {} if is_local() else {"required_confirmations": 1}
+    nonces = Nonces(networks.provider.web3)
+
+    def tx(name, account):
+        """Keyword arguments for one transaction: fixed gas limit and the next local nonce."""
+        return dict(sender=account, gas_limit=GAS_LIMIT[name], nonce=nonces.take(account), **confirm)
     version = score.model_version()
     if version == 0:
         raise ValueError("No model registered: run  ape run publish_tiers  on this network first")
@@ -86,13 +112,15 @@ def main():
     print(f"Window {started:%Y-%m-%d %H:%M} UTC, {N} cycles x 5 functions on {network_name()}")
     for cycle in range(1, N + 1):
         print(f"Cycle {cycle}/{N}")
-        timed(records, "set_score", cycle, lambda: score.set_score(owner, 2, version, sender=oracle, **confirm))
-        timed(records, "deposit_collateral", cycle,
-              lambda: pool.deposit_collateral(150 * UNIT, sender=owner, **confirm))
-        timed(records, "borrow", cycle, lambda: pool.borrow(100 * UNIT, sender=owner, **confirm))
-        timed(records, "repay", cycle, lambda: pool.repay(100 * UNIT, sender=owner, **confirm))
-        timed(records, "withdraw_collateral", cycle,
-              lambda: pool.withdraw_collateral(150 * UNIT, sender=owner, **confirm))
+        calls = [("set_score", oracle, lambda kw: score.set_score(owner, 2, version, **kw)),
+                 ("deposit_collateral", owner, lambda kw: pool.deposit_collateral(150 * UNIT, **kw)),
+                 ("borrow", owner, lambda kw: pool.borrow(100 * UNIT, **kw)),
+                 ("repay", owner, lambda kw: pool.repay(100 * UNIT, **kw)),
+                 ("withdraw_collateral", owner, lambda kw: pool.withdraw_collateral(150 * UNIT, **kw))]
+        for name, account, send in calls:
+            if timed(records, name, cycle, lambda: send(tx(name, account))) is None:
+                nonces.take(account, refresh=True)   # resync the counter after any failure
+                nonces.next[account.address] -= 1
 
     OUT.mkdir(parents=True, exist_ok=True)
     window = dict(network=network_name(), started_utc=started.isoformat(timespec="seconds"),

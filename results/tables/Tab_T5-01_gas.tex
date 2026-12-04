@@ -1,0 +1,18 @@
+\begin{table}
+\caption{T5-01: gas per call by network, function, input size and storage state}
+\label{tab:Tab_T5-01_gas}
+\begin{tabular}{lllrlrrrrrrrr}
+\toprule
+network & contract & function & input\_size & state & n & mean & min & max & estimated & diff\_vs\_estimate\_pct & gas\_per\_item & cost\_eth\_at\_20gwei \\
+\midrule
+sepolia & LendingPool & borrow & 1 & new & 13 & 3.864e+05 & 386357 & 386357 & -- & -- & 3.864e+05 & 0.007727 \\
+sepolia & LendingPool & deposit\_collateral & 1 & new & 14 & 2.687e+05 & 268653 & 268653 & -- & -- & 2.687e+05 & 0.005373 \\
+sepolia & LendingPool & repay & 1 & clear & 13 & 6.804e+04 & 68041 & 68041 & -- & -- & 6.804e+04 & 0.001361 \\
+sepolia & LendingPool & withdraw\_collateral & 1 & clear & 14 & 5.152e+04 & 51519 & 51519 & -- & -- & 5.152e+04 & 0.00103 \\
+sepolia & ScoreOracle & register\_model & 1 & new & 1 & 2.379e+05 & 237880 & 237880 & -- & -- & 2.379e+05 & 0.004758 \\
+sepolia & ScoreOracle & set\_score & 1 & new & 1 & 3.525e+05 & 352511 & 352511 & -- & -- & 3.525e+05 & 0.00705 \\
+sepolia & ScoreOracle & set\_score & 1 & overwrite & 14 & 3.875e+04 & 38751 & 38751 & -- & -- & 3.875e+04 & 0.000775 \\
+sepolia & ScoreOracle & set\_scores\_batch & 100 & new & 1 & 3.332e+07 & 33316728 & 33316728 & -- & -- & 3.332e+05 & 0.6663 \\
+\bottomrule
+\end{tabular}
+\end{table}

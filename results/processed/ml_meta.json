@@ -1,0 +1,27 @@
+{
+  "n_features_all": 147,
+  "prevalence": {
+    "train_core": 0.07673541993138791,
+    "inner_val": 0.059879676630945664,
+    "val": 0.043304843304843306,
+    "test": 0.013129897763246665
+  },
+  "n": {
+    "train_core": 118055,
+    "inner_val": 10638,
+    "val": 19305,
+    "test": 96345
+  },
+  "n_dropped": {
+    "KS010": 62,
+    "KS015": 46,
+    "KS020": 45,
+    "KS030": 43,
+    "KS015_NOCAL": 61
+  },
+  "elapsed_minutes": 7.2,
+  "config_id": "m2-config-freeze",
+  "git_commit": "ff6110f",
+  "run_date": "2026-12-04",
+  "machine": "DESKTOP-6IHIDQL|Windows|py3.14.5"
+}

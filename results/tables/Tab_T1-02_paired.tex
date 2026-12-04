@@ -1,0 +1,15 @@
+\begin{table}
+\caption{T1-02: paired differences over matched seeds (95\% t CI, Holm-adjusted p)}
+\label{tab:Tab_T1-02_paired}
+\begin{tabular}{lllrrrrrrrrrrr}
+\toprule
+method & baseline & metric & n\_pairs & mean\_diff & sd\_diff & ci95\_low & ci95\_high & p\_ttest & p\_wilcoxon & wins & losses & p\_holm & noninferior\_margin\_0.02 \\
+\midrule
+O\_XGB & B\_XGB\_noPCA & test\_roc\_auc & 7 & -0.001549 & 0.007313 & -0.008312 & 0.005214 & 0.5954 & 0.4688 & 2 & 5 & 0.5954 & True \\
+O\_XGB & B\_XGB\_noPCA & val\_test\_gap & 7 & -0.03108 & 0.02143 & -0.05091 & -0.01126 & 0.008585 & 0.01562 & 0 & 7 & 0.01717 & False \\
+O\_XGB & B\_XGB & test\_roc\_auc & 5 & 0.1094 & 0.007797 & 0.0997 & 0.1191 & 6.154e-06 & 0.0625 & 5 & 0 & 3.077e-05 & True \\
+O\_XGB & B\_XGB & test\_pr\_auc & 5 & 0.05764 & 0.01121 & 0.04372 & 0.07156 & 0.0003267 & 0.0625 & 5 & 0 & 0.00098 & True \\
+B\_XGB\_noPCA & B\_XGB & test\_roc\_auc & 5 & 0.1091 & 0.01043 & 0.09611 & 0.122 & 1.985e-05 & 0.0625 & 5 & 0 & 7.94e-05 & True \\
+\bottomrule
+\end{tabular}
+\end{table}

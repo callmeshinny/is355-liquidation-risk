@@ -1,0 +1,17 @@
+\begin{table}
+\caption{T1-06: Taiwan UCI 350 test metrics (5 seeds; BACS value read from its Fig. 6)}
+\label{tab:Tab_T1-06_taiwan}
+\begin{tabular}{llrrrrrr}
+\toprule
+method & metric & n & mean & sd & ci95\_low & ci95\_high & bacs\_reported\_auc \\
+\midrule
+LR & test\_roc\_auc & 1 & 0.7461 & -- & -- & -- & 0.71 \\
+O\_XGB & test\_brier\_isotonic & 5 & 0.1343 & 0.0004853 & 0.1337 & 0.1349 & -- \\
+O\_XGB & test\_brier\_raw & 5 & 0.1775 & 0.002148 & 0.1749 & 0.1802 & -- \\
+O\_XGB & test\_ece\_isotonic & 5 & 0.009819 & 0.003072 & 0.006005 & 0.01363 & -- \\
+O\_XGB & test\_ece\_raw & 5 & 0.2022 & 0.007905 & 0.1924 & 0.212 & -- \\
+O\_XGB & test\_pr\_auc & 5 & 0.5622 & 0.002575 & 0.559 & 0.5654 & -- \\
+O\_XGB & test\_roc\_auc & 5 & 0.7838 & 0.001659 & 0.7817 & 0.7859 & 0.71 \\
+\bottomrule
+\end{tabular}
+\end{table}

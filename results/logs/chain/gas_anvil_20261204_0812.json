@@ -1,0 +1,1564 @@
+{
+  "network": "anvil",
+  "anvil_version": "anvil/v1.10.1",
+  "run_utc": "2026-12-04T08:12:04+00:00",
+  "rows": [
+    {
+      "contract": "ScoreOracle",
+      "function": "register_model",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 67940,
+      "estimated_gas": 66700,
+      "tx": "0x883537b46967eb5b2f38102bc890ba000c0f252f4d82ff172a9dddc2f74d4230"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0x13dd97f309b0e4f64f5cfcaf9c049caf57407b7060d6392437609bda7b5cd8c5"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0x74c1964fa0f88be1a582358c98689815e638cc5ccc9a896b8153c6e08ea4c2d2"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0xf624b26c02b793e223e47e34b4adb743e5edaf121dd80e3722b4ecb3f4d3aaae"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0xd11c50b4f0afd1e48880c5487f026cde63b355c781bed0d03f48e06d6b7cb782"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0x60d940ad39c134f6e88c2d2ec946f5d2d6294eac8e09f99636cb221c4feb1e1f"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0x02360e2932e98f6d4c3c28e182356a9ea8d8f6214aa275120d672aa38848abb7"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0xd72ca2a74d71588adb64be151e42c044f059821595feafe7ed82e838b6b57b13"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0x2cebfc33d1c0b8c295be4e0db4923b11643e1a6cc421338daa9143b569b6ac37"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0xb965ffb0a6901b17aa677b44389e69c0b14a58e853a37e2a0b7e032bc7f29e51"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0x008337445d958a93c35dac71305e0ec021da3bf8aca41ab5a943252521448738"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0x87b3aa9c15d54635ac81da0e00418bcdc7ea1ac1ed5b2b8322204f62acf00fdd"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0x49c497b15f06003a2e243f47e7969aec494d75bba4a67c5c95e085160e6a6118"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0x3a18c7b898ab69dc9c3a58255f63b256bd6e1cfc59bede39909d528cad62ab28"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0x2174c77f2be59e6344333b5048172ce70acaf6416862cc3a114881e19cc1ad4a"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0x7388f9b2b2d684b7668fcf159b92c6cd9ebd4ef634480db416b94270bd520db3"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0xf9c13888db78e6dfba44d2d36c7ce7660e50e904eee2b84ced94aae4ff1a783e"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0x4aeb32e3923c52b0c581623cf6c48dd21c32580dd02f0c3acafee02b82d4f015"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0x54041c1aa218f139dd1c491b79667dfd1a60e3a834ed7fb052036e2a6f18b79f"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 94535,
+      "estimated_gas": 93000,
+      "tx": "0x5fc312a8a307ab4d4240e50111366133c9fd52ed5ac3a070f4e0c065350d7507"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_score",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 40435,
+      "estimated_gas": null,
+      "tx": "0x14b20902b2dfdd158aaa925b4c4d966c073b2f74e95d020e807bac0a53d02566"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0xf03c166721d85048105d1ab5c5165937718b1194618f57b669df4de9f655cb13"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0x6ed9aec3d317a47cfc961e7de5adf8e35b570b0082cb98a799a5315abde4683c"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0x98ecc78c6bcd7d817a882de5706af227edabd27c18776c49e091e05dbaa6e134"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0x6bf9d930d7ef7273fdd6e869e99bff3da6369ac5b6cc7fd716ac7156b8aac0b9"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0x3cacac164ea1382eda605be834f1aa2ebb24cb2a792cc0c95df7d305940b888f"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0xce6a79cb0b2982c2d9816177b079f0ebf4ec12a7408d81a80906cd53b8cf83a2"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0x15b07a171b075ee8506c049ca8fc00913551f7b59e186ac8e7b00e2dde91d676"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0x6108430f137f394dba49b0ea43b80374b64f36e1c3ccd0276844f3046a553134"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0x62b651129f7b97be0a3e94b1bcd41f4dce7ea8d2fff11137dc77807bb7d9dff8"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0x50c0b09770a7e09d92f63106b909cbb1ff19b864775ab152509f1d4392dfa1af"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0x2f4ba3f156adc4817a4456b15f803b4d3c94395b9040e6f78526bfc1e7274eb7"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0xf261a6e7121ad0a22677dc52bda11934ef270f8c5d53899ee5344be3c6dfc086"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0x77822059695b8f32c6a58ae48363c8a61da024532e2a048437267955f0eda6d9"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0x76e48f58a89b3cbd3d95798be0372fa35157ceae8ac1b26ab9550989da3c4ba2"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0xf8eeeb9a30efebc9ea1d779a98dfea7171295d292e7daf5d11abb27866d54202"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0x6120b108a98ebb7e96abda9f7087ae9f0174ac705a01896adf4626367187a631"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0x6caf077324310f3677f9bcf9aa8e0bdf5685d341069c4c990c3b0379dbf334e3"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0xffafa16cc19f429860dd0baa9de086562681df03fa570985704422c823133500"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 96378,
+      "estimated_gas": 89824,
+      "tx": "0xd8579fbe376169bb783a8416950cbe45eeffbdc50399f66a35d8592189c22d24"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 42278,
+      "estimated_gas": null,
+      "tx": "0x66b705ad4a4ce276b8c16806f691f949726bc71d21587ead38963b6158530322"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0x65cee96959eb9effcd74df618dda094fad6f8f393c51c6105116e2d04491078c"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0x3533e63ad14543e721df599b411610d8acee936279e5c211f6771c45907bc4c6"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0x1b1b6705440f4aec95634688f5475e6b6249e3566d5d14519adf0a72296ee431"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0x9abd7b68502dbbb58b90002364b16c5df5ac1991e424cead0bab09a542e9c413"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0x039875d1cdeabcb4458832cbdce7bf82689819674f45c7e19c8453bdc7d03456"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0x8257bbeada84ec9c7d094db90c19c384593c3bbd9c736dcf06fa9df01b0cf49d"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0xb5455bc2aac4a17edc75bcb9edaa8c1d99d874684b29ab1497759abb5b0d0e5c"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0xd94c8d1a8e93ead7dcd1ff9290450c13d6def67dd201b3aba0ef24f63655af29"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0x77b4997aa9d23d0b777db1915182881a8ae4dd744fda924d20261a17bf716392"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0x32118d25db84fb2dad26dee697bc917cfdddc91e830c8ea3c3aefee4b626dea0"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0x54338d1a9a8fdf0df7651c73cf49bb0ffdf9c6c36918fe3970f8facaba7d3900"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0x2f5ab939d407a11c09efb4bbb3368833ed9e671e846e150f9077a65321b1f05f"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0xa009d3b13dffea4839957616a926d62f3f52a105c70c05f5dba043862c790cbe"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0xfe51d62f7504b913b396da74a38843988444ac33e44b61cc2c54fe016aa6ffff"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0xb4eff1e72a1371546c273ac3d3259540e6aad0c60d87a6d629f4f2080a7101b9"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0xef8e791e2fd4b23e9589b64e13706f4f3976c2262c4080217cdb5e83771dea86"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0x6af8f7d0ca4e079c5415a5ec5f87351fc82e2a3d7f66d75ba8d173450c718ea2"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0x856e83ad514abbef867ec12979d01128d2f78d50e7a0548201f2905091e5c566"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "new",
+      "gas_used": 717192,
+      "estimated_gas": 709240,
+      "tx": "0x00024c0af18d9cf4d44d213b7d4e59c61049c39cba41d82b67c35f661806c54a"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 10,
+      "state": "overwrite",
+      "gas_used": 176192,
+      "estimated_gas": null,
+      "tx": "0x898508f45f995448bbed214cb087f3a3e95de8386b3d0bd3d2d6a7906bd1ac1d"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925200,
+      "estimated_gas": 6903400,
+      "tx": "0xd12994e401a45235720a048eb098f84d011a30b2b9284e7a6c89a3dbea95469f"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515200,
+      "estimated_gas": null,
+      "tx": "0xbc79a5fc7be8cfd37a06a57dd0e2fdfd2d132bac0258e83a2f7ba479bcc4fddd"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925188,
+      "estimated_gas": 6903400,
+      "tx": "0xc09d4ee454fff880378c064e5cdb096293e2261a8fca2925ae3b2d1d4c3adb23"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515188,
+      "estimated_gas": null,
+      "tx": "0x62665d2a9ce3dc0280600359b75c808e3cab3e7e5d414f35d5a07acc02475fa6"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925200,
+      "estimated_gas": 6903400,
+      "tx": "0x9b3b32520f9758c32b6b94f254c69d285d6c49b4811b09dc319d7114fb8e94fd"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515200,
+      "estimated_gas": null,
+      "tx": "0xc9ee6bac3f736e3987d90757eb643be408f27412952c5fc492fa66738b5418c9"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925188,
+      "estimated_gas": 6903400,
+      "tx": "0xa3ec2d0512be653f9c570490bb8220234c81836b3559f5926fbef54e8ce8babc"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515188,
+      "estimated_gas": null,
+      "tx": "0xf47467ef465b31f4e993100fa6006a1a0eea169dc1efd8aa12f08f8207abbc4a"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925200,
+      "estimated_gas": 6903400,
+      "tx": "0x00adbc2a4cb4817132f47a1fbf7b34c6765e5c793eac19c3bbce37c2f1cf5b07"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515200,
+      "estimated_gas": null,
+      "tx": "0x17cf8fb3266318023a0990648f9ff16fd3591026f333074e336ff779d81492bc"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925200,
+      "estimated_gas": 6903400,
+      "tx": "0x868d2ff2f4047337f94c80195f12a46f3d53b7d932657171cebc29c4455479cd"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515200,
+      "estimated_gas": null,
+      "tx": "0x72b2c3ef4f4b776ce4f3b82e7ab6b2820694b556829d46e59fba5ed2e037de75"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925188,
+      "estimated_gas": 6903400,
+      "tx": "0x7cee8833fd1970c62c311d3cbb222512b286304926a5bdc59734802699210f30"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515188,
+      "estimated_gas": null,
+      "tx": "0x67a3e453818da5ba6398454fa0af7c5b1e96dfae553cf7c2a1840ea21f595771"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925200,
+      "estimated_gas": 6903400,
+      "tx": "0x5b865cb8b50c79d91fc26479c823e7b74c872c2e093fe85b974300b21c478944"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515200,
+      "estimated_gas": null,
+      "tx": "0x07c439c4a10d9f79e98939c5c78210a2ebaad84e7d9d2e3caf244fe1b570057f"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925188,
+      "estimated_gas": 6903400,
+      "tx": "0xf90d8dd0679fc004c4a951ae61b8ae66ad386589e6f054d07abd57d8113de639"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515188,
+      "estimated_gas": null,
+      "tx": "0x66e38631620a43540be62dadae5e20e41ee380091be646955c918e30d95612c0"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "new",
+      "gas_used": 6925200,
+      "estimated_gas": 6903400,
+      "tx": "0x62654884b95fec47cd03659ebf8819ac54244dd5f02ad214a2add3e64bf45b71"
+    },
+    {
+      "contract": "ScoreOracle",
+      "function": "set_scores_batch",
+      "input_size": 100,
+      "state": "overwrite",
+      "gas_used": 1515200,
+      "estimated_gas": null,
+      "tx": "0xe85ea99618f1303a707fb13ac938e4118b2e56d196490fd3e050a63bb714d99c"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 83813,
+      "estimated_gas": 84600,
+      "tx": "0xfb580215135099b602be5c35c24ef4e76331c9962e1532d65d3fe15060247f7b"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0xc507d1673d736527f740fb8fbb2735ab0870d6fad7ad7ebc21a6b996a74a27b2"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0x617f696b5fe6b8f088da93ec077c012fb9f87d1140c11df7872a0e575a573352"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0x14f0e00bd1b7a9b42188073cc58c5d2232914a08a8d3896437dba055a5b5a3ff"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0xbf358cde505543fbf1eaa81b49c05181e47bafeb503690ed2db718b563713aea"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0x382aeac36b8649f4afe2946cabca7253b583735c74f9699077a50bb40bee559a"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0x6d7624b731a3eac56786a27afc10580ad23dab6749054bb239de1579050c187f"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0x5933d2a2c5c996c38b2095999f3fa3acf87100da7ed07da848ee3f7a3cdd6fff"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0x600549caa5319ad953614b95f905027e2b2223237c13cab3e41a7288822617aa"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0xf41a01926132d814f65404dd442880cd84a10e266d9dabb3589b2682ede8c275"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0x23d4854d64240427558243e96161f92fd601fab5055bdaf86075afdaa69f7c49"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0x4c4bf88e75f62b958dff8d4f9b7919339c7c08a2a029eefa07efbf69e8ac5454"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0x5d8c8163f1f9427c39b545c3d81b2ef00a27f67b772f67b8940cfc00459993cc"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0xa932c77b60392f16b730fd6c8ea704b5280778ae1d3cbbb70701fbdbb2d6a2c9"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0xf0cdcaf26ae616b02de49bd2d5e3b1fa0e50e5b41b688f13595be70b33be7056"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0x7038a5be890a576be888fa96637ff4c427ef867586295d76d828f528d0b4bc13"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0xa5238ac1adda14599f33e804e51dc1dd5d2fab0d185d7d06ee5435b00346d767"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0x08b8d8890acc5f1d25e098bd40babe37a0fb9b9fb68ce5ae22743dc73797a741"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0x6d0c64a2d5f5fc96f312abccdcc9b94ab44393b3893ef5856a8ad71e7a6af333"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0x6594993866507671a5b30d67b7f86965535b3e66500dc1bba480c32c9ed030aa"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0x8a09cb0ec4bc58f38e455d2a652b238a1d8ac20cb3d5249802cad94acfcd34bc"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0xf0b28a8134cdd42e68ab1abad0b549799d9eb8b4e750921bbf1f3c126fe26508"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0x1fc902f3f79aa7345d8f29a13c7a465ba343c23b2319c5e51148153d80810cf2"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0x5238cfc0ae2bbcd0c246c3cba5c049e9df535f3d78db464d7e3bf51609c323ae"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0xc3134d310920cbc1278a52c0736c55f56b87288da476cbf4cfaaea7f93182a67"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0xba0111a687d13cb628fb2fba00c40a8e51886978f559e9d03db9973e9570b883"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0x4b3955121729b50e2c01f65e1ff198f91b710ff4b83451eb3b600322b4c209c4"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0x09b4b866c13d8d8b63f94ef5ce8f1c88f7dde3a555326845dc4677ee558f1ef6"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0xee4ebf985987e4f9dde6407f1a60bd120941e2c01b6f652a6c26023e888c3ce2"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0xbfcd9fb526560fd79619e8e4c6966a0a7f30c27b1c4236dc90002aeddefa0a7a"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0xe7705965ad352ff9320025a4836f1f419644c5f2d8c086d8d6bfdd20900f7d4d"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0x745dca18dded2cd227ad4b0487c652b0e9ae7f8434fac90d4822d255b90af30f"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0x20c34c943ca2cda068847c0a801e2197a4f8e291ba4e4bce3633c94113a48531"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0x2db225ec544fdea986faf9f4884cbae158c07182d96f24c9b3466d073ff9e8ac"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0x3fef049ecaec03bf4281cbf4959dd55960a281faa2912fa35e12c11a9b930e31"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0xe32fcbd0f032f98861916fbd40f3077a232d554759a62d1f154a512cc4545063"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0xa66122e716c192be5fd3fdc151a1c69888b5a674ba5ecd1f88e6c45456d7cc2a"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0x092ece76a6b2728616638a144cfdc8b68543c8ce5f4ca0c4a18a45aa3dfa1e1f"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0x798cc452e6a4a5c9fd6fe7809479809fdcd17906ecaa3d58ac76097a8c9c7bc4"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0x00424ea6580c49a65501394f60faec6f462487990aff44857eb986cccec5ee9c"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0x93a1f940c9ff99a62e0e56e16c52b6e6827deb947b6c7ab58c192287f9340e1e"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0x633018c671fdd735c4481648860cb487c43f396d11b0d16293ee419abbbe8a9c"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0x46dd2c2a91bb66a91b259063c147b8abd783f207d2dead22efe994f2d1edf608"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0x00d84e706f3f209b86ace1abb0637c68fae63f214bb1d64d4bea5bfb124970d6"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0xe3a4ba5a5058ce18b1896bf0c6d9a3cd0b3641b2b244799a255f983f3ef1c19b"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0x193e5db11c5d25a4eae0eb391961028f76900c7ca3ee8596b82b2c798cd19a06"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0x0bff98f9d281add6d493eb6fe3d2eeaa5dfd1c2a7fdeca1c7b6429e97445afa0"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0x01e160d78f2c67c7ec7619fce4640a2d5c2b2512ddc3c4e836b335a298c6342f"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0x848b095e80dd3371a68ed0f8a20fe51d319d81cdc41b76d0faa9c59bb13d60e3"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0xbac4f9ab2a3107daaa15e46573f6362f140592a8abe2d46e04d51712c26ef596"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0xc808435517a68c51ed896407d53ecc75dfe43654084762c32d1fd07d12effab4"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0x7b61bfdc8d737271d2c601569eadbb35887a90d42a555446890a209bcd6387ff"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0x89852367a0ef9b2f597f33436dad198136eef66f69eb8aecc1392e6bed22c83c"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0x17cfa2477f2fa21a6c763db9a89cb698e009850508b1d222121552e51679920f"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 66713,
+      "estimated_gas": 84600,
+      "tx": "0x45a1e94731557dba5ca086ae028331eb6f9deaf01a44fa72fc30526aab17fae4"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "deposit_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49601,
+      "estimated_gas": null,
+      "tx": "0xcaa89c95d4bdbc25b039f2cb10f8a6adc6b0a6cb9eb5785c6ab979e5d9782065"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "new",
+      "gas_used": 119897,
+      "estimated_gas": 115100,
+      "tx": "0xc8d5c6f7fc80aba2ea96184d3ad23a613fd19d2c1b6b530bfdb5c014e47a8221"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "borrow",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 65755,
+      "estimated_gas": null,
+      "tx": "0x0c23720cbfe0771b8aa2e58c38ceea4ef8b508a5ed55b0182894510dfa786e28"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 53668,
+      "estimated_gas": 75900,
+      "tx": "0x2a1ffe8c05a6040b84ce70e51d156fc0bda79543838ffa87792af96f2ec35d63"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 49661,
+      "estimated_gas": 67500,
+      "tx": "0xe4af428a8d22a6ed05d45467d8d3c90f3c56cc2a46f69411f09d4e2d3c999d82"
+    },
+    {
+      "contract": "PriceOracle",
+      "function": "set_price",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 27887,
+      "estimated_gas": 27500,
+      "tx": "0x9c16d91647bc9fc4ce29486c3e9fdabdc95c25e080b5a60ef85de00f35ea36a9"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 96682,
+      "estimated_gas": 120900,
+      "tx": "0xfcd475f1264e6023dd8bc635d8fdd2bf70ccd67ef3e10adcd13a0b516c13f922"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0xe520b2249d413b4873b2c922ff60d39344ddaa43d2661e4da9185aecb9b11e75"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0xea09b29c81f4ed1bfdc93bdf0918912fcd87218a403a19275058c535948834b4"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0xa3c14c42d7af430c0d44577614ed58f91adf45a826f83dc72bce13175828b004"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0x1c5a9856bd6bef92413fffd399ff290741fe1275a630cb13cbed1698b9c662c8"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0xdde3b5ef8650bb9306a8d5e9c1643611f52954d9ec01744b0c0393858ddb388c"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0x36d4b86a8e45107602acecbee34a4a6f34dc8ff1251a3ceebc46db0d895e88e9"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0x6c58ea8c105627b5c28b2e9cfa3f3319805da3d4fdcc501ba1edc482c161a1b7"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0xfb0ce97be93e7d6cfa02383780715bdb8bea9da90806fb5715aaca18b1fa7683"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "liquidate",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 79594,
+      "estimated_gas": 120900,
+      "tx": "0x5a2ba329e0f9510bb362de8df0558ba1dce0d25240deeaba724be818018e043f"
+    },
+    {
+      "contract": "PriceOracle",
+      "function": "set_price",
+      "input_size": 1,
+      "state": "overwrite",
+      "gas_used": 27887,
+      "estimated_gas": 27500,
+      "tx": "0x572b403b16f60ec5690ef4c4aaa968625a090126ce98bf74ae5f2feabce290cb"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0xc79b576b22255e6957a059f23fdac38a34eff1125cf32250329089ba6510353e"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0x61da06afec597b67e4c440287a878a707c2cf116f6ca307d3262c28ae61edad3"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0xf849f026a0c1e5cfff1ae2bcbfb6a3311f64235c0c0e48aa8843befa3685d45a"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0xc1c2d3960c94036a711fb5f8ddad2874ab10726be85651d9706b20a045555c5d"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0x222ce66adf6e87090607fd36f0b30f881fdeb6ef1d5b364f9258f0a38b35aab0"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0xaf8fd41ee9f215f71a56c334fc8610b05e0d05c2fe4128e2f4f0c1802e273154"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0x0b96e499abb406df927879dab4fd851833b9d15c674b76af954a9280d636c6fe"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0xc9eed776d67be3be4b02b2c238718f69ee9844e42f703cde6cf5e5f60fd80f90"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0x43453ce7d24c3db5bae0f35ce6270b9288e5ea78c39b2aacd35d36d0de7828c6"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0x857564297bef2c19c8b89a661949d56a5624fcd1b5b7f5365774db240a20f834"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0xd7b79e11f38753a22f839a17356faeeef2174c79dfe9c7ebdc609904c797bbe3"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0xa7ff6d52e9c99dd77438de76b3c7488cdee8c71e74b925144fd6f3afc9fef12d"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0x37704444c47601e668b03b40c10e36410a91249c48b1d7dd7d04093adbc9138d"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0x61834a0612333923acf3577dc4e02816bb5ec242872103496f9b348d657e251d"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0x7685f9f3fcc3fb52857de049c76a2b426d9662615d74c79806cee12ee50e384e"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0xb9bfc6274fee424ed197f562e32ccc150e64a7816f9b7d5dc98741528ffff36b"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0xaa49c5f8c94d8eb595c3a7c50f2b042cbd258b98c101c07601cfcec05a8603cb"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 43598,
+      "estimated_gas": null,
+      "tx": "0xc38af2d8403b403fc6dc8162e7535f7cd17c9eff42f2c594b2065f5991087f90"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "repay",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 45151,
+      "estimated_gas": null,
+      "tx": "0x43e051d0de424b014ab0517570e19926a975752445f338b6cd653cd7416aa510"
+    },
+    {
+      "contract": "LendingPool",
+      "function": "withdraw_collateral",
+      "input_size": 1,
+      "state": "clear",
+      "gas_used": 38798,
+      "estimated_gas": null,
+      "tx": "0x949be68ae438470a94dc3da8f3f551bb16d8521aeda6b6154aa0ccb693052d18"
+    }
+  ]
+}

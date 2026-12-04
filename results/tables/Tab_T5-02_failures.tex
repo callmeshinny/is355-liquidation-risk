@@ -1,0 +1,16 @@
+\begin{table}
+\caption{T5-02: failed Sepolia calls and their causes}
+\label{tab:Tab_T5-02_failures}
+\begin{tabular}{lrlll}
+\toprule
+window & cycle & function & error & script\_version \\
+\midrule
+W1 2026-12-04 05:32 UTC & 7 & borrow & insufficient collateral & v1 (RPC nonce and gas estimate) \\
+W1 2026-12-04 05:32 UTC & 7 & repay & exceeds debt & v1 (RPC nonce and gas estimate) \\
+W1 2026-12-04 05:32 UTC & 15 & deposit\_collateral & (-32000) Nonce '64' is too low & v1 (RPC nonce and gas estimate) \\
+W1 2026-12-04 05:32 UTC & 15 & borrow & insufficient collateral & v1 (RPC nonce and gas estimate) \\
+W1 2026-12-04 05:32 UTC & 15 & repay & exceeds debt & v1 (RPC nonce and gas estimate) \\
+W1 2026-12-04 05:32 UTC & 15 & withdraw\_collateral & insufficient collateral & v1 (RPC nonce and gas estimate) \\
+\bottomrule
+\end{tabular}
+\end{table}

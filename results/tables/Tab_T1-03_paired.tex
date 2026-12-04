@@ -1,0 +1,14 @@
+\begin{table}
+\caption{T1-03: paired Brier/ECE differences (negative = better)}
+\label{tab:Tab_T1-03_paired}
+\begin{tabular}{lllrrrrrrrrrr}
+\toprule
+method & baseline & metric & n\_pairs & mean\_diff & sd\_diff & ci95\_low & ci95\_high & p\_ttest & p\_wilcoxon & wins & losses & p\_holm \\
+\midrule
+isotonic & raw & test\_brier & 5 & -0.03869 & 0.004191 & -0.04389 & -0.03348 & 3.253e-05 & 0.0625 & 0 & 5 & 8.465e-05 \\
+platt & raw & test\_brier & 5 & -0.03938 & 0.004115 & -0.04449 & -0.03427 & 2.822e-05 & 0.0625 & 0 & 5 & 8.465e-05 \\
+isotonic & constant\_val\_prevalence & test\_brier & 5 & 0.002395 & 9.502e-05 & 0.002277 & 0.002513 & 5.935e-07 & 0.0625 & 5 & 0 & 2.374e-06 \\
+isotonic & raw & test\_ece & 5 & -0.1039 & 0.01154 & -0.1182 & -0.08954 & 3.599e-05 & 0.0625 & 0 & 5 & 8.465e-05 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -170,8 +170,10 @@ with tab_loan:
     st.subheader("Transaction log")
     if log:
         st.dataframe(pd.DataFrame(log), use_container_width=True)
-    if st.button("Save log to results/runs/demo_log.json"):
+    if st.button("Save log to results/runs/"):
+        from datetime import datetime, timezone
         Path("results/runs").mkdir(parents=True, exist_ok=True)
-        Path("results/runs/demo_log.json").write_text(json.dumps(dict(log=log, check=check), indent=2,
-                                                                 default=str))
-        st.success("Saved")
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+        path = Path(f"results/runs/demo_log_{stamp}.json")
+        path.write_text(json.dumps(dict(saved_utc=stamp, log=log, check=check), indent=2, default=str))
+        st.success(f"Saved {path}")
