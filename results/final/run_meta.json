@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "config_id": "m2-config-freeze",
-  "git_commit": "f72d9a2",
+  "git_commit": "eb2a2d4",
   "run_date": "2026-12-10",
   "machine": "DESKTOP-6IHIDQL|Windows|py3.14.5",
   "seeds": [
@@ -124,5 +124,5 @@
   "equal_collateral_ratio": 1.2178717604498817,
   "n_priced_test": 95596,
   "policy_note": "Only label-1 observations are exposed to the price shock; label-0 observations are assumed to stay healthy. Collateral is a simulated requirement, not locked capital.",
-  "elapsed_minutes": 4.3
+  "elapsed_minutes": 4.4
 }
