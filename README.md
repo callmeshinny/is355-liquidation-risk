@@ -30,7 +30,7 @@ ape run contract_traces --network ethereum:local:foundry     # results/final/con
 | RQ1 | Removing PCA: ROC-AUC +0.110 [0.073, 0.153]. KS filter vs no PCA: -0.003 [-0.025, 0.017], non-inferiority (margin -0.02) not established |
 | RQ2 | Quarterly update vs fitted once: Brier -0.0047 [-0.0061, -0.0036]; vs past liquidation rate: Brier tie, log loss -0.009 [-0.015, -0.004] |
 | RQ2 | Tiers (per borrow): liquidation rate A 0.36%, B 2.14%, C 18.1% (wallet-cluster intervals disjoint) |
-| RQ3 | Equal collateral: tiers halve positions below maintenance at a 30% drop (494 vs 1,014), shortfall not different from shuffled tiers |
+| RQ3 | Equal collateral: tiers halve positions below maintenance at a 30% drop (494 vs 1,014); shuffled tiers need 8.4% more collateral for a similar simulated shortfall |
 | RQ4 | v1 allowed a withdrawal to 121.2 where 121.5 is required; v2 fixes it; 24/24 tests; first borrow +44,615 gas |
 
 Intervals: 95% wallet-cluster bootstrap. Test results are a retrospective re-analysis of a period already reported in Week 5.

@@ -85,6 +85,18 @@ def main():
     g = pd.read_csv(F / "contract_gas_v1_v2.csv")
     g.pivot_table(index=["scenario", "step", "function"], columns="version", values="gas_used") \
         .to_csv(TAB / "Tab_F7_gas_v1_v2.csv")
+    # where the debt sits by tier (explains the RQ3 shortfall), test observations with a positive amount
+    pred = pd.read_parquet(F / "predictions.parquet")
+    t = pred[(pred.split == "test") & (pred.amount_usd > 0)]
+    top = t.amount_usd >= t.amount_usd.quantile(0.99)
+    debt = pd.DataFrame({
+        "observations": t.groupby("tier").size(),
+        "debt_share": t.groupby("tier").amount_usd.sum() / t.amount_usd.sum(),
+        "share_of_top1pct_borrows": t[top].tier.value_counts(normalize=True),
+        "share_of_liquidated_debt": t[t.label == 1].groupby("tier").amount_usd.sum() / t[t.label == 1].amount_usd.sum(),
+    }).fillna(0)
+    debt.to_csv(TAB / "Tab_F8_debt_by_tier.csv")
+    print(debt.round(3))
     print("tables:", sorted(x.name for x in TAB.glob("*.csv")))
 
 
