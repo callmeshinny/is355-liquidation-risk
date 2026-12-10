@@ -1,0 +1,31 @@
+{
+  "version": "v2-final",
+  "based_on": "m2-config-freeze (configs/frozen.json): same label, windows for train_core/inner_val, features and model parameters",
+  "changes": [
+    "Validation ends one label horizon before the test start, so every validation label is known at the start of the test period",
+    "Validation is split in time: the first part fits the calibration map, the second part chooses the tier cut-offs",
+    "Quarterly updates use only observations whose 17.43-day label is complete at the update date",
+    "Tiers are assigned per borrow observation from its own score, not from a wallet maximum over the test period",
+    "Confidence intervals resample wallets (cluster bootstrap), not seeds",
+    "Policy comparison adds an equal-collateral uniform policy and a shuffled-tier control"
+  ],
+  "test_start": "2022-07-01",
+  "calibration_tier_split": "2022-05-16",
+  "update_window_days": 90,
+  "seeds": [11, 22, 33, 44, 55],
+  "methods": ["B_XGB", "B_XGB_noPCA", "O_XGB"],
+  "bootstrap_runs": 1000,
+  "policy": {
+    "uniform": {"initial": 1.25, "maintenance": 1.212},
+    "tiered": {"A": {"initial": 1.20, "maintenance": 1.10}, "B": {"initial": 1.50, "maintenance": 1.30}},
+    "common_maintenance": 1.10,
+    "buffer_max": 0.20,
+    "monte_carlo_draws": 200,
+    "shuffles": 200,
+    "shocks": [-0.10, -0.20, -0.30, -0.40],
+    "close_factor": 0.5,
+    "bonus": 0.05
+  },
+  "non_inferiority_margin_auc": 0.02,
+  "min_positives_for_tier_claim": 10
+}

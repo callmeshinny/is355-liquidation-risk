@@ -9,33 +9,33 @@ IMP_FC, IMP_E = "#fff4d6", "#b7791f"
 # id: (x, y, w, h, title, body lines, kind)   kind: imp / std / chain
 W, H = 220, 115
 NODES = {
-    "s1": (45, 65, W, H, "Step 1: Data collection  [I4]",
-           ["D1: FinSurvival, borrow to liquidation", "(Aave V2, .rds files)", "D2: UCI Taiwan credit default (.xls)"], "imp"),
-    "s2": (315, 65, W, H, "Step 2: Labels and features  [I2]",
-           ["label = liquidated within 17.43 days", "time split: test from 1 Jul 2022", "drop drifting features (KS test)"], "imp"),
-    "s3": (585, 65, W, H, "Step 3: Model training  [I2]",
-           ["Logistic regression, XGBoost", "class weights, no PCA", "early stopping on validation"], "imp"),
-    "s4": (855, 65, W, H, "Step 4: Calibrate and explain  [I1]",
-           ["isotonic regression", "Brier score, reliability", "SHAP top risk factors"], "imp"),
-    "s5": (855, 265, W, H, "Step 5: Risk tiers  [I1]",
-           ["A 70% / B 20% / C 10%", "(validation percentiles)", "SHA-256 hash of model file"], "imp"),
-    "s6": (585, 265, W, H, "Step 6: Oracle script  [I3]",
-           ["web3.py, signs with oracle key", "sends tier of each wallet", "with the model version"], "imp"),
-    "s8": (315, 265, W, H, "Step 8: Demo and evaluation",
-           ["Streamlit: score + SHAP", "sends borrow / repay / liquidate", "AUC, Brier, tier rates, gas"], "std"),
-    "so": (585, 490, W, 170, "Step 6: ScoreOracle.vy  [I3]",
+    "s1": (45, 65, W, H, "Step 1: Data and checks",
+           ["FinSurvival Borrow -> Liquidation", "(Aave V2, Zenodo .rds files)", "join checks, conflicting ids removed"], "std"),
+    "s2": (315, 65, W, H, "Step 2: Labels, split, features  [RQ1]",
+           ["label 1/0 within 17.43 days, else unknown", "windows end one horizon before use", "KS filter (compared in RQ1)"], "imp"),
+    "s3": (585, 65, W, H, "Step 3: Models  [RQ1]",
+           ["XGBoost: PCA / no PCA / no PCA + KS", "5 seeds, fixed parameters", "early stopping on its own window"], "imp"),
+    "s4": (855, 65, W, H, "Step 4: Probabilities  [RQ2]",
+           ["isotonic map: fitted once or", "updated each quarter (complete labels)", "vs. past liquidation rate"], "imp"),
+    "s5": (855, 265, W, H, "Step 5: Tiers and policy  [RQ2, RQ3]",
+           ["cut-offs chosen on a held-out window", "tier per borrow, at its own time", "policies at equal collateral"], "imp"),
+    "s6": (585, 265, W, H, "Step 6: Oracle script",
+           ["Ape script, signs with oracle key", "batches of 100 tiers", "model version + SHA-256 hash"], "std"),
+    "s8": (315, 265, W, H, "Step 8: Tests and evaluation  [RQ4]",
+           ["stateful tests vs. reference model", "same sequences on v1 and v2", "gas at the same state; demo"], "imp"),
+    "so": (585, 490, W, 170, "Step 6: ScoreOracle.vy",
            ["register_model(hash, version)", "set_score(wallet, tier, version)", "only the oracle may write",
-            "score older than 30 days = no tier", "event ScoreUpdated"], "chain"),
-    "lp": (315, 490, W, 170, "Step 7: LendingPool.vy  [I3]",
-           ["deposit_collateral, borrow,", "repay, liquidate", "borrow: A 120%, B 150%, C rejected",
-            "liquidate below 110% (A) / 130% (B)", "close factor 50%, bonus 5%"], "chain"),
+            "stale or old version = tier B", "event ScoreUpdated"], "chain"),
+    "lp": (315, 490, W, 170, "Step 7: LendingPool.vy (v2)  [RQ4]",
+           ["per-tranche terms: A 120/110%,", "B 150/130%, C rejected", "borrow, withdraw: value >= sum required",
+            "liquidate: value < sum maintenance", "repay/liquidate reduce terms pro rata"], "chain"),
     "po": (45, 490, W, 75, "PriceOracle.vy", ["mock ETH/USD price (set_price)"], "chain2"),
     "tk": (45, 585, W, 75, "Test ERC-20 tokens", ["mWETH (collateral), mUSDC (loan)"], "chain2"),
 }
 ZONES = [
     ("zoff", 20, 20, 1080, 390, OFF_FC, OFF_E,
-     "OFF-CHAIN  (Python: pandas, scikit-learn, XGBoost, SHAP, web3.py, Streamlit)"),
-    ("zon", 20, 440, 1080, 245, ON_FC, ON_E, "ON-CHAIN  (Vyper smart contracts, Ethereum Sepolia testnet)"),
+     "OFF-CHAIN  (Python: pandas, scikit-learn, XGBoost, Ape, Hypothesis, Streamlit)"),
+    ("zon", 20, 440, 1080, 245, ON_FC, ON_E, "ON-CHAIN  (Vyper 0.4.3 contracts; Anvil and Ethereum Sepolia)"),
 ]
 # (id, [points], dashed, both ends)
 EDGES = [
@@ -55,12 +55,12 @@ EDGES = [
 LABELS = [
     ("raw<br>tables", 290, 95, OFF_FC), ("train / val /<br>test sets", 560, 95, OFF_FC),
     ("model<br>scores", 830, 95, OFF_FC), ("calibrated<br>P(liquidation)", 1025, 222, OFF_FC),
-    ("tier +<br>model hash", 830, 295, OFF_FC), ("SHAP factors, metrics", 690, 222, OFF_FC),
+    ("tier +<br>model hash", 830, 295, OFF_FC), ("predictions, metrics", 690, 222, OFF_FC),
     ("tx: register_model,<br>set_score", 770, 425, "#ffffff"), ("get_tier()", 560, 555, ON_FC),
     ("price", 290, 512, ON_FC), ("tokens", 290, 607, ON_FC),
     ("tx + receipts<br>(gas used)", 352, 425, "#ffffff"),
 ]
-LEGEND = [(45, 280, IMP_FC, IMP_E, "Step with an improvement (I1-I4)"),
+LEGEND = [(45, 280, IMP_FC, IMP_E, "Step that answers a research question"),
           (45, 310, "#ffffff", INK, "Standard step"),
           (45, 340, "#ffffff", ON_E, "Smart contract")]
 

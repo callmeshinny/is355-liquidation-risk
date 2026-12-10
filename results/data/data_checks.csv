@@ -1,0 +1,57 @@
+step,check,value,note
+1_join_train,feature_rows,161826,
+1_join_train,feature_rows_without_id,0,
+1_join_train,feature_unique_ids,160051,
+1_join_train,feature_ids_repeated,2892,rows whose id occurs more than once
+1_join_train,label_rows,161826,
+1_join_train,label_unique_ids,160051,
+1_join_train,label_ids_repeated,2892,
+1_join_train,joined_rows,169104,inner join on id; repeated ids on either side multiply rows
+1_join_train,labels_without_features,0,
+1_join_train,joined_rows_with_repeated_id,10170,
+1_join_train,repeated_ids,1117,
+1_join_train,repeated_ids_all_columns_identical,0,these could be kept once; the pipeline drops all of them
+1_join_train,repeated_ids_with_conflicting_values,1117,"different content under one id; dropped, never resolved by keeping the first row"
+1_join_train,columns_that_differ_most,userBorrowSum;userBorrowSumETH;marketBorrowAvgAmount;marketBorrowAvgAmountUSD;userBorrowCount,
+1_join_test,feature_rows,98060,
+1_join_test,feature_rows_without_id,0,
+1_join_test,feature_unique_ids,97288,
+1_join_test,feature_ids_repeated,1267,rows whose id occurs more than once
+1_join_test,label_rows,102710,
+1_join_test,label_unique_ids,97288,
+1_join_test,label_ids_repeated,5917,
+1_join_test,joined_rows,100442,inner join on id; repeated ids on either side multiply rows
+1_join_test,labels_without_features,4650,
+1_join_test,joined_rows_with_repeated_id,3649,
+1_join_test,repeated_ids,495,
+1_join_test,repeated_ids_all_columns_identical,0,these could be kept once; the pipeline drops all of them
+1_join_test,repeated_ids_with_conflicting_values,495,"different content under one id; dropped, never resolved by keeping the first row"
+1_join_test,columns_that_differ_most,amountETH;amountUSD;marketBorrowAvgAmountETH;logAmountETH;borrowRate,
+2_dedup,rows_after_dropping_repeated_ids,255727,
+3_label,label_1_liquidated_within_horizon,12069,
+3_label,label_0_followed_full_horizon,239102,
+3_label,label_unknown_excluded,4556,"censored before 17.43 days without liquidation; excluded, never set to 0"
+4_split,train_core_rows,118055,2020-12-01 16:46:58+00:00 to 2021-11-26 23:44:32+00:00
+4_split,train_core_wallets,20590,
+4_split,train_core_label_1,9059,
+4_split,inner_val_rows,10638,2021-12-15 00:11:11+00:00 to 2022-03-14 23:59:00+00:00
+4_split,inner_val_wallets,3797,
+4_split,inner_val_label_1,637,
+4_split,val_calibration_rows,13446,2022-04-02 00:01:53+00:00 to 2022-05-15 23:57:40+00:00
+4_split,val_calibration_wallets,8560,
+4_split,val_calibration_label_1,618,
+4_split,val_tiers_rows,5771,2022-05-16 00:02:13+00:00 to 2022-06-13 13:36:47+00:00
+4_split,val_tiers_wallets,3543,
+4_split,val_tiers_label_1,185,
+4_split,val_latest_label_time,2022-06-30 23:55:59+00:00,must be before the test start 2022-07-01 00:00:00+00:00
+4_split,test_rows,96345,2022-07-01 04:44:05+00:00 to 2024-05-07 15:17:59+00:00
+4_split,test_wallets,21641,
+4_split,test_label_1,1265,
+4_split,rows_in_gaps_between_windows,6916,"purged, not used"
+5_wallet,wallets,53087,
+5_wallet,observations_per_wallet_median,1.0,
+5_wallet,observations_per_wallet_p99,52.0,
+5_wallet,wallets_with_one_observation,31483,
+5_wallet,label_1_observations,12069,
+5_wallet,distinct_liquidation_events_approx,12047,label-1 borrows of one wallet with the same liquidation time are counted as one event
+5_wallet,label_1_observations_per_event_max,2,

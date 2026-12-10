@@ -1,5 +1,9 @@
 #pragma version 0.4.3
 # Local pilot with trusted test tokens, 18 decimals and ratios in basis points.
+# v2 (final): every borrowed tranche keeps the terms of the tier that was valid when it was borrowed.
+#   required    = sum of tranche * initial ratio of its tier       (checked by borrow and withdraw)
+#   maintenance = sum of tranche * maintenance ratio of its tier   (checked by liquidate)
+# Repayment and liquidation reduce both sums in proportion to the debt repaid; full repayment clears them.
 
 interface Token:
     def transfer(receiver: address, amount: uint256) -> bool: nonpayable
@@ -14,7 +18,9 @@ interface Scores:
 struct Position:
     collateral: uint256
     debt: uint256
-    tier_at_borrow: uint8
+    tier_at_borrow: uint8      # tier of the most recent borrow (information only)
+    required: uint256          # sum of debt * initial_bps over tranches
+    maintenance: uint256       # sum of debt * maintenance_bps over tranches
 
 positions: public(HashMap[address, Position])
 collateral_token: public(immutable(address))
@@ -75,6 +81,20 @@ def _check_amount(amount: uint256):
 def _value(collateral: uint256) -> uint256:
     return collateral * staticcall Price(price_oracle).price() // UNIT
 
+@internal
+def _reduce(wallet: address, amount: uint256):
+    # Remove `amount` of debt and the same share of every tranche's terms.
+    p: Position = self.positions[wallet]
+    left: uint256 = p.debt - amount
+    self.positions[wallet].debt = left
+    if left == 0:
+        self.positions[wallet].required = 0
+        self.positions[wallet].maintenance = 0
+        self.positions[wallet].tier_at_borrow = 0
+    else:
+        self.positions[wallet].required = p.required * left // p.debt
+        self.positions[wallet].maintenance = p.maintenance * left // p.debt
+
 @external
 @nonreentrant
 def deposit_collateral(amount: uint256):
@@ -93,7 +113,7 @@ def withdraw_collateral(amount: uint256):
     assert amount <= p.collateral, "insufficient collateral"
     remaining: uint256 = p.collateral - amount
     if p.debt > 0:
-        assert self._value(remaining) * BPS >= p.debt * borrow_bps[convert(p.tier_at_borrow, uint256) - 1], "unsafe withdrawal"
+        assert self._value(remaining) * BPS >= p.required, "unsafe withdrawal"
     self.positions[msg.sender].collateral = remaining
     assert extcall Token(collateral_token).transfer(msg.sender, amount), "transfer failed"
     log CollateralWithdrawn(wallet=msg.sender, amount=amount)
@@ -106,15 +126,14 @@ def borrow(amount: uint256):
     tier: uint8 = staticcall Scores(score_oracle).get_tier(msg.sender)
     current_bps: uint256 = borrow_bps[convert(tier, uint256) - 1]
     assert current_bps != 0, "tier cannot borrow"
-    required_bps: uint256 = current_bps
-    if p.debt > 0:
-        required_bps = max(required_bps, borrow_bps[convert(p.tier_at_borrow, uint256) - 1])
     new_debt: uint256 = p.debt + amount
     assert new_debt <= MAX_AMOUNT, "position limit"
-    assert self._value(p.collateral) * BPS >= new_debt * required_bps, "insufficient collateral"
+    new_required: uint256 = p.required + amount * current_bps
+    assert self._value(p.collateral) * BPS >= new_required, "insufficient collateral"
     self.positions[msg.sender].debt = new_debt
-    if p.debt == 0:
-        self.positions[msg.sender].tier_at_borrow = tier
+    self.positions[msg.sender].required = new_required
+    self.positions[msg.sender].maintenance = p.maintenance + amount * liquidation_bps[convert(tier, uint256) - 1]
+    self.positions[msg.sender].tier_at_borrow = tier
     assert extcall Token(debt_token).transfer(msg.sender, amount), "transfer failed"
     log Borrowed(wallet=msg.sender, amount=amount, tier=tier)
 
@@ -124,9 +143,7 @@ def repay(amount: uint256):
     self._check_amount(amount)
     debt: uint256 = self.positions[msg.sender].debt
     assert amount <= debt, "exceeds debt"
-    self.positions[msg.sender].debt = debt - amount
-    if debt == amount:
-        self.positions[msg.sender].tier_at_borrow = 0
+    self._reduce(msg.sender, amount)
     assert extcall Token(debt_token).transferFrom(msg.sender, self, amount), "transfer failed"
     log Repaid(wallet=msg.sender, amount=amount)
 
@@ -136,12 +153,12 @@ def liquidate(wallet: address, amount: uint256):
     self._check_amount(amount)
     p: Position = self.positions[wallet]
     assert p.debt > 0, "no debt"
-    assert self._value(p.collateral) * BPS < p.debt * liquidation_bps[convert(p.tier_at_borrow, uint256) - 1], "healthy loan"
+    assert self._value(p.collateral) * BPS < p.maintenance, "healthy loan"
     assert amount <= p.debt // 2, "exceeds close factor"
     price: uint256 = staticcall Price(price_oracle).price()
     seized: uint256 = amount * 10500 * UNIT // (BPS * price)
     assert seized > 0 and seized <= p.collateral, "invalid seizure"
-    self.positions[wallet].debt = p.debt - amount
+    self._reduce(wallet, amount)
     self.positions[wallet].collateral = p.collateral - seized
     assert extcall Token(debt_token).transferFrom(msg.sender, self, amount), "transfer failed"
     assert extcall Token(collateral_token).transfer(msg.sender, seized), "transfer failed"

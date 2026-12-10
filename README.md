@@ -1,22 +1,39 @@
-# Calibrated liquidation-risk tiers for DeFi lending, enforced on-chain
+# Liquidation-risk tiers for DeFi lending: time-consistent scoring, fair policy comparison and on-chain enforcement
 
 IS355 Blockchain Technology course project, group 6 – BC (UIT, VNU-HCM).
 An XGBoost model predicts whether an Aave V2 loan is liquidated within 17.43 days (FinSurvival data),
 its probabilities are calibrated, wallets are mapped to risk tiers A/B/C, an oracle script publishes the
 tiers to a Vyper `ScoreOracle`, and a `LendingPool` sets the collateral ratio by tier.
-The report (Springer LNCS, Week 5 version) is attached to GitHub Release `v1.0-report` and cites that release.
+Two versions are kept. The **final version** (release `v2.0-final`) follows the Week 5 review: time-consistent
+labels, per-borrow tiers, wallet-cluster intervals, equal-resource policy comparison and a per-tranche
+LendingPool v2 with stateful tests. The **Week 5 version** (release `v1.0-report`) is kept unchanged under
+`results/raw`, `results/tables` and `results/figures`. `results/final/RESPONSE_TO_REVIEW.md` maps every review
+comment to the change and its evidence.
 
-## Main results (commit b59f859, details in the report and `results/tables/`)
+## Final version: how to regenerate (in this order)
 
-| Result | Value |
+```bash
+python src/step1_load.py                     # read FinSurvival .rds (data/raw/finsurvival/...) to parquet
+python src/step2_prepare.py --seed 11        # labels, windows, encoding
+python experiments/data_audit.py             # results/data/: data_checks.csv, data_manifest.json, trace sample
+python experiments/run_final.py              # results/final/: predictions, metrics, tiers, policies (about 5 min)
+python analysis/make_final_results.py        # results/final/figures and results/final/tables
+# contracts (Linux/WSL with Anvil):
+ape test tests/test_t3_functions.py tests/test_t4_security.py tests/test_t4_stateful.py
+ape run contract_traces --network ethereum:local:foundry     # results/final/contract_traces.json, gas v1 vs v2
+```
+
+## Final results (details in the paper and `results/final/`)
+
+| RQ | Result |
 |---|---|
-| Test ROC-AUC, our XGBoost (7 seeds) | 0.808 [0.805, 0.811], +0.109 over the reproduced PCA baseline |
-| Brier score raw / isotonic / constant forecast | 0.055 / 0.016 / 0.014 |
-| Liquidation rate by tier A / B / C | 0.006% / 0.66% / 4.26% |
-| Gas: first tier write; batch of 100 (Anvil) | 94,535; 69,252 per wallet |
-| Tiers published and matched on-chain | 21,641 / 21,641 in 4 of 4 Anvil runs; 100 / 100 on Sepolia |
-| Sepolia latency to receipt + 1 confirmation | median 24.5 to 25.5 s (43 to 45 tx per function) |
-| Hypotheses | H1, H2, H5, H6 supported; H3, H4, H7 rejected |
+| RQ1 | Removing PCA: ROC-AUC +0.110 [0.073, 0.153]. KS filter vs no PCA: -0.003 [-0.025, 0.017], non-inferiority (margin -0.02) not established |
+| RQ2 | Quarterly update vs fitted once: Brier -0.0047 [-0.0061, -0.0036]; vs past liquidation rate: Brier tie, log loss -0.009 [-0.015, -0.004] |
+| RQ2 | Tiers (per borrow): liquidation rate A 0.36%, B 2.14%, C 18.1% (wallet-cluster intervals disjoint) |
+| RQ3 | Equal collateral: tiers halve positions below maintenance at a 30% drop (494 vs 1,014), shortfall not different from shuffled tiers |
+| RQ4 | v1 allowed a withdrawal to 121.2 where 121.5 is required; v2 fixes it; 24/24 tests; first borrow +44,615 gas |
+
+Intervals: 95% wallet-cluster bootstrap. Test results are a retrospective re-analysis of a period already reported in Week 5.
 
 ## Folder structure
 
@@ -36,7 +53,7 @@ results/tables/, results/figures/   generated; Tab_<Scenario>_*.csv/.tex, Fig_<S
 results/RESULTS_MANIFEST.csv, results/DEVIATIONS.md, results/WEEK5_STATUS.md (progress, benchmarks, claims)
 ```
 
-## Regenerate every table and figure (one command)
+## Week 5 version: regenerate its tables and figures (one command)
 
 ```bash
 python analysis/reproduce.py        # or: make results

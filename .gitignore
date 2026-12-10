@@ -38,3 +38,12 @@ results/runs/
 .claude/
 CLAUDE.md
 AGENTS.md
+
+# Final version outputs
+!results/final/
+!results/final/*.csv
+!results/final/*.json
+!results/final/*.parquet
+!results/data/
+!results/data/*.csv
+!results/data/*.json

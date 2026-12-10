@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-10",
+  "config_id": "m2-config-freeze",
+  "git_commit": "f72d9a2",
+  "run_date": "2026-12-10",
+  "machine": "DESKTOP-6IHIDQL|Windows|py3.14.5",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "bootstrap_runs": 1000,
+  "windows": {
+    "val": [
+      "2022-04-02 00:01:53+00:00",
+      "2022-06-13 13:40:48+00:00"
+    ],
+    "val_calibration_until": "2022-05-16 00:00:00+00:00",
+    "test_from": "2022-07-01 00:00:00+00:00"
+  },
+  "val_rows_removed_for_label_gap": 88,
+  "n": {
+    "train_core": 118055,
+    "inner_val": 10638,
+    "val": 19217,
+    "test": 96345
+  },
+  "label_1": {
+    "train_core": 9059,
+    "inner_val": 637,
+    "val": 803,
+    "test": 1265
+  },
+  "wallets": {
+    "train_core": 20590,
+    "inner_val": 3797,
+    "val": 11424,
+    "test": 21641
+  },
+  "n_features": {
+    "B_XGB": 147,
+    "B_XGB_noPCA": 147,
+    "O_XGB": 101
+  },
+  "update_schedule": [
+    {
+      "quarter": "2022Q3",
+      "update_date": "2022-07-01",
+      "window_from": "2022-03-15 13:40:48+00:00",
+      "window_to": "2022-06-13 13:40:48+00:00",
+      "n": 19217,
+      "label_1": 803,
+      "past_rate": 0.04178591871780195
+    },
+    {
+      "quarter": "2022Q4",
+      "update_date": "2022-10-01",
+      "window_from": "2022-06-15 13:40:48+00:00",
+      "window_to": "2022-09-13 13:40:48+00:00",
+      "n": 21096,
+      "label_1": 344,
+      "past_rate": 0.016306408797876374
+    },
+    {
+      "quarter": "2023Q1",
+      "update_date": "2023-01-01",
+      "window_from": "2022-09-15 13:40:48+00:00",
+      "window_to": "2022-12-14 13:40:48+00:00",
+      "n": 25394,
+      "label_1": 481,
+      "past_rate": 0.01894148223989919
+    },
+    {
+      "quarter": "2023Q2",
+      "update_date": "2023-04-01",
+      "window_from": "2022-12-14 13:40:48+00:00",
+      "window_to": "2023-03-14 13:40:48+00:00",
+      "n": 17918,
+      "label_1": 86,
+      "past_rate": 0.004799642817278714
+    },
+    {
+      "quarter": "2023Q3",
+      "update_date": "2023-07-01",
+      "window_from": "2023-03-15 13:40:48+00:00",
+      "window_to": "2023-06-13 13:40:48+00:00",
+      "n": 9503,
+      "label_1": 72,
+      "past_rate": 0.007576554772177207
+    },
+    {
+      "quarter": "2023Q4",
+      "update_date": "2023-10-01",
+      "window_from": "2023-06-15 13:40:48+00:00",
+      "window_to": "2023-09-13 13:40:48+00:00",
+      "n": 7166,
+      "label_1": 73,
+      "past_rate": 0.010186994138989674
+    },
+    {
+      "quarter": "2024Q1",
+      "update_date": "2024-01-01",
+      "window_from": "2023-09-15 13:40:48+00:00",
+      "window_to": "2023-12-14 13:40:48+00:00",
+      "n": 7013,
+      "label_1": 24,
+      "past_rate": 0.0034222158847853987
+    },
+    {
+      "quarter": "2024Q2",
+      "update_date": "2024-04-01",
+      "window_from": "2023-12-15 13:40:48+00:00",
+      "window_to": "2024-03-14 13:40:48+00:00",
+      "n": 4853,
+      "label_1": 98,
+      "past_rate": 0.020193694621883373
+    }
+  ],
+  "tier_rule": "fixed",
+  "tau_A": 0.015,
+  "tau_C": 0.465,
+  "equal_collateral_ratio": 1.2178717604498817,
+  "n_priced_test": 95596,
+  "policy_note": "Only label-1 observations are exposed to the price shock; label-0 observations are assumed to stay healthy. Collateral is a simulated requirement, not locked capital.",
+  "elapsed_minutes": 4.3
+}
