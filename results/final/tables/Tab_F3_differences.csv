@@ -1,0 +1,11 @@
+rq,comparison,estimate,ci_low,ci_high,resamples,unit,margin,non_inferior
+RQ1,ROC-AUC: noPCA - PCA,0.1099486515204171,0.07282478255062198,0.1531494295534304,1000,wallet cluster bootstrap over test observations,,
+RQ1,ROC-AUC: noPCA+KS - noPCA,-0.0029855324661071103,-0.025034069140978932,0.01688404728158311,1000,wallet cluster bootstrap over test observations,0.02,False
+RQ1,PR-AUC: noPCA - PCA,0.03483945070731224,0.0012883178640652718,0.09130509107420866,1000,wallet cluster bootstrap over test observations,,
+RQ1,PR-AUC: noPCA+KS - noPCA,0.020514598620625157,-0.028840867421839323,0.07091115311744092,1000,wallet cluster bootstrap over test observations,,
+RQ2,Brier: quarterly_update - static,-0.004744814393782914,-0.006079306347479763,-0.0035638051415511013,1000,"wallet cluster bootstrap, observation-weighted",,
+RQ2,log loss: quarterly_update - static,-0.018757412955905273,-0.02331162182964709,-0.014325748306548671,1000,"wallet cluster bootstrap, observation-weighted",,
+RQ2,Brier: quarterly_update - past_rate,-6.457214848593247e-05,-0.0009377313273116421,0.0005886266386511509,1000,"wallet cluster bootstrap, observation-weighted",,
+RQ2,log loss: quarterly_update - past_rate,-0.00933758519307308,-0.015351413447461845,-0.004270313982252749,1000,"wallet cluster bootstrap, observation-weighted",,
+RQ2,Brier: static - past_rate,0.004680242245296982,0.002929448281102826,0.006388710280932468,1000,"wallet cluster bootstrap, observation-weighted",,
+RQ2,log loss: static - past_rate,0.009419827762832192,-0.0006558182439152869,0.018119421047338803,1000,"wallet cluster bootstrap, observation-weighted",,

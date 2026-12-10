@@ -1,0 +1,65 @@
+version,scenario,step,action,argument,outcome,revert_reason,gas_used,collateral_before,debt_before,collateral_after,debt_after,tier_now,required_after,maintenance_after,model_expected,model_matches
+v1,S1_tier_down_topup_borrow_withdraw,1,tier,1.0,ok,,94739.0,0.0,0.0,0.0,0.0,1,,,,
+v1,S1_tier_down_topup_borrow_withdraw,2,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,1,,,,
+v1,S1_tier_down_topup_borrow_withdraw,3,borrow,100.0,ok,,102797.0,150.0,0.0,150.0,100.0,1,,,,
+v1,S1_tier_down_topup_borrow_withdraw,4,tier,2.0,ok,,40639.0,150.0,100.0,150.0,100.0,2,,,,
+v1,S1_tier_down_topup_borrow_withdraw,5,deposit,10.0,ok,,49601.0,150.0,100.0,160.0,100.0,2,,,,
+v1,S1_tier_down_topup_borrow_withdraw,6,borrow,1.0,ok,,65755.0,160.0,100.0,160.0,101.0,2,,,,
+v1,S1_tier_down_topup_borrow_withdraw,7,withdraw,38.8,ok,,53680.0,160.0,101.0,121.2,101.0,2,,,,
+v1,S1_tier_down_topup_borrow_withdraw,8,withdraw,38.5,reverted,unsafe withdrawal,,121.2,101.0,121.2,101.0,2,,,,
+v1,S2_stale_score_falls_back_to_B,1,tier,1.0,ok,,94739.0,0.0,0.0,0.0,0.0,1,,,,
+v1,S2_stale_score_falls_back_to_B,2,age_days,31.0,ok,,,0.0,0.0,0.0,0.0,2,,,,
+v1,S2_stale_score_falls_back_to_B,3,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,2,,,,
+v1,S2_stale_score_falls_back_to_B,4,borrow,100.0,ok,,102819.0,150.0,0.0,150.0,100.0,2,,,,
+v1,S2_stale_score_falls_back_to_B,5,borrow,1.0,reverted,insufficient collateral,,150.0,100.0,150.0,100.0,2,,,,
+v1,S3_partial_repay,1,tier,2.0,ok,,94739.0,0.0,0.0,0.0,0.0,2,,,,
+v1,S3_partial_repay,2,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,2,,,,
+v1,S3_partial_repay,3,borrow,100.0,ok,,102797.0,150.0,0.0,150.0,100.0,2,,,,
+v1,S3_partial_repay,4,repay,40.0,ok,,49673.0,150.0,100.0,150.0,60.0,2,,,,
+v1,S3_partial_repay,5,withdraw,60.0,ok,,53680.0,150.0,60.0,90.0,60.0,2,,,,
+v1,S3_partial_repay,6,withdraw,1.0,reverted,unsafe withdrawal,,90.0,60.0,90.0,60.0,2,,,,
+v1,S4_liquidation,1,tier,2.0,ok,,94739.0,0.0,0.0,0.0,0.0,2,,,,
+v1,S4_liquidation,2,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,2,,,,
+v1,S4_liquidation,3,borrow,100.0,ok,,102797.0,150.0,0.0,150.0,100.0,2,,,,
+v1,S4_liquidation,4,price,0.75,ok,,27887.0,150.0,100.0,150.0,100.0,2,,,,
+v1,S4_liquidation,5,liquidate,50.0,ok,,96682.0,150.0,100.0,80.0,50.0,2,,,,
+v1,S4_liquidation,6,repay,50.0,ok,,45151.0,80.0,50.0,80.0,0.0,2,,,,
+v1,S5_repay_all_then_reopen,1,tier,1.0,ok,,94739.0,0.0,0.0,0.0,0.0,1,,,,
+v1,S5_repay_all_then_reopen,2,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,1,,,,
+v1,S5_repay_all_then_reopen,3,borrow,100.0,ok,,102797.0,150.0,0.0,150.0,100.0,1,,,,
+v1,S5_repay_all_then_reopen,4,repay,100.0,ok,,45151.0,150.0,100.0,150.0,0.0,1,,,,
+v1,S5_repay_all_then_reopen,5,tier,2.0,ok,,40639.0,150.0,0.0,150.0,0.0,2,,,,
+v1,S5_repay_all_then_reopen,6,borrow,101.0,reverted,insufficient collateral,,150.0,0.0,150.0,0.0,2,,,,
+v1,S5_repay_all_then_reopen,7,borrow,100.0,ok,,102797.0,150.0,0.0,150.0,100.0,2,,,,
+v2,S1_tier_down_topup_borrow_withdraw,1,tier,1.0,ok,,94739.0,0.0,0.0,0.0,0.0,1,0.0,0.0,ok,True
+v2,S1_tier_down_topup_borrow_withdraw,2,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,1,0.0,0.0,ok,True
+v2,S1_tier_down_topup_borrow_withdraw,3,borrow,100.0,ok,,147412.0,150.0,0.0,150.0,100.0,1,120.0,110.0,ok,True
+v2,S1_tier_down_topup_borrow_withdraw,4,tier,2.0,ok,,40639.0,150.0,100.0,150.0,100.0,2,120.0,110.0,ok,True
+v2,S1_tier_down_topup_borrow_withdraw,5,deposit,10.0,ok,,49601.0,150.0,100.0,160.0,100.0,2,120.0,110.0,ok,True
+v2,S1_tier_down_topup_borrow_withdraw,6,borrow,1.0,ok,,79000.0,160.0,100.0,160.0,101.0,2,121.5,111.3,ok,True
+v2,S1_tier_down_topup_borrow_withdraw,7,withdraw,38.8,reverted,unsafe withdrawal,,160.0,101.0,160.0,101.0,2,121.5,111.3,unsafe withdrawal,True
+v2,S1_tier_down_topup_borrow_withdraw,8,withdraw,38.5,ok,,57752.0,160.0,101.0,121.5,101.0,2,121.5,111.3,ok,True
+v2,S2_stale_score_falls_back_to_B,1,tier,1.0,ok,,94739.0,0.0,0.0,0.0,0.0,1,0.0,0.0,ok,True
+v2,S2_stale_score_falls_back_to_B,2,age_days,31.0,ok,,,0.0,0.0,0.0,0.0,2,0.0,0.0,ok,True
+v2,S2_stale_score_falls_back_to_B,3,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,2,0.0,0.0,ok,True
+v2,S2_stale_score_falls_back_to_B,4,borrow,100.0,ok,,147434.0,150.0,0.0,150.0,100.0,2,150.0,130.0,ok,True
+v2,S2_stale_score_falls_back_to_B,5,borrow,1.0,reverted,insufficient collateral,,150.0,100.0,150.0,100.0,2,150.0,130.0,insufficient collateral,True
+v2,S3_partial_repay,1,tier,2.0,ok,,94739.0,0.0,0.0,0.0,0.0,2,0.0,0.0,ok,True
+v2,S3_partial_repay,2,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,2,0.0,0.0,ok,True
+v2,S3_partial_repay,3,borrow,100.0,ok,,147412.0,150.0,0.0,150.0,100.0,2,150.0,130.0,ok,True
+v2,S3_partial_repay,4,repay,40.0,ok,,64567.0,150.0,100.0,150.0,60.0,2,90.0,78.0,ok,True
+v2,S3_partial_repay,5,withdraw,60.0,ok,,57752.0,150.0,60.0,90.0,60.0,2,90.0,78.0,ok,True
+v2,S3_partial_repay,6,withdraw,1.0,reverted,unsafe withdrawal,,90.0,60.0,90.0,60.0,2,90.0,78.0,unsafe withdrawal,True
+v2,S4_liquidation,1,tier,2.0,ok,,94739.0,0.0,0.0,0.0,0.0,2,0.0,0.0,ok,True
+v2,S4_liquidation,2,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,2,0.0,0.0,ok,True
+v2,S4_liquidation,3,borrow,100.0,ok,,147412.0,150.0,0.0,150.0,100.0,2,150.0,130.0,ok,True
+v2,S4_liquidation,4,price,0.75,ok,,27887.0,150.0,100.0,150.0,100.0,2,150.0,130.0,ok,True
+v2,S4_liquidation,5,liquidate,50.0,ok,,107678.0,150.0,100.0,80.0,50.0,2,75.0,65.0,ok,True
+v2,S4_liquidation,6,repay,50.0,ok,,53857.0,80.0,50.0,80.0,0.0,2,0.0,0.0,ok,True
+v2,S5_repay_all_then_reopen,1,tier,1.0,ok,,94739.0,0.0,0.0,0.0,0.0,1,0.0,0.0,ok,True
+v2,S5_repay_all_then_reopen,2,deposit,150.0,ok,,83813.0,0.0,0.0,150.0,0.0,1,0.0,0.0,ok,True
+v2,S5_repay_all_then_reopen,3,borrow,100.0,ok,,147412.0,150.0,0.0,150.0,100.0,1,120.0,110.0,ok,True
+v2,S5_repay_all_then_reopen,4,repay,100.0,ok,,53857.0,150.0,100.0,150.0,0.0,1,0.0,0.0,ok,True
+v2,S5_repay_all_then_reopen,5,tier,2.0,ok,,40639.0,150.0,0.0,150.0,0.0,2,0.0,0.0,ok,True
+v2,S5_repay_all_then_reopen,6,borrow,101.0,reverted,insufficient collateral,,150.0,0.0,150.0,0.0,2,0.0,0.0,insufficient collateral,True
+v2,S5_repay_all_then_reopen,7,borrow,100.0,ok,,147412.0,150.0,0.0,150.0,100.0,2,150.0,130.0,ok,True

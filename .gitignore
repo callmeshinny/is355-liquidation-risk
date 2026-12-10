@@ -47,3 +47,6 @@ AGENTS.md
 !results/data/
 !results/data/*.csv
 !results/data/*.json
+
+!results/final/tables/
+!results/final/tables/*.csv
