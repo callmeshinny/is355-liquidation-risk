@@ -19,7 +19,8 @@ python experiments/data_audit.py             # results/data/: data_checks.csv, d
 python experiments/run_final.py              # results/final/: predictions, metrics, tiers, policies (about 5 min)
 python analysis/make_final_results.py        # results/final/figures and results/final/tables
 # contracts (Linux/WSL with Anvil):
-ape test tests/test_t3_functions.py tests/test_t4_security.py tests/test_t4_stateful.py
+ape test tests/test_t3_functions.py tests/test_t4_security.py tests/test_t4_stateful.py --junitxml=results/final/final_tests.xml
+ape test "tests/test_t4_stateful.py::test_reviewer_counterexample[v1]" --runxfail > results/final/tests_v1_before.txt   # log before the fix
 ape run contract_traces --network ethereum:local:foundry     # results/final/contract_traces.json, gas v1 vs v2
 ```
 

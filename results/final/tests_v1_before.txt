@@ -1,0 +1,306 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/coder/is355
+configfile: pytest.ini
+plugins: eth-ape-0.8.54, hypothesis-6.170.27, anyio-4.16.0
+collected 1 item
+
+tests/test_t4_stateful.py F                                              [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_reviewer_counterexample[v1] _______________________
+/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py:344: in from_call
+    result: TResult | None = func()
+                             ^^^^^^
+        cls        = <class '_pytest.runner.CallInfo'>
+        duration   = Duration(start=Instant(time=1797105266.5515752, perf_count=268.351844969), stop=Instant(time=1797105266.8026466, perf_count=268.60291699))
+        excinfo    = <ExceptionInfo AssertionError('Transaction did not revert.') tblen=29>
+        func       = <function call_and_report.<locals>.<lambda> at 0x71f827da0ea0>
+        instant    = Instant(time=1797105266.5515752, perf_count=268.351844969)
+        reraise    = (<class '_pytest.outcomes.Exit'>, <class 'KeyboardInterrupt'>)
+        result     = None
+        when       = 'call'
+/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py:246: in <lambda>
+    lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        item       = <Function test_reviewer_counterexample[v1]>
+        kwds       = {}
+        runtest_hook = <HookCaller 'pytest_runtest_call'>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_caller.py:197: in __call__
+    return self._hookexec(
+        call_kwargs = {'item': <Function test_reviewer_counterexample[v1]>}
+        firstresult = False
+        kwargs     = {'item': <Function test_reviewer_counterexample[v1]>}
+        self       = <HookCaller 'pytest_runtest_call'>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        firstresult = False
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = {'item': <Function test_reviewer_counterexample[v1]>}
+        methods    = [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/home/coder/is355/.venv/lib/p...pper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>>, ...]
+        self       = <_pytest.config.PytestPluginManager object at 0x71f827253590>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:195: in _multicall
+    raise exception
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'item': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = False
+        function_gen = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        hook_impl  = <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py'>>
+        hook_impls = [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/home/coder/is355/.venv/lib/p...pper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>>, ...]
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        result     = []
+        results    = []
+        teardown   = <generator object run_old_style_hookwrapper at 0x71f7fcddda20>
+        teardowns  = [<generator object run_old_style_hookwrapper at 0x71f7fcddda20>, <generator object LoggingPlugin.pytest_runtest_call a...enerator object run_old_style_hookwrapper at 0x71f7fcb17d00>, <generator object pytest_runtest_call at 0x71f7fc3af010>]
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:167: in _multicall
+    teardown.throw(exception)
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'item': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = False
+        function_gen = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        hook_impl  = <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py'>>
+        hook_impls = [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/home/coder/is355/.venv/lib/p...pper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>>, ...]
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        result     = []
+        results    = []
+        teardown   = <generator object run_old_style_hookwrapper at 0x71f7fcddda20>
+        teardowns  = [<generator object run_old_style_hookwrapper at 0x71f7fcddda20>, <generator object LoggingPlugin.pytest_runtest_call a...enerator object run_old_style_hookwrapper at 0x71f7fcb17d00>, <generator object pytest_runtest_call at 0x71f7fc3af010>]
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:64: in run_old_style_hookwrapper
+    return result.get_result()
+           ^^^^^^^^^^^^^^^^^^^
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        hook_impl  = <HookImpl plugin_name='ape-test', plugin=<ape.pytest.runners.PytestApeRunner object at 0x71f8257ef810>>
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object PytestApeRunner.pytest_runtest_call at 0x71f7fc382a40>
+        result     = <pluggy._result.Result object at 0x71f7fc3e9440>
+        teardown   = <generator object PytestApeRunner.pytest_runtest_call at 0x71f7fc382a40>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_result.py:103: in get_result
+    raise exc.with_traceback(tb)
+        __tracebackhide__ = True
+        exc        = AssertionError('Transaction did not revert.')
+        self       = <pluggy._result.Result object at 0x71f7fc3e9440>
+        tb         = <traceback object at 0x71f7fc2c06c0>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:49: in run_old_style_hookwrapper
+    res = yield
+          ^^^^^
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        hook_impl  = <HookImpl plugin_name='ape-test', plugin=<ape.pytest.runners.PytestApeRunner object at 0x71f8257ef810>>
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object PytestApeRunner.pytest_runtest_call at 0x71f7fc382a40>
+        result     = <pluggy._result.Result object at 0x71f7fc3e9440>
+        teardown   = <generator object PytestApeRunner.pytest_runtest_call at 0x71f7fc382a40>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:167: in _multicall
+    teardown.throw(exception)
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'item': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = False
+        function_gen = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        hook_impl  = <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py'>>
+        hook_impls = [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/home/coder/is355/.venv/lib/p...pper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>>, ...]
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        result     = []
+        results    = []
+        teardown   = <generator object run_old_style_hookwrapper at 0x71f7fcddda20>
+        teardowns  = [<generator object run_old_style_hookwrapper at 0x71f7fcddda20>, <generator object LoggingPlugin.pytest_runtest_call a...enerator object run_old_style_hookwrapper at 0x71f7fcb17d00>, <generator object pytest_runtest_call at 0x71f7fc3af010>]
+/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/logging.py:850: in pytest_runtest_call
+    yield
+        item       = <Function test_reviewer_counterexample[v1]>
+        self       = <_pytest.logging.LoggingPlugin object at 0x71f823ea8810>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:167: in _multicall
+    teardown.throw(exception)
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'item': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = False
+        function_gen = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        hook_impl  = <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py'>>
+        hook_impls = [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/home/coder/is355/.venv/lib/p...pper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>>, ...]
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        result     = []
+        results    = []
+        teardown   = <generator object run_old_style_hookwrapper at 0x71f7fcddda20>
+        teardowns  = [<generator object run_old_style_hookwrapper at 0x71f7fcddda20>, <generator object LoggingPlugin.pytest_runtest_call a...enerator object run_old_style_hookwrapper at 0x71f7fcb17d00>, <generator object pytest_runtest_call at 0x71f7fc3af010>]
+/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/capture.py:900: in pytest_runtest_call
+    return (yield)
+            ^^^^^
+        item       = <Function test_reviewer_counterexample[v1]>
+        self       = <CaptureManager _method='fd' _global_capturing=<MultiCapture out=<FDCapture 1 oldfd=5 _state='suspended' tmpfile=<_io....xtIOWrapper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:167: in _multicall
+    teardown.throw(exception)
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'item': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = False
+        function_gen = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        hook_impl  = <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py'>>
+        hook_impls = [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/home/coder/is355/.venv/lib/p...pper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>>, ...]
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        result     = []
+        results    = []
+        teardown   = <generator object run_old_style_hookwrapper at 0x71f7fcddda20>
+        teardowns  = [<generator object run_old_style_hookwrapper at 0x71f7fcddda20>, <generator object LoggingPlugin.pytest_runtest_call a...enerator object run_old_style_hookwrapper at 0x71f7fcb17d00>, <generator object pytest_runtest_call at 0x71f7fc3af010>]
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:64: in run_old_style_hookwrapper
+    return result.get_result()
+           ^^^^^^^^^^^^^^^^^^^
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        hook_impl  = <HookImpl plugin_name='hypothesispytest', plugin=<module '_hypothesis_pytestplugin' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_hypothesis_pytestplugin.py'>>
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3a9000>
+        result     = <pluggy._result.Result object at 0x71f820529880>
+        teardown   = <generator object pytest_runtest_call at 0x71f7fc3a9000>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_result.py:103: in get_result
+    raise exc.with_traceback(tb)
+        __tracebackhide__ = True
+        exc        = AssertionError('Transaction did not revert.')
+        self       = <pluggy._result.Result object at 0x71f820529880>
+        tb         = <traceback object at 0x71f82052a180>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:49: in run_old_style_hookwrapper
+    res = yield
+          ^^^^^
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        hook_impl  = <HookImpl plugin_name='hypothesispytest', plugin=<module '_hypothesis_pytestplugin' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_hypothesis_pytestplugin.py'>>
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3a9000>
+        result     = <pluggy._result.Result object at 0x71f820529880>
+        teardown   = <generator object pytest_runtest_call at 0x71f7fc3a9000>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:167: in _multicall
+    teardown.throw(exception)
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'item': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = False
+        function_gen = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        hook_impl  = <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py'>>
+        hook_impls = [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/home/coder/is355/.venv/lib/p...pper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>>, ...]
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        result     = []
+        results    = []
+        teardown   = <generator object run_old_style_hookwrapper at 0x71f7fcddda20>
+        teardowns  = [<generator object run_old_style_hookwrapper at 0x71f7fcddda20>, <generator object LoggingPlugin.pytest_runtest_call a...enerator object run_old_style_hookwrapper at 0x71f7fcb17d00>, <generator object pytest_runtest_call at 0x71f7fc3af010>]
+/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/skipping.py:263: in pytest_runtest_call
+    return (yield)
+            ^^^^^
+        item       = <Function test_reviewer_counterexample[v1]>
+        xfailed    = Xfail(reason='v1 term inconsistency', run=True, strict=True, raises=None)
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:147: in _multicall
+    res = hook_impl.function(*args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'item': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = False
+        function_gen = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        hook_impl  = <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py'>>
+        hook_impls = [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/home/coder/is355/.venv/lib/p...pper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>>, ...]
+        hook_name  = 'pytest_runtest_call'
+        kwargs     = None
+        res        = <generator object pytest_runtest_call at 0x71f7fc3af010>
+        result     = []
+        results    = []
+        teardown   = <generator object run_old_style_hookwrapper at 0x71f7fcddda20>
+        teardowns  = [<generator object run_old_style_hookwrapper at 0x71f7fcddda20>, <generator object LoggingPlugin.pytest_runtest_call a...enerator object run_old_style_hookwrapper at 0x71f7fcb17d00>, <generator object pytest_runtest_call at 0x71f7fc3af010>]
+/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/runner.py:178: in pytest_runtest_call
+    item.runtest()
+        item       = <Function test_reviewer_counterexample[v1]>
+/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/python.py:1671: in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+        self       = <Function test_reviewer_counterexample[v1]>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_caller.py:197: in __call__
+    return self._hookexec(
+        call_kwargs = {'pyfuncitem': <Function test_reviewer_counterexample[v1]>}
+        firstresult = True
+        kwargs     = {'pyfuncitem': <Function test_reviewer_counterexample[v1]>}
+        self       = <HookCaller 'pytest_pyfunc_call'>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        firstresult = True
+        hook_name  = 'pytest_pyfunc_call'
+        kwargs     = {'pyfuncitem': <Function test_reviewer_counterexample[v1]>}
+        methods    = [<HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/home/coder/is355/.venv/lib/python3.11/site-pac...gin=<module 'anyio.pytest_plugin' from '/home/coder/is355/.venv/lib/python3.11/site-packages/anyio/pytest_plugin.py'>>]
+        self       = <_pytest.config.PytestPluginManager object at 0x71f827253590>
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:195: in _multicall
+    raise exception
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'pyfuncitem': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = True
+        hook_impl  = <HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/python.py'>>
+        hook_impls = [<HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/home/coder/is355/.venv/lib/python3.11/site-pac...gin=<module 'anyio.pytest_plugin' from '/home/coder/is355/.venv/lib/python3.11/site-packages/anyio/pytest_plugin.py'>>]
+        hook_name  = 'pytest_pyfunc_call'
+        kwargs     = None
+        res        = None
+        result     = None
+        results    = []
+        teardowns  = []
+/home/coder/is355/.venv/lib/python3.11/site-packages/pluggy/_execution.py:147: in _multicall
+    res = hook_impl.function(*args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+        __tracebackhide__ = True
+        args       = [<Function test_reviewer_counterexample[v1]>]
+        caller_kwargs = {'pyfuncitem': <Function test_reviewer_counterexample[v1]>}
+        exception  = AssertionError('Transaction did not revert.')
+        firstresult = True
+        hook_impl  = <HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/python.py'>>
+        hook_impls = [<HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/home/coder/is355/.venv/lib/python3.11/site-pac...gin=<module 'anyio.pytest_plugin' from '/home/coder/is355/.venv/lib/python3.11/site-packages/anyio/pytest_plugin.py'>>]
+        hook_name  = 'pytest_pyfunc_call'
+        kwargs     = None
+        res        = None
+        result     = None
+        results    = []
+        teardowns  = []
+/home/coder/is355/.venv/lib/python3.11/site-packages/_pytest/python.py:157: in pytest_pyfunc_call
+    result = testfunction(**testargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+        funcargs   = {'_function_isolation': None, '_session_isolation': None, 'accounts': <apetest-wallet m/44'/60'/0'/0>, 'pool_case': na...cA5a467e9e704C703E8D87F634fB0Fc9>, pool=<LendingPoolV1 0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6>, version='v1'), ...}
+        pyfuncitem = <Function test_reviewer_counterexample[v1]>
+        testargs   = {'pool_case': namespace(owner=<TestAccount_0 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266>, writer=<TestAccount_1 0x7099...Ed3AccA5a467e9e704C703E8D87F634fB0Fc9>, pool=<LendingPoolV1 0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6>, version='v1')}
+        testfunction = <function test_reviewer_counterexample at 0x71f7fcaaa020>
+/home/coder/is355/tests/test_t4_stateful.py:66: in test_reviewer_counterexample
+    with ape.reverts("unsafe withdrawal"):                       # would leave 121.2
+        p          = namespace(owner=<TestAccount_0 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266>, writer=<TestAccount_1 0x70997970C51812dc3A...7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9>, pool=<LendingPoolV1 0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6>, version='v1')
+        pool_case  = namespace(owner=<TestAccount_0 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266>, writer=<TestAccount_1 0x70997970C51812dc3A...7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9>, pool=<LendingPoolV1 0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6>, version='v1')
+/home/coder/is355/.venv/lib/python3.11/site-packages/ape/pytest/contextmanagers.py:179: in __exit__
+    raise AssertionError("Transaction did not revert.")
+E   AssertionError: Transaction did not revert.
+        exc_type   = None
+        exc_value  = None
+        self       = <ape.pytest.contextmanagers.RevertsContextManager object at 0x71f7fc3e8890>
+        traceback  = None
+=============================== warnings summary ===============================
+tests/test_t4_stateful.py::test_reviewer_counterexample[v1]
+  /home/coder/is355/.venv/lib/python3.11/site-packages/pydantic_settings/sources/utils.py:51: IncompleteFieldDefinitionWarning: Field 'import_remapping' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+    warnings.warn(  # noqa: B028  (called from many sources at differing depths, so no stacklevel is correct)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_t4_stateful.py::test_reviewer_counterexample[v1] - Assertio...
+========================= 1 failed, 1 warning in 2.15s =========================
