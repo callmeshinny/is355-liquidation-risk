@@ -19,7 +19,7 @@ FIG, TAB = F / "figures", F / "tables"
 NAMES = {"B_XGB": "XGB + PCA", "B_XGB_noPCA": "XGB, no PCA", "O_XGB": "XGB, no PCA + KS",
          "static": "Fitted once", "quarterly_update": "Quarterly update", "past_rate": "Past rate",
          "tiered_allocation": "Tiered", "uniform_equal_collateral": "Uniform, equal collateral",
-         "shuffled_tiers": "Shuffled tiers"}
+         "shuffled_tiers": "Shuffled tiers (equal collateral)"}
 
 
 def short(q):
@@ -67,6 +67,43 @@ def main():
     a.legend(loc="upper left")
     save(fig, "Fig_F2_policy", FIG)
 
+    # Fig F3: RQ2 reliability (left) and RQ3 collateral-shortfall trade-off at a 30% drop (right)
+    pred = pd.read_parquet(F / "predictions.parquet")
+    test = pred[pred.split == "test"]
+    edges = [0, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 1.0]
+    fig, (a, b) = setup("double", height_ratio=0.32, ncols=2)
+    rel = []
+    for i, meth in enumerate(("static", "quarterly_update", "past_rate")):
+        col = f"p_{meth}"
+        bins = pd.cut(test[col], edges, include_lowest=True)
+        g = test.groupby(bins, observed=True).agg(predicted=(col, "mean"), observed=("label", "mean"),
+                                                   n=("label", "size"), label_1=("label", "sum"))
+        g = g[g.n >= 100]
+        rel.append(g.assign(method=meth))
+        a.plot(g.predicted, g.observed, color=COLORS[i], marker=MARKERS[i], linestyle=LINES[i], label=NAMES[meth])
+    lim = [0.001, 0.5]
+    a.plot(lim, lim, color=GREY, linewidth=0.8, linestyle=":")
+    a.set_xscale("log")
+    a.set_yscale("log")
+    a.set_xlabel("Mean predicted probability")
+    a.set_ylabel("Observed liquidation rate")
+    a.legend(loc="upper left")
+    pd.concat(rel).to_csv(TAB / "Tab_F9_reliability.csv")
+    s30 = p[p.shock == -0.3]
+    sweep = s30[s30.policy.str.startswith("uniform_sweep_")].sort_values("required_collateral_usd")
+    b.plot(sweep.required_collateral_usd / 1e9, sweep.shortfall_usd_mean / 1e6, color=GREY, marker=".",
+           label="Uniform ratio 1.15 to 1.60")
+    for i, pol in enumerate(("tiered_allocation", "shuffled_tiers")):
+        r = s30[s30.policy == pol].iloc[0]
+        b.errorbar(r.required_collateral_usd / 1e9, r.shortfall_usd_mean / 1e6,
+                   yerr=[[(r.shortfall_usd_mean - r.shortfall_usd_p2_5) / 1e6],
+                         [(r.shortfall_usd_p97_5 - r.shortfall_usd_mean) / 1e6]],
+                   color=COLORS[[0, 2][i]], marker=MARKERS[[0, 2][i]], capsize=3, linestyle="none", label=NAMES[pol])
+    b.set_xlabel("Required collateral (bn USD)")
+    b.set_ylabel("Shortfall at a 30% drop (M USD)")
+    b.legend(loc="upper right")
+    save(fig, "Fig_F3_reliability_tradeoff", FIG)
+
     # summary tables (CSV; the paper typesets them)
     seeds = pd.read_csv(F / "rq1_seed_runs.csv")
     t1 = seeds.groupby("method").agg(n_seeds=("seed", "size"), n_features=("n_features", "first"),
@@ -86,7 +123,6 @@ def main():
     g.pivot_table(index=["scenario", "step", "function"], columns="version", values="gas_used") \
         .to_csv(TAB / "Tab_F7_gas_v1_v2.csv")
     # where the debt sits by tier (explains the RQ3 shortfall), test observations with a positive amount
-    pred = pd.read_parquet(F / "predictions.parquet")
     t = pred[(pred.split == "test") & (pred.amount_usd > 0)]
     top = t.amount_usd >= t.amount_usd.quantile(0.99)
     debt = pd.DataFrame({

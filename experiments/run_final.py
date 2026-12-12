@@ -155,16 +155,19 @@ def main():
             add("RQ1", period, m, "n_features", meta["n_features"][m])
 
     boot = ClusterBootstrap(wallet_t, runs)
+    month_t = test.timestamp.dt.tz_localize(None).dt.to_period("M").astype(str).to_numpy()
+    block = ClusterBootstrap(month_t, runs, seed=12)       # calendar months as time blocks
     diffs = []
 
     def paired(rq, name, stat, margin=None):
         point = stat(np.ones(len(yt)))
-        lo, hi, k = boot.interval(stat)
-        row = dict(rq=rq, comparison=name, estimate=point, ci_low=lo, ci_high=hi, resamples=k,
-                   unit="wallet cluster bootstrap over test observations")
-        if margin is not None:
-            row.update(margin=margin, non_inferior=bool(lo > -margin))
-        diffs.append(row)
+        for b, unit in ((boot, "wallet cluster bootstrap over test observations"),
+                        (block, "monthly time-block bootstrap over test observations")):
+            lo, hi, k = b.interval(stat)
+            row = dict(rq=rq, comparison=name, estimate=point, ci_low=lo, ci_high=hi, resamples=k, unit=unit)
+            if margin is not None:
+                row.update(margin=margin, non_inferior=bool(lo > -margin))
+            diffs.append(row)
 
     def w_pr(s, w):
         keep = w > 0
@@ -176,6 +179,15 @@ def main():
            margin=FINAL["non_inferiority_margin_auc"])
     paired("RQ1", "PR-AUC: noPCA - PCA", lambda w: w_pr(nopca, w) - w_pr(pca, w))
     paired("RQ1", "PR-AUC: noPCA+KS - noPCA", lambda w: w_pr(ks_, w) - w_pr(nopca, w))
+    # per-quarter differences with wallet-cluster intervals inside each quarter
+    for q in quarters:
+        mq = tq == q
+        yq, bq = yt[mq], ClusterBootstrap(wallet_t[mq], runs, seed=13)
+        for name, a_, b_ in (("ROC-AUC: noPCA - PCA", nopca, pca), ("ROC-AUC: noPCA+KS - noPCA", ks_, nopca)):
+            aq, bq_ = a_[mq], b_[mq]
+            stat = lambda w, aq=aq, bq_=bq_, yq=yq: w_auc(yq, aq, w) - w_auc(yq, bq_, w)  # noqa: E731
+            lo, hi, k = bq.interval(stat)
+            add("RQ1", q, name, "difference", stat(np.ones(len(yq))), ci_low=lo, ci_high=hi, resamples=k)
 
     # ---------------- RQ2: calibration and tiers (base model O_XGB, seed-averaged)
     base_v, base_t = raw_val["O_XGB"], raw_test["O_XGB"]
@@ -211,6 +223,9 @@ def main():
         per_q = [m["value"] for m in metrics if m["rq"] == "RQ2" and m["method"] == name
                  and m["metric"] == "brier" and m["period"] != "overall"]
         add("RQ2", "mean_of_quarters", name, "brier", float(np.mean(per_q)))
+        per_q = [m["value"] for m in metrics if m["rq"] == "RQ2" and m["method"] == name
+                 and m["metric"] == "log_loss" and m["period"] not in ("overall", "mean_of_quarters")]
+        add("RQ2", "mean_of_quarters", name, "log_loss", float(np.mean(per_q)))
     for a, b in (("quarterly_update", "static"), ("quarterly_update", "past_rate"), ("static", "past_rate")):
         for metric, fn in (("Brier", brier), ("log loss", logloss)):
             pa, pb = probs[a], probs[b]
@@ -221,9 +236,11 @@ def main():
                 la = -(yt * np.log(np.clip(pa, EPS, 1)) + (1 - yt) * np.log(np.clip(1 - pa, EPS, 1)))
                 lb = -(yt * np.log(np.clip(pb, EPS, 1)) + (1 - yt) * np.log(np.clip(1 - pb, EPS, 1)))
                 stat = lambda w, la=la, lb=lb: w_mean(la - lb, w)  # noqa: E731
-            lo_, hi_, k = boot.interval(stat)
-            diffs.append(dict(rq="RQ2", comparison=f"{metric}: {a} - {b}", estimate=point, ci_low=lo_, ci_high=hi_,
-                              resamples=k, unit="wallet cluster bootstrap, observation-weighted"))
+            for bs, unit in ((boot, "wallet cluster bootstrap, observation-weighted"),
+                             (block, "monthly time-block bootstrap, observation-weighted")):
+                lo_, hi_, k = bs.interval(stat)
+                diffs.append(dict(rq="RQ2", comparison=f"{metric}: {a} - {b}", estimate=point, ci_low=lo_,
+                                  ci_high=hi_, resamples=k, unit=unit))
 
     # tiers: cut-offs chosen on the second validation part, applied per observation
     tv = pd.DataFrame(dict(p=p_static_v[~cal], label=yv[~cal]))
@@ -245,8 +262,8 @@ def main():
             n, pos = int(m.sum()), int(yt[m].sum())
             row = dict(period=period, tier=name, n_observations=n, n_wallets=int(pd.Series(wallet_t[m]).nunique()),
                        n_label_1=pos, rate=pos / n if n else None, share=n / mask.sum())
-            if period == "overall" and n:
-                sub = ClusterBootstrap(wallet_t[m], runs)
+            if n:
+                sub = ClusterBootstrap(wallet_t[m], runs if period == "overall" else max(runs // 5, 50))
                 ym = yt[m]
                 row["ci_low"], row["ci_high"], _ = sub.interval(lambda w, ym=ym: w_mean(ym, w))
             row["evidence"] = "insufficient (fewer than %d label-1 observations)" % FINAL["min_positives_for_tier_claim"] \
@@ -286,8 +303,11 @@ def main():
         "tiered_allocation": (accepted, ratio_tier, common),
         "uniform_equal_collateral": (accepted, np.full(len(debt_all), r_equal), common),
     }
+    for r in pol.get("uniform_sweep", [1.15, 1.2, 1.25, 1.3, 1.4, 1.5, 1.6]):
+        policies[f"uniform_sweep_{r:.2f}"] = (accepted, np.full(len(debt_all), r), common)
+    target = float((debt_all[accepted] * ratio_tier[accepted]).sum())
     policy_rows = []
-    sims = {name: [] for name in list(policies) + ["shuffled_tiers"]}
+    sims = {name: [] for name in list(policies) + ["shuffled_tiers", "shuffled_tiers_unscaled"]}
     shuffled_required = []
     acc_idx = np.flatnonzero(accepted)
     for d_ in range(draws):
@@ -297,8 +317,11 @@ def main():
         if d_ < shuffles:
             shuffled = ratio_tier.copy()
             shuffled[acc_idx] = ratio_tier[rng.permutation(acc_idx)]
-            sims["shuffled_tiers"].append(simulate(accepted, shuffled, common, buffers))
-            shuffled_required.append(float((debt_all[accepted] * shuffled[accepted]).sum()))
+            raw_total = float((debt_all[accepted] * shuffled[accepted]).sum())
+            shuffled_required.append(raw_total)
+            sims["shuffled_tiers_unscaled"].append(simulate(accepted, shuffled, common, buffers))
+            # rescale so that the total required collateral equals that of the actual tiers
+            sims["shuffled_tiers"].append(simulate(accepted, shuffled * (target / raw_total), common, buffers))
     for name, runs_ in sims.items():
         mask, initial = (policies[name][0], policies[name][1]) if name in policies else (accepted, ratio_tier)
         arr = np.array(runs_)  # draws x shocks x 3
@@ -309,8 +332,8 @@ def main():
                 rejected_label_1=int(((~mask) & (y_all == 1)).sum()),
                 rejected_label_0=int(((~mask) & (y_all == 0)).sum()),
                 rejected_debt_usd=float(debt_all[~mask].sum()),
-                required_collateral_usd=float(np.mean(shuffled_required)) if name == "shuffled_tiers"
-                else float((debt_all[mask] * initial[mask]).sum()),
+                required_collateral_usd=float(np.mean(shuffled_required)) if name == "shuffled_tiers_unscaled"
+                else target if name == "shuffled_tiers" else float((debt_all[mask] * initial[mask]).sum()),
                 accepted_label_1=int((mask & (y_all == 1)).sum()),
                 hit_threshold_mean=float(arr[:, k, 1].mean()),
                 shortfall_usd_mean=float(arr[:, k, 2].mean()),
@@ -340,6 +363,7 @@ def main():
     pred["model_version"] = f"seed-mean of {len(seeds)} XGBoost fits; isotonic on val_calibration"
     pred["tier"] = pred.tier.map({1: "A", 2: "B", 3: "C"})
     pred.to_parquet(OUT / "predictions.parquet", index=False)
+    pd.DataFrame(schedule).to_csv(OUT / "update_schedule.csv", index=False)
     meta.update(update_schedule=schedule, tier_rule=rule, tau_A=cut[0], tau_C=cut[1],
                 equal_collateral_ratio=r_equal, n_priced_test=int(priced.sum()),
                 policy_note="Only label-1 observations are exposed to the price shock; label-0 observations are "

@@ -8,6 +8,8 @@ Reads the raw .rds files again so that the counts do not depend on the interim f
 
 import hashlib
 import json
+import os
+import re
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -123,8 +125,6 @@ def main():
           "label-1 borrows of one wallet with the same liquidation time are counted as one event")
     check("5_wallet", "label_1_observations_per_event_max", int(events.max()) if len(events) else 0)
 
-    pd.DataFrame(rows).to_csv(OUT / "data_checks.csv", index=False)
-
     # 20 varied wallets traced by hand (debugging sample, not for inference)
     stats = lab.groupby("user").agg(n=("id", "size"), liquidated=("label", "max"), first=("time", "min"))
     rng = np.random.default_rng(11)
@@ -141,10 +141,43 @@ def main():
     trace["user"] = trace.user.map(lambda u: hashlib.sha256(str(u).encode()).hexdigest()[:12])
     trace.to_csv(OUT / "data_trace_sample.csv", index=False)
 
+    # feature inventory: group, reference time and drift statistic of every model input
+    sys.path.insert(0, str(ROOT / "experiments"))
+    from run_ml import CALENDAR, load_fin  # noqa: E402
+    _, all_cols, ks = load_fin()
+    inv = []
+    for c in all_cols:
+        if c in CALENDAR or c.startswith("isWeekend"):
+            group = "calendar of the borrow time"
+        elif c.startswith("user"):
+            group = "wallet history up to and including this borrow"
+        elif "_" in c:
+            group = "one-hot encoded category of this borrow"
+        elif c in ("amount", "amountUSD", "amountETH", "logAmountUSD") or c.lower().startswith("amount"):
+            group = "this borrow event"
+        else:
+            group = "market or reserve state at the borrow time"
+        inv.append(dict(feature=c, group=group, prefix=re.match(r"[a-z]+", c).group(0) if re.match(r"[a-z]+", c) else c,
+                        ks_statistic=ks.get(c), kept_by_ks_015=ks.get(c, 0.0) < CONFIG["features"]["ks_threshold"],
+                        reference_time="timestamp of the Borrow event (inclusive)",
+                        source="FinSurvival Borrow feature files (X_train_*.rds, X_test_*.rds)"))
+    inv = pd.DataFrame(inv)
+    inv.to_csv(OUT / "feature_inventory.csv", index=False)
+    check("6_features", "model_features", len(inv))
+    check("6_features", "features_kept_by_ks_filter", int(inv.kept_by_ks_015.sum()))
+    for g, n in inv.group.value_counts().items():
+        check("6_features", f"group: {g}", int(n))
+
     hashes = ROOT / "results" / "logs" / "data_sha256.csv"
+    raw_files = sorted((ROOT / BORROW).rglob("*.rds"))
+    downloaded = min(os.path.getmtime(f) for f in raw_files) if raw_files else None
     manifest = dict(
         dataset="FinSurvival (Borrow to Account Liquidated task)",
         source="Zenodo record 17352978, DOI 10.5281/zenodo.17352978, Data.zip (about 699 MB)",
+        dataset_version="v1 (Zenodo record 17352978)",
+        download_date_from_file_times=datetime.fromtimestamp(downloaded, timezone.utc).date().isoformat()
+        if downloaded else None,
+        benchmark_code_used="no; only the data files are used, with this repository's own pipeline",
         license="CC BY 4.0",
         code_repository="https://github.com/Large-Transaction-Models/DMLR_DeFi_Survival_Benchmark",
         files_sha256=str(hashes.relative_to(ROOT)) if hashes.exists() else None,
@@ -159,6 +192,7 @@ def main():
         audit_run_utc=datetime.now(timezone.utc).isoformat(timespec="seconds"),
     )
     (OUT / "data_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    pd.DataFrame(rows).to_csv(OUT / "data_checks.csv", index=False)
     print(pd.DataFrame(rows).to_string(index=False))
 
 
