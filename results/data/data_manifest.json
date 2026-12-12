@@ -1,6 +1,9 @@
 {
   "dataset": "FinSurvival (Borrow to Account Liquidated task)",
   "source": "Zenodo record 17352978, DOI 10.5281/zenodo.17352978, Data.zip (about 699 MB)",
+  "dataset_version": "v1 (Zenodo record 17352978)",
+  "download_date_from_file_times": "2026-10-23",
+  "benchmark_code_used": "no; only the data files are used, with this repository's own pipeline",
   "license": "CC BY 4.0",
   "code_repository": "https://github.com/Large-Transaction-Models/DMLR_DeFi_Survival_Benchmark",
   "files_sha256": "results\\logs\\data_sha256.csv",
@@ -12,6 +15,6 @@
   "observation_unit": "one row = one Borrow event of an account with its features; one wallet can have many rows",
   "label": "1 if Account Liquidated within 17.43 days of the Borrow, 0 if followed for the full horizon without liquidation, otherwise unknown and excluded",
   "score_time": "the score uses the features of the Borrow event itself, so it is a post-origination monitoring score; it is not a pre-loan approval score",
-  "audit_date": "2026-12-10",
-  "audit_run_utc": "2026-12-10T08:58:54+00:00"
+  "audit_date": "2026-12-13",
+  "audit_run_utc": "2026-12-12T18:37:25+00:00"
 }

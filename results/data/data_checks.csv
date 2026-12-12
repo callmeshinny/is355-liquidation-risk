@@ -55,3 +55,10 @@ step,check,value,note
 5_wallet,label_1_observations,12069,
 5_wallet,distinct_liquidation_events_approx,12047,label-1 borrows of one wallet with the same liquidation time are counted as one event
 5_wallet,label_1_observations_per_event_max,2,
+6_features,model_features,147,
+6_features,features_kept_by_ks_filter,101,
+6_features,group: wallet history up to and including this borrow,59,
+6_features,group: market or reserve state at the borrow time,41,
+6_features,group: one-hot encoded category of this borrow,22,
+6_features,group: calendar of the borrow time,21,
+6_features,group: this borrow event,4,
