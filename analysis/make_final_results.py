@@ -80,8 +80,11 @@ def main():
                                                    n=("label", "size"), label_1=("label", "sum"))
         g = g[g.n >= 100]
         rel.append(g.assign(method=meth))
-        a.plot(g.predicted, g.observed, color=COLORS[i], marker=MARKERS[i], linestyle=LINES[i], label=NAMES[meth])
+        a.plot(g.predicted.clip(lower=1e-3), g.observed, color=COLORS[i], marker=MARKERS[i], linestyle=LINES[i],
+               label=NAMES[meth])          # a bin with mean prediction below 0.1% is drawn at 0.1%
     lim = [0.001, 0.5]
+    a.set_xlim(8e-4, 0.7)
+    a.set_ylim(5e-4, 0.5)
     a.plot(lim, lim, color=GREY, linewidth=0.8, linestyle=":")
     a.set_xscale("log")
     a.set_yscale("log")
