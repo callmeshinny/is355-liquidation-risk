@@ -1,0 +1,5 @@
+contract,design,found,runs,median_sequences,min_sequences,max_sequences
+v1,invariant,6,10,1294.0,12,2164
+v1,random,10,10,353.0,166,1862
+v2,invariant,0,10,2154.0,2139,2164
+v2,random,0,10,2108.0,2097,2134
