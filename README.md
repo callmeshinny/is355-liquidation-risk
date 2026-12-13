@@ -15,6 +15,70 @@ LendingPool v2 with stateful tests. The **Week 5 version** (release `v1.0-report
 `results/raw`, `results/tables` and `results/figures`. `results/final/RESPONSE_TO_REVIEW.md` maps every review
 comment to the change and its evidence.
 
+## Quick start (final submission)
+
+**Deployed on Sepolia (LendingPool v2, per-tranche terms, deployed 2026-12-13):**
+
+| Contract | Address |
+|---|---|
+| ScoreOracle | [`0xd8B3d287A1E8fCECa9d78c8ed2227175D82d8c16`](https://sepolia.etherscan.io/address/0xd8B3d287A1E8fCECa9d78c8ed2227175D82d8c16) |
+| LendingPool v2 | [`0x30CD755D201f9BA7B29a7bf4e80487dbE34212b8`](https://sepolia.etherscan.io/address/0x30CD755D201f9BA7B29a7bf4e80487dbE34212b8) |
+| PriceOracle (mock) | `0x68d42069D99FEe962107cd26a8Ba794eBf36BC17` |
+| Collateral / debt tokens (mock ERC-20) | `0x50b4CD60e7206539cF4D40f72a8ec0948709F433` / `0x736667091b5E4eccd865cB5b6b1Ae088B486A598` |
+
+Deployment record: `results/logs/chain/deployment_sepolia_v2.json`; 100 wallet tiers published and read back
+(T6-01 PASS): `results/logs/chain/publish_sepolia_v2.json`. The Week 5 deployment (LendingPool v1) is kept in
+`results/logs/chain/deployment_sepolia.json`.
+
+**1. Install.** Off-chain (Windows, macOS or Linux, Python 3.11+):
+```bash
+python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+On-chain (Linux, macOS or WSL 2, Python 3.11/3.12, separate environment):
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements-chain.txt
+curl -L https://foundry.paradigm.xyz | bash && foundryup  # Anvil
+```
+
+**2. Configure.** Put the FinSurvival files under `data/raw/finsurvival/` (see *Data* below). For Sepolia only: add an
+RPC under `node: ethereum: sepolia: uri:` in `ape-config.yaml`, create two keystore accounts
+(`ape accounts generate deployer`, `ape accounts generate oracle`) and fund `deployer` from a Sepolia faucet. Keys stay
+in `~/.ape/`; never commit keys, mnemonics or `.env` files.
+
+**3. Run the AI part** (scores, probabilities, tiers, policy simulation):
+```bash
+python src/step1_load.py && python src/step2_prepare.py --seed 11
+python experiments/run_final.py                 # about 5 min; results/final/
+python analysis/revision_experiments.py         # about 1 min; prints tier rates and policy results
+python src/step3_train.py --model O_XGB --seed 11 && python src/step4_calibrate.py --seed 11 \
+  && python src/step5_tiers.py --seed 11       # data/processed/tiers.csv for the contracts
+```
+
+**4. Test and deploy the contracts.**
+```bash
+ape test tests/test_t3_functions.py tests/test_t4_security.py tests/test_t4_stateful.py
+anvil --silent &                                                  # local chain
+ape run deploy --network ethereum:local:foundry
+ape run publish_tiers --network ethereum:local:foundry
+# Sepolia:
+ape run fund_oracle --network ethereum:sepolia:node
+ape run deploy --network ethereum:sepolia:node
+LIMIT=100 ape run publish_tiers --network ethereum:sepolia:node
+```
+
+**5. Run the DApp** (after the local deployment of step 4):
+```bash
+streamlit run app/demo.py                       # http://localhost:8501
+```
+
+**6. Demo.** Tab *1. Wallet tier*: the tier computed off-chain matches the tier read from `ScoreOracle`. Tab
+*2. Borrow, price drop, liquidation*: set the borrower to tier A, deposit 150, borrow 100 (healthy), set the price to
+0.80 (liquidatable), liquidate 50 % of the debt; the receipt-versus-balance check shows PASS. The per-tranche terms
+R and M of LendingPool v2 are shown under the loan status, and *withdraw_collateral* reproduces the v1/v2
+counterexample of the paper (tier A borrow 100, tier B borrow 1: withdrawing to 121.2 reverts, to 121.5 succeeds).
+
 ## Revised version (Week 6 review): additional steps
 
 Run after the steps of the final version below; all read files already produced there.
