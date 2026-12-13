@@ -1,4 +1,4 @@
-# Liquidation-risk tiers for DeFi lending: time-consistent evaluation and per-tranche on-chain enforcement
+# What remains of liquidation-risk tiers under a time-consistent evaluation? Evidence from Aave V2 and a per-tranche lending contract
 
 IS355 Blockchain Technology course project, group 6 – BC (UIT, VNU-HCM).
 An XGBoost model predicts whether an Aave V2 loan is liquidated within 17.43 days (FinSurvival data),
