@@ -1,0 +1,12 @@
+{
+  "source": "results/final/predictions.parquet",
+  "draws": 200,
+  "shuffles": 200,
+  "priced_test_observations": 95596,
+  "decision_time_rule": "tier of the same wallet's previous scored borrow (validation or test); wallets with no earlier scored borrow get tier B",
+  "test_observations_without_previous_scored_borrow": 20169,
+  "share_without_previous": 0.20934142923867352,
+  "days_since_previous_scored_borrow_median": 1.0294444444444444,
+  "agreement_previous_vs_own_tier": 0.7269604027193939,
+  "portfolio_shock_rule": "every accepted priced test position is shocked; each is assumed open for the 17.43-day horizon at its borrowed USD amount"
+}
