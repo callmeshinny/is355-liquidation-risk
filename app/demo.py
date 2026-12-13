@@ -1,4 +1,4 @@
-"""Step 8 demo (T6-02): wallet tier lookup, tier-based borrowing, price drop and liquidation on local Anvil.
+"""Demo DApp: wallet tier lookup, per-tranche borrowing (LendingPool v2), withdrawal, price drop and liquidation on Anvil.
 
 Start Anvil and deploy first:   anvil --silent &
                                 ape run deploy --network ethereum:local:foundry
@@ -58,6 +58,12 @@ def position(wallet):
     return p.collateral / UNIT, p.debt / UNIT, int(p.tier_at_borrow)
 
 
+def terms(wallet):
+    """Per-tranche sums of LendingPool v2: R (initial) and M (maintenance), in token units x 1e4 basis points."""
+    p = c["pool"].positions(wallet)
+    return p.required / UNIT / 10000, p.maintenance / UNIT / 10000
+
+
 version = c["score"].model_version()
 price = c["price"].price() / UNIT
 st.title("Risk-tiered lending on-chain (local demo)")
@@ -102,10 +108,10 @@ with tab_loan:
     current_tier = int(c["score"].get_tier(b))
     borrow_bps = [c["pool"].borrow_bps(i) for i in range(3)]
     liq_bps = [c["pool"].liquidation_bps(i) for i in range(3)]
-    ref_tier = tier_at_borrow or current_tier
+    required, maintenance = terms(b)              # value the collateral must cover: R for withdrawals, M for liquidation
     ratio = coll * price / debt_amt if debt_amt else None
-    threshold = liq_bps[ref_tier - 1] / 10000
-    liquidatable = debt_amt > 0 and ratio is not None and ratio < threshold
+    threshold = maintenance / debt_amt if debt_amt else 0
+    liquidatable = debt_amt > 0 and coll * price < maintenance
 
     k = st.columns(5)
     k[0].metric("Borrower tier now", TIER_NAME[current_tier])
@@ -117,6 +123,9 @@ with tab_loan:
     if debt_amt:
         (st.error if liquidatable else st.success)(
             "LIQUIDATABLE" if liquidatable else "Healthy loan")
+        st.caption(f"Per-tranche terms (v2): withdrawals must keep collateral value >= R = {required:,.2f}; "
+                   f"liquidation below M = {maintenance:,.2f}. Minimum collateral at this price: "
+                   f"{required / price:,.2f} mWETH.")
 
     col1, col2, col3 = st.columns(3)
     with col1:
@@ -135,6 +144,10 @@ with tab_loan:
         bor_amt = st.number_input("Borrow", 0.0, 1000.0, 100.0)
         if st.button("borrow"):
             send(f"borrow {bor_amt}", lambda: c["pool"].borrow(int(bor_amt * UNIT), sender=b))
+            st.rerun()
+        wd_amt = st.number_input("Withdraw collateral", 0.0, 1000.0, 10.0)
+        if st.button("withdraw_collateral"):
+            send(f"withdraw {wd_amt}", lambda: c["pool"].withdraw_collateral(int(wd_amt * UNIT), sender=b))
             st.rerun()
         if st.button("repay all") and debt_amt:
             send("repay all", lambda: c["pool"].repay(c["pool"].positions(b).debt, sender=b))

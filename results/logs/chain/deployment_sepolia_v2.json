@@ -1,0 +1,33 @@
+{
+  "network": "sepolia",
+  "deployed_at": "2026-12-13T18:12:04+00:00",
+  "owner": "0xddf932e886ecAc9C4841497164c6e057a0b6cb7D",
+  "oracle": "0xE74dc9ab3119053a9b4b405DAba42814F82f205d",
+  "addresses": {
+    "collateral": "0x50b4CD60e7206539cF4D40f72a8ec0948709F433",
+    "debt": "0x736667091b5E4eccd865cB5b6b1Ae088B486A598",
+    "price": "0x68d42069D99FEe962107cd26a8Ba794eBf36BC17",
+    "score": "0xd8B3d287A1E8fCECa9d78c8ed2227175D82d8c16",
+    "pool": "0x30CD755D201f9BA7B29a7bf4e80487dbE34212b8"
+  },
+  "policy": {
+    "borrow_bps": [
+      12000,
+      15000,
+      0
+    ],
+    "liquidation_bps": [
+      11000,
+      13000,
+      0
+    ]
+  },
+  "tx": {
+    "mint_pool_liquidity": "0xad9157452e394b0d1b4ac5765ff6d610fec4175010000a5fddcb2f6fe0343ed6",
+    "MockERC20_collateral": "0x947e766b1ff1c277f8904c7df22e9f63e25153450c9a85d09909f997fd0b6157",
+    "MockERC20_debt": "0x0b4445ac39f0ed84a073abc7501802efa5fcc832ea20158ef0457ee790a87453",
+    "PriceOracle": "0xcf1ef1d7ccf745274074952390df87ca27fbc90f1443f4159d57cb61abb2116e",
+    "ScoreOracle": "0xfbb1b8d92e55dade377fe22ccff9631653bbcbc4bbf4ca57bea3d46546aad195",
+    "LendingPool": "0x9e636422082402beb97d31a35f339fa14c81c547b77c8f05779e4fe28ece8637"
+  }
+}

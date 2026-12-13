@@ -1,0 +1,35 @@
+{
+  "network": "sepolia",
+  "date": "2026-12-13T18:16:15+00:00",
+  "tiers_csv": "data/processed/tiers.csv",
+  "model_file": "models/O_XGB_11.ubj",
+  "model_sha256": "68932ba61edd3c22866e192fcb899270aaa55c25b635d7549da8824439def11b",
+  "model_version": 1,
+  "tier_counts": {
+    "2": 84,
+    "3": 16
+  },
+  "register_model": {
+    "tx": "0x0cfa715e7b2bdc44ee76288ef062ffea66fa3ad91a5988c36215ce66a0f424ed",
+    "gas": 237880
+  },
+  "n_batches": 1,
+  "total_gas": 33316728,
+  "gas_per_wallet": 333167.3,
+  "batches": [
+    {
+      "size": 100,
+      "tx": "0x2e4d10bafb01c33d3d3a51d3760fcab5ee13a3b786d9a6b9841edfd0ad6f0e63",
+      "gas": 33316728,
+      "seconds": 39.93
+    }
+  ],
+  "checks": {
+    "hash_matches": true,
+    "wallets_sent": 100,
+    "wallets_matching": 100,
+    "mismatches": [],
+    "pass": true
+  },
+  "elapsed_seconds": 264.3
+}
