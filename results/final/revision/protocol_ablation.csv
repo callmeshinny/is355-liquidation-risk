@@ -1,0 +1,14 @@
+choice,item,common,time_consistent
+intervals over seeds only,ROC-AUC noPCA - PCA,0.109 +/- 0.020 (seed),"0.110 [0.073, 0.153] (wallet)"
+intervals over seeds only,ROC-AUC noPCA+KS - noPCA,0.000 +/- 0.014 (seed),"-0.003 [-0.025, 0.017] (wallet)"
+tier = wallet maximum over the test period,tier A share / rate,0.264 / 0.0013,0.590 / 0.0036
+tier = wallet maximum over the test period,tier C share / rate,0.058 / 0.1034,0.014 / 0.1813
+policies compared at unequal collateral,required collateral (bn USD),tiered 43.0 vs uniform 125% 44.2,tiered 43.0 vs r* 43.0
+policies compared at unequal collateral,shortfall at -30% (M USD),tiered 5.90 vs uniform 125% 6.93 (incl. rejection),tiered 5.90 vs r* 8.66 vs shuffled 9.35
+calibration on labels not yet complete,validation labels counted as 0 although still open,0 of 836 label-1 in 2022-04-02..2022-07-01,window ends 17.43 days before the test start; no open labels
+calibration on labels not yet complete,"Brier, map fitted once",0.0151,0.0179
+calibration on labels not yet complete,"log loss, map fitted once",0.0735,0.0839
+calibration on labels not yet complete,"Brier, quarterly update",0.0130,0.0131
+calibration on labels not yet complete,"log loss, quarterly update",0.0644,0.0652
+calibration on labels not yet complete,mean predicted vs observed test rate,0.0386 (once) / 0.0189 (quarterly) vs 0.0131,0.0488 / 0.0205 vs 0.0131
+calibration on labels not yet complete,tier share:rate A / B / C,"0.033:0.0000 / 0.758:0.0059 / 0.208:0.0416 (cut-offs 0.005, 0.060)",0.589:0.0036 / 0.397:0.0214 / 0.014:0.1810

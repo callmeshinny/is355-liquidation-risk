@@ -50,3 +50,9 @@ AGENTS.md
 
 !results/final/tables/
 !results/final/tables/*.csv
+
+# Revised version (Week 6 review)
+!results/final/revision/
+!results/final/revision/*.csv
+!results/final/revision/*.json
+!results/final/revision/*.md

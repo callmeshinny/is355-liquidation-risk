@@ -4,13 +4,40 @@ IS355 Blockchain Technology course project, group 6 – BC (UIT, VNU-HCM).
 An XGBoost model predicts whether an Aave V2 loan is liquidated within 17.43 days (FinSurvival data),
 its probabilities are calibrated, wallets are mapped to risk tiers A/B/C, an oracle script publishes the
 tiers to a Vyper `ScoreOracle`, and a `LendingPool` sets the collateral ratio by tier.
-Two versions are kept. The **final version** (release `v2.0-final`) follows the Week 5 review: time-consistent
+The **revised version** (release `v3.0-final`) follows the Week 6 review: three research questions,
+an anchor to FinSurvival (C-index), a Brier decomposition, an ablation of common evaluation choices, tiers
+assigned at decision time, a portfolio-wide shock and an invariant-based stateful search
+(`results/final/revision/RESPONSE_TO_WEEK6_REVIEW.md`). It adds scripts and results only; every earlier file is
+unchanged.
+Earlier versions are kept. The **Week 6 version** (release `v2.0-final`) follows the Week 5 review: time-consistent
 labels, per-borrow tiers, wallet-cluster intervals, equal-resource policy comparison and a per-tranche
 LendingPool v2 with stateful tests. The **Week 5 version** (release `v1.0-report`) is kept unchanged under
 `results/raw`, `results/tables` and `results/figures`. `results/final/RESPONSE_TO_REVIEW.md` maps every review
 comment to the change and its evidence.
 
-## Final version: how to regenerate (in this order)
+## Revised version (Week 6 review): additional steps
+
+Run after the steps of the final version below; all read files already produced there.
+
+```bash
+python experiments/finsurvival_anchor.py     # C-index on the FinSurvival split, immature-label ablation (about 3 min)
+python analysis/revision_experiments.py      # Brier decomposition, decision-time tiers, portfolio shock,
+                                             # buffer and base-model sensitivity, protocol ablation (about 1 min)
+python analysis/make_revision_figures.py     # results/final/figures/Fig_R*, Fig_A1; results/final/tables/Tab_R*
+# in-process EVM (Linux/WSL, Python 3.12; titanoboa does not build on Windows Python 3.14):
+pip install titanoboa hypothesis pandas
+python scripts/invariant_search.py           # random vs invariant stateful search on v1 and v2 (about 30 min)
+```
+
+| RQ (revised) | Result |
+|---|---|
+| Model selection | Harrell's C on the FinSurvival test file: AFT without PCA 0.779 (FinSurvival reports 0.745); our classifiers 0.777 (noPCA), 0.774 (noPCA+KS) |
+| RQ1 | Brier: quarterly update 0.0131 (reliability 0.0013, resolution 0.0012) vs constant at the test rate 0.0130; tiers A 0.36%, B 2.14%, C 18.1% |
+| Ablation | Seed-only intervals make KS look non-inferior; wallet-max tiers make tier A look cleaner (0.13%); labels read before complete give a lower Brier (0.0151) but degenerate tiers |
+| RQ2 | Equal collateral, 30% drop on later-liquidated borrows: 5.9 M USD (tiers) vs 8.7 (uniform r*) vs 9.4 (shuffled); tier of previous borrow: 4.2 vs 7.8 vs 8.4; drop on every position: 3.82 bn vs 3.62 bn (uniform better) |
+| RQ3 | v1 inconsistency: random search stops at the conservative borrow check in 10/10 runs (median 353 sequences); invariant search finds the unsafe state in 6/10; v2: no error in 20 runs |
+
+## Final version (Week 6): how to regenerate (in this order)
 
 ```bash
 python src/step1_load.py                     # read FinSurvival .rds (data/raw/finsurvival/...) to parquet
@@ -24,7 +51,7 @@ ape test "tests/test_t4_stateful.py::test_reviewer_counterexample[v1]" --runxfai
 ape run contract_traces --network ethereum:local:foundry     # results/final/contract_traces.json, gas v1 vs v2
 ```
 
-## Final results (details in the paper and `results/final/`)
+## Final version (Week 6) results (details in `results/final/`)
 
 | RQ | Result |
 |---|---|
