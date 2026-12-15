@@ -215,4 +215,4 @@ LendingPool `0xE76888095FdBb555dB04Db077cfee29A1c22890e` (see `results/logs/chai
 
 ## Authors
 
-Tran Quang Khanh (23520724), Nguyen Le Nhu Ngoc (23521031). License: MIT (see `LICENSE`).
+Quang Khanh Tran (23520724), Le Nhu Ngoc Nguyen (23521031). License: MIT (see `LICENSE`).
